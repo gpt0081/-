@@ -112,6 +112,37 @@ snapshot = os.environ.get("GITHUB_SHA") or subprocess.check_output(
 tree_sha = subprocess.check_output(
     ["git", "rev-parse", "HEAD^{tree}"], cwd=ROOT, text=True).strip()
 now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+# Group repeated broken references by actual target, retaining every occurrence.
+# A nested list is a shape error, not evidence that its member is absent.
+target_groups = {}
+for issue in integrity.get("integrityIssues", []):
+    if issue.get("code") != "DANGLING_REFERENCE":
+        continue
+    target = issue.get("targetId")
+    shape = "string" if isinstance(target, str) else "invalid_reference_shape"
+    key = (issue.get("targetKind", ""), shape,
+           json.dumps(target, ensure_ascii=False, sort_keys=True))
+    group = target_groups.setdefault(key, {
+        "targetKind": key[0], "shape": shape, "targetId": target,
+        "occurrences": []
+    })
+    group["occurrences"].append({
+        "kind": issue.get("kind"), "id": issue.get("id"),
+        "field": issue.get("field")
+    })
+reference_queue = sorted(target_groups.values(),
+    key=lambda g: (-len(g["occurrences"]), g["targetKind"],
+                   json.dumps(g["targetId"], ensure_ascii=False, sort_keys=True)))
+for group in reference_queue:
+    group["occurrenceCount"] = len(group["occurrences"])
+queue_sha = write_json(OUT / "reference-repair-queue.json", {
+    "schemaVersion": 1, "sourceSnapshotCommit": snapshot,
+    "targetGroupCount": len(reference_queue),
+    "occurrenceCount": sum(g["occurrenceCount"] for g in reference_queue),
+    "groups": reference_queue,
+    "policy": "Investigate exact source records; never invent a target or merge by name."
+})
+
 triage_doc = {
     "schemaVersion": 2,
     "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
@@ -195,16 +226,22 @@ master = {
         "missingFiles": len(politician_audit.get("missingOrInvalidFiles", [])),
         "missingResearchRefs": len(politician_audit.get("missingResearchRefs", []))
     },
+    "referenceRepairQueue": {
+        "path": "data/integration/generated/reference-repair-queue.json",
+        "blobSha": queue_sha,
+        "targetGroupCount": len(reference_queue),
+        "occurrenceCount": sum(g["occurrenceCount"] for g in reference_queue)
+    },
     "priority": [
-        "Resolve the remaining 30 identity-critical source conflicts with original document provenance; do not auto-select a variant.",
-        "Map 2,232 auxiliary records across 1,604 source files into typed central registries or record precise non-registry reasons.",
-        "Resolve 135 dangling cross-registry references by checking target IDs and original source pointers.",
-        "Resolve operational root field variants and sidecar links after the canonical ID layer is stable.",
-        "Review all 453 shared PR #74 politician records without importing branch variants by name-only matching."
+        f"Investigate {len(reference_queue)} target groups covering {reference_issues} reference errors; fix exact source IDs or malformed reference shapes.",
+        f"Resolve {len(report.get('conflictingIds', []))} source identity conflicts using provenance.",
+        f"Classify {report.get('auxiliaryRecords', 0)} auxiliary records across {len(report.get('unintegratedSources', []))} unresolved source files.",
+        "Resolve root field variants and link operational sidecars without name-only identity inference.",
+        "Review shared PR #74 field variants without wholesale branch replacement."
     ],
     "migrationRule": "Unambiguous records and conservative field-wise merges are materialized; ambiguous scalar values remain field variants with provenance. Original source alternatives are retained.",
     "lastAudit": {
-        "date": "2026-11-22",
+        "date": now[:10],
         "sourceSnapshotCommit": snapshot,
         "sourceDataFiles": len(rows),
         "safeMergeCount": report.get("safeMergeCount", 0),

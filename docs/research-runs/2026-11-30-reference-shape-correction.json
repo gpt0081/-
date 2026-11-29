@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "type": "REFERENCE_SHAPE_CORRECTION",
+  "sourceCommit": "ab1409a61d29b4cb19513aa33ea8788e59d975c3",
+  "originalPath": "data/events/pass-257p-unkra-housing-finance-actions.json",
+  "originalBlobSha": "a98138b039caddaa015eb8934ff871b068215974",
+  "documentRegistryPath": "data/documents/pass-257p-unkra-housing-finance-primary-audit.json",
+  "documentRegistryBlobSha": "aa04480860d053334898a680736ac83d01832780",
+  "reason": "Five event records contained singleton nested arrays in document_ids and observed_by. Exact document IDs exist in the corresponding source registry. Only the array shape changes; historical statements, document identities, and attribution remain unchanged.",
+  "changes": [
+    {
+      "eventId": "evt-p257p-19530216-uk-hansard-private-report",
+      "field": "document_ids",
+      "before": [
+        [
+          "DOC-P257P-UK-HANSARD-19530216"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UK-HANSARD-19530216"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19530216-uk-hansard-private-report",
+      "field": "observed_by",
+      "before": [
+        [
+          "DOC-P257P-UK-HANSARD-19530216"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UK-HANSARD-19530216"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19540630-uk-hansard-130to40",
+      "field": "document_ids",
+      "before": [
+        [
+          "DOC-P257P-UK-HANSARD-19540630"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UK-HANSARD-19540630"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19540630-uk-hansard-130to40",
+      "field": "observed_by",
+      "before": [
+        [
+          "DOC-P257P-UK-HANSARD-19540630"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UK-HANSARD-19540630"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19541123-acabq-1954-audit",
+      "field": "document_ids",
+      "before": [
+        [
+          "DOC-P257P-UN-A2801-ACABQ-19541123"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UN-A2801-ACABQ-19541123"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19541123-acabq-1954-audit",
+      "field": "observed_by",
+      "before": [
+        [
+          "DOC-P257P-UN-A2801-ACABQ-19541123"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UN-A2801-ACABQ-19541123"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19541204-ga-880-finance",
+      "field": "document_ids",
+      "before": [
+        [
+          "DOC-P257P-UN-RES880-19541204"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UN-RES880-19541204"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19541204-ga-880-finance",
+      "field": "observed_by",
+      "before": [
+        [
+          "DOC-P257P-UN-RES880-19541204"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UN-RES880-19541204"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19550502-uk-contribution",
+      "field": "document_ids",
+      "before": [
+        [
+          "DOC-P257P-UK-HANSARD-19550502"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UK-HANSARD-19550502"
+      ]
+    },
+    {
+      "eventId": "evt-p257p-19550502-uk-contribution",
+      "field": "observed_by",
+      "before": [
+        [
+          "DOC-P257P-UK-HANSARD-19550502"
+        ]
+      ],
+      "after": [
+        "DOC-P257P-UK-HANSARD-19550502"
+      ]
+    }
+  ],
+  "verification": {
+    "eventCount": 39,
+    "uniqueAffectedEvents": 5,
+    "exactDocumentTargetsVerified": 5,
+    "changedFields": 10,
+    "fullWorkflowExecuted": false
+  }
+}
