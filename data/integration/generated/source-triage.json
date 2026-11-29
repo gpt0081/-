@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-29T18:15:43+00:00",
-  "sourceSnapshotCommit": "5fb648c2b8cb346c082851ebe8ef94b3f6c6fdbd",
-  "sourceTreeSha": "dcdc0d968e072056ff2e5d33d1e6008f864ad082",
-  "sourceFiles": 5189,
+  "updatedAt": "2026-11-29T21:22:57+00:00",
+  "sourceSnapshotCommit": "8ee94115ef93bbbf3cf9dff6ff9409aa57448f15",
+  "sourceTreeSha": "d7f8d285b3544737aaa27fa6a47a7378fa996e17",
+  "sourceFiles": 5190,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 81,
-    "CANONICAL_MATERIALIZED": 2227,
+    "CANONICAL_MATERIALIZED": 2228,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 10,
@@ -43210,6 +43210,28 @@
       "unintegratedReason": null
     },
     {
+      "path": "data/events/run168-election-network-restored.json",
+      "gitBlobSha": "cfaa9fc25a818318e4f52a3d99b2dc3af2bab598",
+      "sha256": "c3db32595238f39635e0a1c4b4f93f61cc1d9f555268f1df33c6e94427d2db0b",
+      "bytes": 5052,
+      "recordCounts": {
+        "documents": 0,
+        "claims": 0,
+        "events": 4,
+        "politicians": 0,
+        "organizations": 0,
+        "roles": 0
+      },
+      "targetLayer": "event_registry_source",
+      "targetRegistries": [
+        "events"
+      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
+      "unintegratedReason": null
+    },
+    {
       "path": "data/events/run168-november-un-foreign-events.json",
       "gitBlobSha": "dbe4277f6bd73938602c17046f223b37d7bd2352",
       "sha256": "9d2423b267f3b0cb908b551360b4492dadc0e93fed86dc6089033dc0537f9f08",
@@ -46675,9 +46697,9 @@
     },
     {
       "path": "data/events.json",
-      "gitBlobSha": "9ec687a37d17cfb9c5a4aff19c4a860f18dfd65a",
-      "sha256": "347ba3d163a95f20a4d692b14dbdf6906eae9263979e9da0cf90e7b00751af39",
-      "bytes": 8049025,
+      "gitBlobSha": "12204e93f849aeadb71eeb58781be1fcba75b4e7",
+      "sha256": "62c35a7aae5e9947ecb67ec6eda3d922a7157b581942cdbde14343cdaeb560b8",
+      "bytes": 8049441,
       "recordCounts": {
         "documents": 0,
         "claims": 0,

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "group": "data-events.json",
-  "sourceSnapshotCommit": "5fb648c2b8cb346c082851ebe8ef94b3f6c6fdbd",
-  "sourceTreeSha": "dcdc0d968e072056ff2e5d33d1e6008f864ad082",
-  "fileCount": 494,
+  "sourceSnapshotCommit": "8ee94115ef93bbbf3cf9dff6ff9409aa57448f15",
+  "sourceTreeSha": "d7f8d285b3544737aaa27fa6a47a7378fa996e17",
+  "fileCount": 495,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 3,
-    "CANONICAL_MATERIALIZED": 479,
+    "CANONICAL_MATERIALIZED": 480,
     "NON_JSON_SOURCE_PRESERVED": 4,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 8
   },
@@ -7441,6 +7441,28 @@
         "documents": 0,
         "claims": 0,
         "events": 20,
+        "politicians": 0,
+        "organizations": 0,
+        "roles": 0
+      },
+      "targetLayer": "event_registry_source",
+      "targetRegistries": [
+        "events"
+      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
+      "unintegratedReason": null
+    },
+    {
+      "path": "data/events/run168-election-network-restored.json",
+      "gitBlobSha": "cfaa9fc25a818318e4f52a3d99b2dc3af2bab598",
+      "sha256": "c3db32595238f39635e0a1c4b4f93f61cc1d9f555268f1df33c6e94427d2db0b",
+      "bytes": 5052,
+      "recordCounts": {
+        "documents": 0,
+        "claims": 0,
+        "events": 4,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
