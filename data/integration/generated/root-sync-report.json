@@ -3,10 +3,10 @@
   "generatedAt": "2026-11-30",
   "centralSync": "PARTIAL",
   "eventSync": {
-    "rootBefore": 6426,
+    "rootBefore": 6465,
     "canonicalMaterialized": 6059,
-    "added": 39,
-    "merged": 6020,
+    "added": 0,
+    "merged": 6059,
     "rootAfter": 6465,
     "missingCanonicalIdsAfterSync": [],
     "duplicateRootIds": [],
@@ -242,11 +242,11 @@
   },
   "politicianSync": {
     "rootBefore": 2158,
-    "canonicalMaterialized": 2101,
-    "added": 0,
+    "canonicalMaterialized": 2102,
+    "added": 1,
     "manualAdded": 0,
     "merged": 2101,
-    "rootAfter": 2158,
+    "rootAfter": 2159,
     "missingCanonicalIdsAfterSync": [],
     "fieldConflicts": [
       {
@@ -2083,6 +2083,14 @@
             "pointer": "/politicians/1"
           },
           {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/11"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/4"
+          },
+          {
             "path": "data/politicians/run220-dec1951-land-tax-actors.json",
             "pointer": "/actors/6"
           },
@@ -2498,6 +2506,14 @@
           {
             "path": "data/politicians/run213-augsep-actor-network.json",
             "pointer": "/politicians/9"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/8"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/2"
           },
           {
             "path": "data/politicians/run221-jan1952-actors.json",
@@ -3009,6 +3025,22 @@
             "pointer": "/politicians/18"
           },
           {
+            "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+            "pointer": "/records/4"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/7"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/3"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/12"
+          },
+          {
             "path": "data/politicians/run221b-jan1952-actors.json",
             "pointer": "/actors/4"
           },
@@ -3210,6 +3242,22 @@
           {
             "path": "data/politicians/run212-august-constitutional-reform-actor-network.json",
             "pointer": "/politicians/18"
+          },
+          {
+            "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+            "pointer": "/records/4"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/7"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/3"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/12"
           },
           {
             "path": "data/politicians/run221b-jan1952-actors.json",
@@ -7911,6 +7959,10 @@
             "pointer": "/politicians/8"
           },
           {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/5"
+          },
+          {
             "path": "data/research/branch-snapshots/pr74-data-politicians.json",
             "pointer": "/politicians/233"
           }
@@ -8359,6 +8411,14 @@
             "pointer": "/politicians/10"
           },
           {
+            "path": "data/politicians/run215-oct05-28-second-wave-actors.json",
+            "pointer": "/records/0"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/7"
+          },
+          {
             "path": "data/politicians/run221d-jan1952-actors.json",
             "pointer": "/actors/16"
           },
@@ -8385,6 +8445,10 @@
           {
             "path": "data/politicians/run212-august-constitutional-reform-actor-network.json",
             "pointer": "/politicians/32"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/9"
           },
           {
             "path": "data/politicians/run216-nov1951-second-wave-actors.json",
@@ -9443,6 +9507,14 @@
             "pointer": "/politicians/2"
           },
           {
+            "path": "data/politicians/run215-oct05-28-second-wave-actors.json",
+            "pointer": "/records/5"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/1"
+          },
+          {
             "path": "data/politicians/run221c-jan1952-actors.json",
             "pointer": "/actors/20"
           },
@@ -9521,6 +9593,30 @@
       },
       {
         "kind": "politicians",
+        "id": "cand-r215-jo-jeong-hun",
+        "field": "researchStatus",
+        "rootValue": "IDENTIFIED",
+        "incomingValue": "DISCOVERED",
+        "incomingProvenance": [
+          {
+            "path": "data/politicians/run215-oct05-28-second-wave-actors.json",
+            "pointer": "/records/3"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/6"
+          },
+          {
+            "path": "data/research/branch-snapshots/pr74-data-politicians.json",
+            "pointer": "/politicians/417"
+          }
+        ],
+        "decision": "PRESERVED_HIGHER_EXISTING_RESEARCH_STATUS",
+        "status": "RECONCILED_VARIANT",
+        "recordedAt": "2026-11-30"
+      },
+      {
+        "kind": "politicians",
         "id": "cand-r216-jang-seok-yun",
         "field": "researchStatus",
         "rootValue": "IDENTIFIED",
@@ -9554,6 +9650,10 @@
         "rootValue": "IDENTIFIED",
         "incomingValue": "DISCOVERED",
         "incomingProvenance": [
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/1"
+          },
           {
             "path": "data/politicians/run216-nov1951-second-wave-actors.json",
             "pointer": "/actors/18"
@@ -10615,6 +10715,10 @@
             "pointer": "/politicians/11"
           },
           {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/5"
+          },
+          {
             "path": "data/politicians/run221d-jan1952-actors.json",
             "pointer": "/actors/5"
           },
@@ -11324,6 +11428,14 @@
             "pointer": "/politicians/14"
           },
           {
+            "path": "data/politicians/run215-oct05-28-second-wave-actors.json",
+            "pointer": "/records/4"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/4"
+          },
+          {
             "path": "data/politicians/run220-dec1951-land-tax-actors.json",
             "pointer": "/actors/2"
           },
@@ -11990,6 +12102,10 @@
             "pointer": "/politicians/17"
           },
           {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/0"
+          },
+          {
             "path": "data/politicians/run221d-jan1952-actors.json",
             "pointer": "/actors/14"
           },
@@ -12174,6 +12290,10 @@
           {
             "path": "data/politicians/run214-september-actors.json",
             "pointer": "/politicians/3"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/2"
           },
           {
             "path": "data/research/branch-snapshots/pr74-data-politicians.json",
@@ -12448,6 +12568,10 @@
             "pointer": "/politicians/7"
           },
           {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/6"
+          },
+          {
             "path": "data/politicians/run221-jan1952-actors.json",
             "pointer": "/actors/1"
           },
@@ -12706,6 +12830,14 @@
           {
             "path": "data/politicians/run214-september-actors.json",
             "pointer": "/politicians/1"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/11"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/4"
           },
           {
             "path": "data/politicians/run220-dec1951-land-tax-actors.json",
@@ -13072,6 +13204,14 @@
             "pointer": "/politicians/9"
           },
           {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/8"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/2"
+          },
+          {
             "path": "data/politicians/run221-jan1952-actors.json",
             "pointer": "/actors/8"
           },
@@ -13156,6 +13296,10 @@
             "pointer": "/politicians/6"
           },
           {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/0"
+          },
+          {
             "path": "data/politicians/run216-nov1951-second-wave-actors.json",
             "pointer": "/actors/17"
           },
@@ -13212,6 +13356,10 @@
             "pointer": "/politicians/32"
           },
           {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/2"
+          },
+          {
             "path": "data/politicians/run221-jan1952-actors.json",
             "pointer": "/actors/2"
           },
@@ -13262,6 +13410,10 @@
           {
             "path": "data/politicians/run211-july21-31-actor-addendum.json",
             "pointer": "/politicians/14"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/9"
           },
           {
             "path": "data/politicians/run221b-jan1952-actors.json",
@@ -13326,6 +13478,10 @@
           {
             "path": "data/politicians/run212-august-constitutional-reform-actor-network.json",
             "pointer": "/politicians/33"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/11"
           },
           {
             "path": "data/politicians/run221c-jan1952-actors.json",
@@ -13514,6 +13670,10 @@
           {
             "path": "data/politicians/run214-september-actors.json",
             "pointer": "/politicians/4"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/12"
           },
           {
             "path": "data/politicians/run221d-jan1952-actors.json",
@@ -13930,6 +14090,34 @@
       },
       {
         "kind": "politicians",
+        "id": "pol-r149-cabinet-12",
+        "field": "researchStatus",
+        "rootValue": "IDENTIFIED",
+        "incomingValue": "DISCOVERED",
+        "incomingProvenance": [
+          {
+            "path": "data/politicians/run149-cabinet-candidates.json",
+            "pointer": "/people/11"
+          },
+          {
+            "path": "data/politicians/run213-aug25-31-actor-network.json",
+            "pointer": "/politicians/23"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/11"
+          },
+          {
+            "path": "data/research/branch-snapshots/pr74-data-politicians.json",
+            "pointer": "/politicians/101"
+          }
+        ],
+        "decision": "PRESERVED_HIGHER_EXISTING_RESEARCH_STATUS",
+        "status": "RECONCILED_VARIANT",
+        "recordedAt": "2026-11-30"
+      },
+      {
+        "kind": "politicians",
         "id": "pol-r164-bae-eun-hui",
         "field": "researchStatus",
         "rootValue": "IDENTIFIED",
@@ -14024,6 +14212,10 @@
             "pointer": "/people/10"
           },
           {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/3"
+          },
+          {
             "path": "data/politicians/run224-may1952-actors.json",
             "pointer": "/actors/15"
           },
@@ -14066,6 +14258,10 @@
           {
             "path": "data/politicians/run206-may-june1951-actor-network.json",
             "pointer": "/politicians/8"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/6"
           },
           {
             "path": "data/politicians/run224-may1952-actors.json",
@@ -14138,6 +14334,10 @@
           {
             "path": "data/politicians/run212-august-constitutional-reform-actor-network.json",
             "pointer": "/politicians/30"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/8"
           },
           {
             "path": "data/politicians/run221b-jan1952-actors.json",
@@ -14328,8 +14528,56 @@
             "pointer": "/politicians/5"
           },
           {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/17"
+          },
+          {
             "path": "data/research/branch-snapshots/pr74-data-politicians.json",
             "pointer": "/politicians/189"
+          }
+        ],
+        "decision": "PRESERVED_HIGHER_EXISTING_RESEARCH_STATUS",
+        "status": "RECONCILED_VARIANT",
+        "recordedAt": "2026-11-30"
+      },
+      {
+        "kind": "politicians",
+        "id": "pol-r164-lim-yeong-sin",
+        "field": "researchStatus",
+        "rootValue": "IDENTIFIED",
+        "incomingValue": "DISCOVERED",
+        "incomingProvenance": [
+          {
+            "path": "data/politicians/run164-1950-september-candidates.json",
+            "pointer": "/politicians/11"
+          },
+          {
+            "path": "data/politicians/run181-1949-domestic-actor-network.json",
+            "pointer": "/people/24"
+          },
+          {
+            "path": "data/politicians/run183b-statecraft-actors.json",
+            "pointer": "/people/0"
+          },
+          {
+            "path": "data/politicians/run210-july02-07-actor-network.json",
+            "pointer": "/politicians/15"
+          },
+          {
+            "path": "data/politicians/run211-july21-31-actor-addendum.json",
+            "pointer": "/politicians/5"
+          },
+          {
+            "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+            "pointer": "/records/2"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/10"
+          },
+          {
+            "path": "data/research/branch-snapshots/pr74-data-politicians.json",
+            "pointer": "/politicians/184"
           }
         ],
         "decision": "PRESERVED_HIGHER_EXISTING_RESEARCH_STATUS",
@@ -14556,6 +14804,10 @@
             "pointer": "/politicians/27"
           },
           {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/10"
+          },
+          {
             "path": "data/politicians/run221-jan1952-actors.json",
             "pointer": "/actors/0"
           },
@@ -14642,6 +14894,10 @@
           {
             "path": "data/politicians/run212-august-constitutional-reform-actor-network.json",
             "pointer": "/politicians/29"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/7"
           },
           {
             "path": "data/politicians/run220-dec1951-land-tax-actors.json",
@@ -15101,7 +15357,7 @@
         "id": "pol-r178b-jeong-hyeon-mo",
         "field": "researchStatus",
         "rootValue": "IDENTIFIED",
-        "incomingValue": "IDENTIFIED_CANDIDATE",
+        "incomingValue": "DISCOVERED",
         "incomingProvenance": [
           {
             "path": "data/politicians/run178b-1948-government-organization-actors.json",
@@ -15112,11 +15368,19 @@
             "pointer": "/politicians/24"
           },
           {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/18"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/1"
+          },
+          {
             "path": "data/research/branch-snapshots/pr74-data-politicians.json",
             "pointer": "/politicians/259"
           }
         ],
-        "decision": "NORMALIZED_TO_STANDARD_RESEARCH_STATUS",
+        "decision": "PRESERVED_HIGHER_EXISTING_RESEARCH_STATUS",
         "status": "RECONCILED_VARIANT",
         "recordedAt": "2026-11-30"
       },
@@ -16092,6 +16356,10 @@
             "pointer": "/politicians/1"
           },
           {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/8"
+          },
+          {
             "path": "data/politicians/run221c-jan1952-actors.json",
             "pointer": "/actors/16"
           },
@@ -16948,6 +17216,10 @@
             "pointer": "/politicians/10"
           },
           {
+            "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+            "pointer": "/records/3"
+          },
+          {
             "path": "data/politicians/run221b-jan1952-actors.json",
             "pointer": "/actors/0"
           },
@@ -17584,6 +17856,14 @@
         "incomingValue": "IDENTIFIED_FOREIGN_OBSERVATION",
         "incomingProvenance": [
           {
+            "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+            "pointer": "/records/0"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/15"
+          },
+          {
             "path": "data/research/branch-snapshots/pr74-data-politicians.json",
             "pointer": "/politicians/114"
           }
@@ -17722,6 +18002,22 @@
           {
             "path": "data/politicians/run212-august-constitutional-reform-actor-network.json",
             "pointer": "/politicians/18"
+          },
+          {
+            "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+            "pointer": "/records/4"
+          },
+          {
+            "path": "data/politicians/run215-oct1951-actors.json",
+            "pointer": "/actorRecords/7"
+          },
+          {
+            "path": "data/politicians/run216-nov1951-actors.json",
+            "pointer": "/actorRecords/3"
+          },
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/12"
           },
           {
             "path": "data/politicians/run221b-jan1952-actors.json",
@@ -18950,6 +19246,7 @@
           "data/politicians/run211-july16-20-actor-addendum.json",
           "data/politicians/run211-july21-31-actor-addendum.json",
           "data/politicians/run214-september-actors.json",
+          "data/politicians/run216-nov1951-actors.json",
           "data/politicians/run220-jan1952-actor-addendum.json",
           "data/politicians/run221d-jan1952-actors.json",
           "data/politicians/run222-febmar1952-actors.json",
@@ -19153,6 +19450,8 @@
           "data/politicians/run212-august-constitutional-reform-actor-network.json",
           "data/politicians/run213-aug25-31-actor-network.json",
           "data/politicians/run213-augsep-actor-network.json",
+          "data/politicians/run215-oct05-28-second-wave-actors.json",
+          "data/politicians/run216-nov1951-actors.json",
           "data/politicians/run224-may1952-actors.json",
           "data/politicians/run225-june1952-actors.json",
           "data/research/branch-snapshots/pr74-data-politicians.json"
@@ -19220,6 +19519,9 @@
           "data/politicians/run212-august-constitutional-reform-actor-network.json",
           "data/politicians/run213-augsep-actor-network.json",
           "data/politicians/run214-september-actors.json",
+          "data/politicians/run215-oct05-25-third-wave-actors.json",
+          "data/politicians/run215-oct05-28-second-wave-actors.json",
+          "data/politicians/run215-oct1951-actors.json",
           "data/research/branch-snapshots/pr74-data-politicians.json"
         ]
       },
@@ -19770,15 +20072,15 @@
     "status": "PARTIAL"
   },
   "rootFileHashes": {
-    "data/events.json": "26fd7129833ef70e427be79767cac0eba35a35c495a9cb422c3ef0ef3ef67836",
-    "data/politicians.json": "e5aef172bb72705a3375920403fc90e182960621d4b0fbca832fa768dc1a807d"
+    "data/events.json": "7edd770679770a73668bb1441d9574b2a4e4ddfd721524f9e93c29efce6d313d",
+    "data/politicians.json": "c3e19915c70e0823b12f0e88b4f0f46bdbf9b27b09117975b70c81a3c92c1e11"
   },
   "rootFileCounts": {
     "events": 6465,
-    "politicians": 2158
+    "politicians": 2159
   },
   "sourceIntegrationStatus": "FULL_INTEGRATION_INCOMPLETE",
   "sourceConflictedIds": 41,
-  "sourceAuxiliaryRecords": 2179,
+  "sourceAuxiliaryRecords": 2174,
   "policy": "Only named domestic person nodes enter the operational politician root. Foreign officials and collective/unresolved labels remain outside the domestic root. Stable candidate prefixes pol-, cand-, candidate- and candNNN- are supported. Safe field-wise merges retain source alternatives and field-variant history; no name-only identity merge. The six cand172- legacy snapshot IDs remain DISCOVERED pending source validation."
 }

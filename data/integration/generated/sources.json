@@ -46780,8 +46780,8 @@
     },
     {
       "path": "data/events.json",
-      "sha256": "01909e4746ff396289230432a7c8f591c67d8b42b0c0b40f8afe79dce0e0422e",
-      "bytes": 8088373,
+      "sha256": "26fd7129833ef70e427be79767cac0eba35a35c495a9cb422c3ef0ef3ef67836",
+      "bytes": 8132999,
       "status": "OPERATIONAL_ROOT_PRESERVED",
       "targetLayer": "operational_root",
       "targetRegistries": [
@@ -61159,7 +61159,7 @@
       "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
       "sha256": "c759dc42b13fd51d67f732651289551d66d3c1ec1e30e4f043bed8acfc7612e4",
       "bytes": 3361,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -61169,22 +61169,21 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 6,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 6,
+        "conflicted": 0
       }
     },
     {
       "path": "data/politicians/run215-oct05-28-second-wave-actors.json",
       "sha256": "14b49fb1a09453000083bd7bf91e4c0ab2a828b10711682e871b7475ae7f4275",
       "bytes": 5241,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CONFLICT_REVIEW_REQUIRED",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -61194,22 +61193,21 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 8,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 7,
+        "conflicted": 1
       }
     },
     {
       "path": "data/politicians/run215-oct1951-actors.json",
       "sha256": "26327d8e25e864c68867bc11fedc220a6b5008ad2a4243a8afc783628d68ee2d",
       "bytes": 18236,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -61219,15 +61217,14 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 12,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 12,
+        "conflicted": 0
       }
     },
     {
@@ -61258,7 +61255,7 @@
       "path": "data/politicians/run216-nov1951-actors.json",
       "sha256": "a55f51d33d13a00f1443e872311b2ed062b6216564f86bd732ee1fe381696afe",
       "bytes": 27279,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -61268,15 +61265,14 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 19,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 19,
+        "conflicted": 0
       }
     },
     {
@@ -61307,7 +61303,7 @@
       "path": "data/politicians/run217-dec1951-party-actors.json",
       "sha256": "b5af5642629d841cbe0f4df612389a6f06e2907fef8d9082f3e863901fdfa81a",
       "bytes": 17204,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -61317,15 +61313,14 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 13,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 13,
+        "conflicted": 0
       }
     },
     {
