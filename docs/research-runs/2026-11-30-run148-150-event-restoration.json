@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "type": "EXACT_EVENT_RESTORATION",
+  "date": "2026-11-30",
+  "baseCommit": "1c5dbda28d6d1e9c746ed0b5a73c8ed0073a1ac2",
+  "sourceReport": {
+    "path": "data/integration/generated/recovery-report.json",
+    "blobSha": "730647c9d51160f62b4a74d6905a4f2ec85fc9a6",
+    "checkoutCommit": "0546c2c93d35b0c12c313f291a385f37eab91d97",
+    "workflowRun": 46358670829
+  },
+  "targetRegistry": "data/events/run148-150-recovered-events.json",
+  "verifiedOriginalSnapshots": [
+    "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+    "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0"
+  ],
+  "verification": "Each payload and blob SHA directly matched both pinned source snapshots at the recorded JSON pointers. GitHub planner checked current generated and operational registry IDs and explicit typed references; 10 unit tests and independent recovery gate passed. Historical assertions and evidence statuses unchanged; no independent historical verification.",
+  "restored": [
+    {
+      "id": "evt-r149-cabinet-signature-comparison",
+      "expectedReferenceRepairs": 14,
+      "sha256": "11a7a0d16ac841fac7bb09396993f99326d17bc46ac5e1ce791ab905bf1ba7d3",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/106"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/106"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148-sept8",
+      "expectedReferenceRepairs": 9,
+      "sha256": "0c22a088c9d931a4f98693cbe6bb63a9de20af078588cf042b5f478a83ee7fcd",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/79"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/79"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148-nov29",
+      "expectedReferenceRepairs": 6,
+      "sha256": "dd8bb0210af93c3b286a2fb28a32fd859f68c0b913752a875026c076f58c9a6c",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/81"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/81"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148-senate-secret",
+      "expectedReferenceRepairs": 3,
+      "sha256": "bf65c29c4a2335e3ffff49f24f42fef177f99fb3cc12d8e3b7106a84e830fede",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/70"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/70"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19560813-seoul-election",
+      "expectedReferenceRepairs": 3,
+      "sha256": "4668dc7de2bda07cb455fbc7b9fdb08f6579c775a03ecc43d401d24680ef2896",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/144"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/144"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148-nov27",
+      "expectedReferenceRepairs": 2,
+      "sha256": "cd55a20f4026bd3f977370be16330f4e145a064163f97cf16d582902acc538f1",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/80"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/80"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148-senate-schedule",
+      "expectedReferenceRepairs": 2,
+      "sha256": "318fd2aa2c06b68c28442655df6c4a648460ee7e8180f29b65f24921f92e42cd",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/71"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/71"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550914-daegu-press-attack",
+      "expectedReferenceRepairs": 2,
+      "sha256": "bc302b662d2d47c17ae1a2584961233c942d21fa6bb2c666a4a5eee139227b2b",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/116"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/116"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550914-nnsc-field-observation",
+      "expectedReferenceRepairs": 2,
+      "sha256": "a6d160a4dd461df6431eb4142f1d6abe7f33ed7c2522481d46ebbf0b1f0c20e6",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/129"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/129"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550920-assembly-inquiry",
+      "expectedReferenceRepairs": 2,
+      "sha256": "98b0b535ef51fca9721d5c554fcae348adf4f4e3f4bc0ca663df74b4149de0d7",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/118"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/118"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19560328-democratic-nomination",
+      "expectedReferenceRepairs": 2,
+      "sha256": "c877a86de3615f60fb2d3fb3db029d6da7b037ede2791db68598c9515e354ba4",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/122"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/122"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148b-unesco-committee",
+      "expectedReferenceRepairs": 1,
+      "sha256": "c68f341d6a9a94da7b114cef690b1e35542780288adb954144bb084992c72aa8",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/90"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/90"
+        }
+      ]
+    },
+    {
+      "id": "evt-r148b-unkra-agreement",
+      "expectedReferenceRepairs": 1,
+      "sha256": "93504efc2c5ccee7f356958d4d8a46dbcf535b062193a1beffb485cb26bae557",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/91"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/91"
+        }
+      ]
+    },
+    {
+      "id": "evt-r149-local-law388",
+      "expectedReferenceRepairs": 1,
+      "sha256": "1ebd70c9fc1605520e6943abd021ddf025956e83a15c012e668469f876ba2dd3",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/105"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/105"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550811-nnsc-meeting",
+      "expectedReferenceRepairs": 1,
+      "sha256": "ffcb3840c41a24fbace631e93441e59a5cbe0c50cc525e43e2eb14182407b8c3",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/127"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/127"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550820-nnsc-peace-statement",
+      "expectedReferenceRepairs": 1,
+      "sha256": "81bf6e9d7b8afef03f65f1e159b0e710ef624314cdf4971a873b7077d7a4c03b",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/113"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/113"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550820-paik-return",
+      "expectedReferenceRepairs": 1,
+      "sha256": "9b78af20e3ccf66ef61844e958dc7d4cd439397f46dd3f4de230e66b39cdefe7",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/140"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/140"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550903-rhee-letter",
+      "expectedReferenceRepairs": 1,
+      "sha256": "b457f22000ba208f3f022b3e1f4df1005fd35ae2929353ec9f17fcba642e4b86",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/128"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/128"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550910-daegu-visit",
+      "expectedReferenceRepairs": 1,
+      "sha256": "f53ce5c2e1ce1a08d37e2356b77f8af235079ad56ea94769c00872840b224c2f",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/114"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/114"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19550915-mungyeong-rail",
+      "expectedReferenceRepairs": 1,
+      "sha256": "663630b8bb076be9af5ce7f99c33a5318ea5adf7a4b50ba61e9de2240d33929e",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/123"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/123"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19560429-poster-directive",
+      "expectedReferenceRepairs": 1,
+      "sha256": "6b3b04a694ef6d453412ad9ff6eed2b958d89cbbd372cd37af7491541467a70d",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/121"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/121"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19560905-seoul-council",
+      "expectedReferenceRepairs": 1,
+      "sha256": "b55c68cdec841c8f6771e4ea8243d4eea93209310a79d62e9457d6b3788ef06f",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/145"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/145"
+        }
+      ]
+    },
+    {
+      "id": "evt-r150-19561109-oir-succession",
+      "expectedReferenceRepairs": 1,
+      "sha256": "f047008ab69f7b00e6f3560095b5e28ca8ae39941dffd90806f8f251126ea662",
+      "sources": [
+        {
+          "blobSha": "dbebb431d0b2e177900c67e87677a4c4aa6ce794",
+          "commit": "257b411e1f816002ac7e1f15492ed48bbf3e72c1",
+          "path": "data/events.json",
+          "pointer": "/events/146"
+        },
+        {
+          "blobSha": "52e3c08742e47e53fd2772470cf2227af71de79c",
+          "commit": "c23e4bb27b78782b63d6f3ab4d1991b48f16adf0",
+          "path": "data/events.json",
+          "pointer": "/events/146"
+        }
+      ]
+    }
+  ],
+  "expectedReferenceRepairs": 59,
+  "remaining": [
+    {
+      "id": "d117-aks-baeknakjun",
+      "kind": "documents",
+      "occurrences": 2
+    },
+    {
+      "id": "frus-1953-605",
+      "kind": "documents",
+      "occurrences": 2
+    },
+    {
+      "id": "evt-p244g-1960-0429-committee-members",
+      "kind": "events",
+      "occurrences": 2
+    },
+    {
+      "id": "evt-p244g-1960-0503-committee-chair",
+      "kind": "events",
+      "occurrences": 2
+    },
+    {
+      "id": "evt-p244g-1960-0511-constitutional-proposal",
+      "kind": "events",
+      "occurrences": 1
+    },
+    {
+      "id": "evt-r149-chang-safety",
+      "kind": "events",
+      "occurrences": 1
+    },
+    {
+      "id": "evt107-pa-354",
+      "kind": "events",
+      "occurrences": 1
+    },
+    {
+      "id": "evt107-pa-363",
+      "kind": "events",
+      "occurrences": 1
+    },
+    {
+      "id": "evt107-pa-370",
+      "kind": "events",
+      "occurrences": 1
+    }
+  ],
+  "fullPostMergeAudit": "PENDING",
+  "historicalVerification": "NOT_PERFORMED"
+}
