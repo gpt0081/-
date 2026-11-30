@@ -379,6 +379,18 @@ def extract_additional_registry_collections(obj, allowed_kinds):
     document_descriptors = ("title", "originalLocation", "original_location", "url",
                             "documentNumber", "document_number")
     if "documents" in allowed_kinds:
+        # Run144 FRUS catalog: preserve exact source rows and array offsets.
+        # A mixed or unrecognized array remains auxiliary, not partially indexed.
+        opened = obj.get("directOpened")
+        if obj.get("source") == "FRUS" and isinstance(opened, list) and opened and all(
+            isinstance(item, dict)
+            and isinstance(item.get("id"), str)
+            and re.fullmatch(r"frus-1953-\d+", item["id"])
+            and item.get("url") == "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d" + item["id"].rsplit("-", 1)[1]
+            and item.get("kind") in ("original", "editorial")
+            for item in opened
+        ) and len({item["id"] for item in opened}) == len(opened):
+            extracted.append(("documents", "directOpened", opened))
         for field in ("sources", "metadataOnly", "metadata_only", "records",
                       "sourceDocuments", "documentSources"):
             items = obj.get(field)

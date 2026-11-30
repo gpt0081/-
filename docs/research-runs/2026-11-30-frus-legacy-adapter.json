@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "baseCommit": "8d9c0360eb2d9cec05ff952eea0f9d723ecd57aa",
+  "previousAuditRun": 46365956777,
+  "source": {
+    "path": "data/documents/run144-frus-june1953.json",
+    "blobSha": "2f5c1b718e282be3d467cec76af6851fcd2928ee",
+    "collection": "directOpened",
+    "recordCount": 38,
+    "exactTarget": "frus-1953-605",
+    "pointer": "/directOpened/12"
+  },
+  "prior": {
+    "referenceIssues": 6,
+    "conflicts": 41,
+    "unintegrated": 1563
+  },
+  "change": "Explicit FRUS legacy collection adapter, exact rows without transformation. Reject malformed or duplicate batches. Relocate existing test runner to end so previously defined late tests actually execute.",
+  "expected": "Two dangling references may resolve; 38 source rows eligible for integration, actual canonical delta/conflicts pending audit.",
+  "remaining": [
+    "evt-r149-chang-safety",
+    "evt107-pa-354",
+    "evt107-pa-363",
+    "evt107-pa-370"
+  ],
+  "historicalVerification": "NOT_PERFORMED",
+  "postMergeAudit": "PENDING"
+}
