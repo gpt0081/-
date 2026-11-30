@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "type": "EXACT_REFERENCE_CORRECTION",
+  "baseCommit": "1fce7b811402d1b9cd7918b0527b81bd4fc6f2ad",
+  "previousAuditRun": 46364848144,
+  "priorAudit": {
+    "referenceIssues": 13,
+    "targetGroups": 9
+  },
+  "originalFiles": [
+    {
+      "path": "data/politicians/pass-244g-1960-drafting-actors.json",
+      "blobSha": "c3ac78de367a557cc2445b870a9f9efecfca7029"
+    },
+    {
+      "path": "data/events/run117-education-implementation.json",
+      "blobSha": "2fd9c40e120ded1837303898fe7dcce8b3823789"
+    },
+    {
+      "path": "data/politicians/run117-baeknakjun.json",
+      "blobSha": "65a4bd99128326aa97905db65292aeb2fc27a194"
+    }
+  ],
+  "changes": [
+    {
+      "path": "data/politicians/pass-244g-1960-drafting-actors.json",
+      "pointer": "/actors/0/event_ids/0",
+      "actor": "cand-p244g-jeong-heon-ju",
+      "before": "evt-p244g-1960-0503-committee-chair",
+      "after": "evt-p244g-1960-0503-chair-succession",
+      "evidence": {
+        "path": "data/events/pass-244d-1958-1960-bicameral-and-drafting.json",
+        "blobSha": "2eafde9a1fe0f129852ab17278ea1edfc2a8fe58",
+        "date": "1960-05-03",
+        "name": "엄상섭 사망과 정헌주 위원장·한근조 보충",
+        "sharedDocumentIds": [
+          "DOC-P244G-NIKH-CONSTITUTION",
+          "DOC-P244G-NAK-CONSTITUTION"
+        ],
+        "uncertainty": "위원장 승계·보충 선임 원국회 의결 미확보"
+      }
+    },
+    {
+      "path": "data/politicians/pass-244g-1960-drafting-actors.json",
+      "pointer": "/actors/0/event_ids/1",
+      "actor": "cand-p244g-jeong-heon-ju",
+      "before": "evt-p244g-1960-0511-constitutional-proposal",
+      "after": "evt-p244g-1960-0511-amendment-proposal",
+      "evidence": {
+        "path": "data/events/pass-244d-1958-1960-bicameral-and-drafting.json",
+        "blobSha": "2eafde9a1fe0f129852ab17278ea1edfc2a8fe58",
+        "date": "1960-05-11",
+        "name": "정헌주 외 174인 헌법개정안 제출",
+        "sharedDocumentIds": [
+          "DOC-P244G-NIKH-CONSTITUTION"
+        ],
+        "uncertainty": "국회 제35회 1960-05-11 제출원본 및 175명 전체 서명 명부 미열람"
+      }
+    },
+    {
+      "path": "data/politicians/pass-244g-1960-drafting-actors.json",
+      "pointer": "/actors/1/event_ids/0",
+      "actor": "cand-p244g-han-geun-jo",
+      "before": "evt-p244g-1960-0503-committee-chair",
+      "after": "evt-p244g-1960-0503-chair-succession",
+      "evidence": {
+        "path": "data/events/pass-244d-1958-1960-bicameral-and-drafting.json",
+        "blobSha": "2eafde9a1fe0f129852ab17278ea1edfc2a8fe58",
+        "date": "1960-05-03",
+        "name": "엄상섭 사망과 정헌주 위원장·한근조 보충",
+        "sharedDocumentIds": [
+          "DOC-P244G-NAK-CONSTITUTION"
+        ],
+        "uncertainty": "위원장 승계·보충 선임 원국회 의결 미확보"
+      }
+    },
+    {
+      "path": "data/politicians/pass-244g-1960-drafting-actors.json",
+      "pointer": "/actors/2/event_ids/0",
+      "actor": "cand-p244g-lee-hyeong-mo",
+      "before": "evt-p244g-1960-0429-committee-members",
+      "after": "evt-p244g-1960-0429-drafting-committee",
+      "evidence": {
+        "path": "data/events/pass-244d-1958-1960-bicameral-and-drafting.json",
+        "blobSha": "2eafde9a1fe0f129852ab17278ea1edfc2a8fe58",
+        "date": "1960-04-29",
+        "name": "개헌기초위원회 여야·무소속 인선",
+        "sharedDocumentIds": [
+          "DOC-P244G-NIKH-CONSTITUTION",
+          "DOC-P244G-NAK-CONSTITUTION"
+        ],
+        "uncertainty": "진형하는 민주당 내부 5인 소위, 정식 9인 개헌기초위원과 구분"
+      }
+    },
+    {
+      "path": "data/politicians/pass-244g-1960-drafting-actors.json",
+      "pointer": "/actors/3/event_ids/0",
+      "actor": "cand-p244g-jin-hyeong-ha",
+      "before": "evt-p244g-1960-0429-committee-members",
+      "after": "evt-p244g-1960-0429-drafting-committee",
+      "evidence": {
+        "path": "data/events/pass-244d-1958-1960-bicameral-and-drafting.json",
+        "blobSha": "2eafde9a1fe0f129852ab17278ea1edfc2a8fe58",
+        "date": "1960-04-29",
+        "name": "개헌기초위원회 여야·무소속 인선",
+        "sharedDocumentIds": [
+          "DOC-P244G-NAK-CONSTITUTION"
+        ],
+        "uncertainty": "진형하는 민주당 내부 5인 소위, 정식 9인 개헌기초위원과 구분"
+      }
+    },
+    {
+      "path": "data/events/run117-education-implementation.json",
+      "pointer": "/events/2/documentIds/1",
+      "id": "evt117-edu-19500601-ceremony",
+      "before": "d117-aks-baeknakjun",
+      "after": "DOC-P247B-AKS-BAEK",
+      "evidence": {
+        "sourcePath": "data/research/run117-education-identity-source.json",
+        "sourceBlobSha": "b6c4d6b13a7d1a6d6951988e1d0b3e64f55ec8c5",
+        "documentPath": "data/documents/pass-247b-succession-and-administration.json",
+        "documentBlobSha": "1709b6700b4a85e44626abcedb63308481fc7eaf",
+        "identicalUrl": "https://encykorea.aks.ac.kr/Article/E0022020",
+        "scope": "Same archived biography URL; no new original-text verification."
+      }
+    },
+    {
+      "path": "data/politicians/run117-baeknakjun.json",
+      "pointer": "/politicians/0/evidenceDocumentIds/1",
+      "id": "pol-baek-nak-jun",
+      "before": "d117-aks-baeknakjun",
+      "after": "DOC-P247B-AKS-BAEK",
+      "evidence": {
+        "sourcePath": "data/research/run117-education-identity-source.json",
+        "sourceBlobSha": "b6c4d6b13a7d1a6d6951988e1d0b3e64f55ec8c5",
+        "documentPath": "data/documents/pass-247b-succession-and-administration.json",
+        "documentBlobSha": "1709b6700b4a85e44626abcedb63308481fc7eaf",
+        "identicalUrl": "https://encykorea.aks.ac.kr/Article/E0022020",
+        "scope": "Same archived biography URL; no new original-text verification."
+      }
+    }
+  ],
+  "policy": "Only references changed; no event creation, no new historical claim, no promotion. April 29 event explicitly distinguishes Jin's party subcommittee from official drafting committee. Original sourceId retained in research source; no historical provenance erased.",
+  "expectedReferenceIssuesAfter": 6,
+  "expectedTargetGroupsAfter": 5,
+  "postMergeAudit": "PENDING",
+  "historicalVerification": "NOT_PERFORMED",
+  "next": [
+    "frus-1953-605",
+    "evt-r149-chang-safety",
+    "evt107-pa-354",
+    "evt107-pa-363",
+    "evt107-pa-370"
+  ]
+}
