@@ -102,6 +102,29 @@ def build(root, triage, report):
             "conflictReasons":dict(sorted(Counter(r.get("mergeReview",{}).get("reason") or "UNKNOWN" for r in conflicts).items())),
             "errors":errors,"policy":"Read-only candidate hints; counts may overlap across registry types. No integration or historical verification implied."}
 
+def compact_summary(result):
+    # Keep the full per-file evidence queue; expose small navigable priorities.
+    buckets = defaultdict(lambda: {"files": set(), "rows": 0, "examples": []})
+    for row in result["files"]:
+        for candidate in row["candidates"]:
+            key = (row["targetLayer"], candidate["field"], candidate["kind"])
+            b = buckets[key]
+            b["files"].add(row["path"])
+            b["rows"] += candidate["candidateRows"]
+            if len(b["examples"]) < 5:
+                b["examples"].append(row["path"])
+    priorities = [{"targetLayer":key[0],"field":key[1],"kind":key[2],
+                   "fileCount":len(b["files"]),"candidateRowOccurrences":b["rows"],
+                   "examples":b["examples"]} for key,b in buckets.items()]
+    priorities.sort(key=lambda x:(-x["fileCount"],-x["candidateRowOccurrences"],str(x["targetLayer"]),x["field"],x["kind"]))
+    return {**{k:result[k] for k in ("schemaVersion","sourceSnapshotCommit","sourceInventoryCount",
+                "unresolvedFileCount","statusCounts","schemaGroupCount","conflictCount","conflictReasons")},
+            "fieldPriorityCount":len(priorities),"topFieldPriorities":priorities[:25],
+            "topSchemaGroups":[{k:v for k,v in g.items() if k!="files"} | {"examples":g["files"][:3]}
+                               for g in result["schemaGroups"][:10]],
+            "errorCount":len(result["errors"]),"fullReport":"data/integration/generated/backlog-schema-queue.json",
+            "policy":result["policy"]}
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root",type=Path,default=Path(__file__).resolve().parents[1])
@@ -112,6 +135,10 @@ def main():
     tmp = dest.with_suffix(".tmp")
     tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     tmp.replace(dest)
+    summary = out/"backlog-schema-summary.json"
+    summary_tmp = summary.with_suffix(".tmp")
+    summary_tmp.write_text(json.dumps(compact_summary(result),ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+    summary_tmp.replace(summary)
     print(json.dumps({k:result[k] for k in ("unresolvedFileCount","schemaGroupCount","statusCounts","conflictCount","conflictReasons")},ensure_ascii=False))
     if result["errors"]:
         raise SystemExit(2)
