@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "baseCommit": "8020ecb8827bdfc4cb17c3e626a4086334c068a7",
+  "verifiedPrior": {
+    "run": 46370691320,
+    "referenceIssues": 4,
+    "conflicts": 41,
+    "unintegrated": 1551,
+    "documents": 12317,
+    "events": 6059,
+    "politicians": 2247
+  },
+  "sourceFiles": [
+    {
+      "path": "data/politicians/run215-oct1951-actors.json",
+      "blobSha": "4c798eb45edef4f2ed8ee554a48de4435ece145e",
+      "rows": 12
+    },
+    {
+      "path": "data/politicians/run216-nov1951-actors.json",
+      "blobSha": "77cc1878da6189aede56210e7c61d653bafb1266",
+      "rows": 19
+    },
+    {
+      "path": "data/politicians/run217-dec1951-party-actors.json",
+      "blobSha": "ec09d6deaf54ba463d992152fd2d023c2a5525b2",
+      "rows": 13
+    },
+    {
+      "path": "data/politicians/run215-oct05-25-third-wave-actors.json",
+      "blobSha": "e7d6a5e039a29a9fbb5d2a5fb2eec5fa37716fc5",
+      "rows": 6
+    },
+    {
+      "path": "data/politicians/run215-oct05-28-second-wave-actors.json",
+      "blobSha": "b454556fdfc665d3b18469da2f3942e8d887ea4b",
+      "rows": 8
+    }
+  ],
+  "candidateRows": 58,
+  "policy": "Exact source payloads and stable IDs only; original array offsets preserved; no name-only merging or historical verification. Existing conservative merge and conflict gates unchanged. Actual canonical and conflict outcomes pending.",
+  "next": "Check Actions regression tests, canonical delta, root sync and reference/conflict changes. If regressions occur, isolate responsible source. Investigate remaining actor overlays and missing event IDs.",
+  "postMergeAudit": "PENDING"
+}

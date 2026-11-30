@@ -204,6 +204,29 @@ def test_reviewed_action_batches_preserve_payload_and_reject_mixed():
     assert extract_additional_registry_collections(dict(obj, actions=[row, dict(row, id="act114b-invalid", documentIds=[])]), {"events"}, path) == []
 
 
+def test_reviewed_actor_overlay_preserves_exact_records_without_name_merge():
+    first = {"id": "cand-test-a", "name": "동명이인", "researchStatus": "DISCOVERED",
+             "evidenceDocumentIds": ["doc-a"], "eventIds": ["evt-a"]}
+    second = dict(first, id="cand-test-b", researchStatus="IDENTIFIED")
+    path = "data/politicians/run215-oct1951-actors.json"
+    obj = {"run": 215, "actorRecords": [first, second]}
+    assert extract_additional_registry_collections(obj, {"politicians"}, path) == [
+        ("politicians", "actorRecords", [first, second])]
+    assert extract_additional_registry_collections(obj, {"documents"}, path) == []
+    assert extract_additional_registry_collections(obj, {"politicians"}, "data/research/test.json") == []
+    assert extract_additional_registry_collections(dict(obj, run=216), {"politicians"}, path) == []
+    assert extract_additional_registry_collections(dict(obj, actorRecords=[first, first]), {"politicians"}, path) == []
+    for bad in (dict(second, eventIds=[]), dict(second, evidenceDocumentIds=[["doc-b"]]),
+                dict(second, name=""), dict(second, id="org-test")):
+        assert extract_additional_registry_collections(dict(obj, actorRecords=[first, bad]), {"politicians"}, path) == []
+
+def test_reviewed_actor_addendum_keeps_original_field_and_status():
+    row = {"id": "pol-test-a", "name": "test", "researchStatus": "REUSE_EXISTING_ID",
+           "evidenceDocumentIds": ["doc-a"], "eventIds": ["evt-a"], "role": "reported"}
+    obj = {"run": 215, "records": [row]}
+    path = "data/politicians/run215-oct05-28-second-wave-actors.json"
+    assert extract_additional_registry_collections(obj, {"politicians"}, path) == [("politicians", "records", [row])]
+
 if __name__ == "__main__":
     tests = [value for name, value in sorted(globals().items())
              if name.startswith("test_") and callable(value)]

@@ -416,6 +416,28 @@ def _reviewed_legacy_collections(obj, allowed_kinds, source_path):
             if items is not None:
                 yield ("documents", "directlyOpened", items)
 
+    # Actor overlays explicitly reviewed against the original source schema.
+    # Keep stable IDs, evidence boundaries and research status verbatim.
+    actor_sources = {
+        "data/politicians/run215-oct1951-actors.json": (215, "actorRecords"),
+        "data/politicians/run216-nov1951-actors.json": (216, "actorRecords"),
+        "data/politicians/run217-dec1951-party-actors.json": (217, "actorRecords"),
+        "data/politicians/run215-oct05-25-third-wave-actors.json": (215, "records"),
+        "data/politicians/run215-oct05-28-second-wave-actors.json": (215, "records"),
+    }
+    if "politicians" in allowed_kinds and source_path in actor_sources:
+        run, field = actor_sources[source_path]
+        def valid_actor(row):
+            return (obj.get("run") == run
+                    and bool(re.fullmatch(r"(?:pol|cand)-[A-Za-z0-9-]+", row["id"]))
+                    and isinstance(row.get("name"), str) and bool(row["name"].strip())
+                    and all(isinstance(row.get(key), list) and bool(row[key])
+                            and all(isinstance(ref, str) and bool(ref.strip()) for ref in row[key])
+                            for key in ("evidenceDocumentIds", "eventIds")))
+        items = batch(field, valid_actor)
+        if items is not None:
+            yield ("politicians", field, items)
+
     action_prefixes = {
         "data/events/run113-15principles-policy-actions.json": (113, "evt113-"),
         "data/events/run114-institutional-actions.json": (114, "evt114-"),
