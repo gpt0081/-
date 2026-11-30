@@ -13,7 +13,7 @@
     "candidatePoliticianIds": 1528,
     "relatedClaimIds": 139,
     "relatedDocumentIds": 2513,
-    "relatedEventIds": 2326,
+    "relatedEventIds": 2334,
     "relatedOrganizationIds": 1,
     "relatedRoleIds": 0
   },
@@ -910,14 +910,16 @@
       "sha256": "dfe162902e3e0990ea15fb0d8fd40d916247f838378f86c7422cc444e0856da8",
       "layer": "annals",
       "candidatePoliticianIds": [],
-      "relatedEventIds": [],
+      "relatedEventIds": [
+        "evt-r150-19550820-nnsc-peace-statement"
+      ],
       "relatedDocumentIds": [
         "d150-pa-19550820"
       ],
       "relatedClaimIds": [],
       "relatedOrganizationIds": [],
       "relatedRoleIds": [],
-      "status": "EXPLICITLY_LINKED"
+      "status": "EXPLICITLY_MULTI_LINKED"
     },
     {
       "source": "data/annals/1955-frus-economic-diplomatic-run150.md",
@@ -8124,7 +8126,10 @@
       "candidatePoliticianIds": [
         "pol-rhee-syngman"
       ],
-      "relatedEventIds": [],
+      "relatedEventIds": [
+        "evt-r150-19550820-nnsc-peace-statement",
+        "evt-r150-19550914-daegu-press-attack"
+      ],
       "relatedDocumentIds": [
         "d150-aks-daegu",
         "d150-kdemo-daegu",
@@ -12863,7 +12868,13 @@
       "sha256": "e4b193a8aaa00e689f0d1953aa0134d47ca771c93bb02646d4b4ee57f8711e2b",
       "layer": "lead_queue",
       "candidatePoliticianIds": [],
-      "relatedEventIds": [],
+      "relatedEventIds": [
+        "evt-r150-19550910-daegu-visit",
+        "evt-r150-19550914-daegu-press-attack",
+        "evt-r150-19550915-mungyeong-rail",
+        "evt-r150-19550920-assembly-inquiry",
+        "evt-r150-19560328-democratic-nomination"
+      ],
       "relatedDocumentIds": [
         "d150-kdemo-diesel",
         "d150-na-choi-court"

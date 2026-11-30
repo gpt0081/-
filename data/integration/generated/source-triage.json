@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-30T05:18:44+00:00",
-  "sourceSnapshotCommit": "0546c2c93d35b0c12c313f291a385f37eab91d97",
-  "sourceTreeSha": "dde094ccb0886b92630dc95d2d502d8d7c521dd4",
-  "sourceFiles": 5190,
+  "updatedAt": "2026-11-30T05:32:34+00:00",
+  "sourceSnapshotCommit": "d2c6c8a95c6fe0dbd525afc40affd79bf1fadbac",
+  "sourceTreeSha": "4335845839973b82f3f737aa0295b3c1fc935949",
+  "sourceFiles": 5191,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 81,
-    "CANONICAL_MATERIALIZED": 2228,
+    "CANONICAL_MATERIALIZED": 2229,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 10,
@@ -42352,6 +42352,28 @@
       "unintegratedReason": null
     },
     {
+      "path": "data/events/run148-150-recovered-events.json",
+      "gitBlobSha": "d3f36a874cb4f47d375b80dd00a9aaab3e8d8cf4",
+      "sha256": "e24309e4765be6028c81408479f78381d77851822e5516da7eaf91c5079f4b7d",
+      "bytes": 19182,
+      "recordCounts": {
+        "documents": 0,
+        "claims": 0,
+        "events": 23,
+        "politicians": 0,
+        "organizations": 0,
+        "roles": 0
+      },
+      "targetLayer": "event_registry_source",
+      "targetRegistries": [
+        "events"
+      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
+      "unintegratedReason": null
+    },
+    {
       "path": "data/events/run149-1955-56-domestic.json",
       "gitBlobSha": "add5d97d0fc45687b50da07a625bba335088da7c",
       "sha256": "c75ee451b1128d34fc2d6372058fc2ed005d004b7df144ebaa47c0a39f91b8f5",
@@ -46697,7 +46719,7 @@
     },
     {
       "path": "data/events.json",
-      "gitBlobSha": "a9b3450fc0b6a0bee83422b3230be191af4d663f",
+      "gitBlobSha": "3a76f046204028416c94fe8aced036d7e2dc9660",
       "sha256": "779d3eee63c03e19c08a8acf99835043074e8b5b9dd9017ca83900328dcfd872",
       "bytes": 8056614,
       "recordCounts": {
