@@ -5,6 +5,8 @@ on:
     paths:
       - 'scripts/integrate_all.py'
       - 'scripts/integration_merge.py'
+      - 'scripts/recover_missing.py'
+      - 'scripts/test_recovery.py'
       - 'scripts/test_integration_merge.py'
       - 'scripts/reconcile_central_registries.py'
       - 'scripts/audit_integration.py'
@@ -84,6 +86,14 @@ jobs:
           exit 0
       - name: Build complete per-file and grouped source inventory
         run: python scripts/triage_integration.py
+      - name: Test and plan missing-event recovery from pinned research snapshots
+        id: recovery_plan
+        continue-on-error: true
+        run: |
+          rm -f data/integration/generated/recovery-report.json
+          python scripts/test_recovery.py
+          git fetch --no-tags --depth=1 origin 257b411e1f816002ac7e1f15492ed48bbf3e72c1 c23e4bb27b78782b63d6f3ab4d1991b48f16adf0
+          python scripts/recover_missing.py --source 257b411e1f816002ac7e1f15492ed48bbf3e72c1 --source c23e4bb27b78782b63d6f3ab4d1991b48f16adf0 --output data/integration/generated/recovery-report.json
       - name: Preserve generated audit and inventory reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -115,5 +125,14 @@ jobs:
         run: |
           if [ "$CONSOLIDATE_EXIT" != "0" ] || [ "$ROOT_SYNC_EXIT" != "0" ] || [ "$LINK_EXIT" != "0" ] || [ "$AUDIT_EXIT" != "0" ] || [ "$POLITICIAN_AUDIT_EXIT" != "0" ]; then
             echo "::error::FULL_INTEGRATION_INCOMPLETE: reports preserved; unresolved conflicts or references remain."
+            exit 1
+          fi
+      - name: Enforce recovery planner validation independently
+        if: always()
+        env:
+          RECOVERY_OUTCOME: ${{ steps.recovery_plan.outcome }}
+        run: |
+          if [ "$RECOVERY_OUTCOME" != "success" ]; then
+            echo "::error::Recovery planner did not produce a verified candidate report; central integration gate remains independent."
             exit 1
           fi
