@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-30T06:48:12+00:00",
-  "sourceSnapshotCommit": "ed49c83a0e881857a91b6c6a54694a264da250cc",
-  "sourceTreeSha": "29c944cb933d420056b5f1c20007bb02bfce54bd",
+  "updatedAt": "2026-11-30T07:02:43+00:00",
+  "sourceSnapshotCommit": "54918c263bba132e2f4c4f8b8812372c9da32838",
+  "sourceTreeSha": "d9e83e56674b2cf630692017c8b038ed8a788f01",
   "sourceFiles": 5191,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 81,
-    "CANONICAL_MATERIALIZED": 2230,
+    "CANONICAL_MATERIALIZED": 2241,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 10,
     "PRESIDENTIAL_BACKBONE_PRESERVED": 1,
-    "UNMAPPED_AUXILIARY_OR_PARTIAL": 1550
+    "UNMAPPED_AUXILIARY_OR_PARTIAL": 1539
   },
   "centralSyncStatus": "CENTRAL_SYNC_PARTIAL",
   "canonicalSyncVerified": false,
@@ -28206,7 +28206,7 @@
       "sha256": "60c559e13504f9b11e497670574ad6fdafd6ee1aa72a809102b3932667c2471a",
       "bytes": 2262,
       "recordCounts": {
-        "documents": 0,
+        "documents": 8,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -28217,10 +28217,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run128-frus-metadata-b.json",
@@ -28228,7 +28228,7 @@
       "sha256": "4bbfc39e4f72f9a15e8c85271e5095bb03504adeec278628e403dfd544e30a31",
       "bytes": 2270,
       "recordCounts": {
-        "documents": 0,
+        "documents": 8,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -28239,10 +28239,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run128-frus-metadata-c.json",
@@ -28250,7 +28250,7 @@
       "sha256": "a13605796a759480767958d1ca8a9ff02dd55305740185ef449b1850e05a9f46",
       "bytes": 2264,
       "recordCounts": {
-        "documents": 0,
+        "documents": 8,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -28261,10 +28261,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run128-frus-metadata-d.json",
@@ -28272,7 +28272,7 @@
       "sha256": "f14f48971fe1310decf846f96d197968f318cb170b355153d17229b92206071b",
       "bytes": 1700,
       "recordCounts": {
-        "documents": 0,
+        "documents": 6,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -28283,10 +28283,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run128-korean-metadata.json",
@@ -28294,7 +28294,7 @@
       "sha256": "b5a12f1ce486cbb938faeda5dc5f74745c0e147731de844485bac639dc823fc7",
       "bytes": 2897,
       "recordCounts": {
-        "documents": 0,
+        "documents": 9,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -28305,10 +28305,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run128-source-index.json",
@@ -34386,7 +34386,7 @@
       "sha256": "3a913e68540d7e43fcf87ed03b4eadc7b8674a7194f549357cf36d573609eb0e",
       "bytes": 7945,
       "recordCounts": {
-        "documents": 0,
+        "documents": 40,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -34397,10 +34397,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run52-armistice-implementation-reconstruction.json",
@@ -34408,7 +34408,7 @@
       "sha256": "1c0a4d00d4dc8ec42ffe331bcc453777465a2722ef45c9263ede722832a71c5a",
       "bytes": 13424,
       "recordCounts": {
-        "documents": 0,
+        "documents": 60,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -34419,10 +34419,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run52-robertson-negotiation-documents.json",
@@ -39741,7 +39741,7 @@
       "recordCounts": {
         "documents": 0,
         "claims": 0,
-        "events": 0,
+        "events": 15,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
@@ -39750,10 +39750,10 @@
       "targetRegistries": [
         "events"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/events/run113-assembly-19500311.json",
@@ -39851,7 +39851,7 @@
       "recordCounts": {
         "documents": 0,
         "claims": 0,
-        "events": 0,
+        "events": 10,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
@@ -39860,10 +39860,10 @@
       "targetRegistries": [
         "events"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/events/run114b-april21-actions.json",
@@ -39873,7 +39873,7 @@
       "recordCounts": {
         "documents": 0,
         "claims": 0,
-        "events": 0,
+        "events": 10,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
@@ -39882,10 +39882,10 @@
       "targetRegistries": [
         "events"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/events/run115-195003-constitutional-actions.json",
@@ -42007,7 +42007,7 @@
       "recordCounts": {
         "documents": 0,
         "claims": 0,
-        "events": 0,
+        "events": 4,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
@@ -42016,10 +42016,10 @@
       "targetRegistries": [
         "events"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/events/run142-agriculture-aid-actions.json",
@@ -46719,7 +46719,7 @@
     },
     {
       "path": "data/events.json",
-      "gitBlobSha": "a5cc652d47d5f37907669318ae1cd688a7f3e93b",
+      "gitBlobSha": "b4a2c8627ac99f711f0ae693201b3ccd53c58684",
       "sha256": "01909e4746ff396289230432a7c8f591c67d8b42b0c0b40f8afe79dce0e0422e",
       "bytes": 8088373,
       "recordCounts": {

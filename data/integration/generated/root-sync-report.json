@@ -4,10 +4,10 @@
   "centralSync": "PARTIAL",
   "eventSync": {
     "rootBefore": 6426,
-    "canonicalMaterialized": 6020,
-    "added": 0,
+    "canonicalMaterialized": 6059,
+    "added": 39,
     "merged": 6020,
-    "rootAfter": 6426,
+    "rootAfter": 6465,
     "missingCanonicalIdsAfterSync": [],
     "duplicateRootIds": [],
     "fieldConflicts": [
@@ -19770,15 +19770,15 @@
     "status": "PARTIAL"
   },
   "rootFileHashes": {
-    "data/events.json": "01909e4746ff396289230432a7c8f591c67d8b42b0c0b40f8afe79dce0e0422e",
+    "data/events.json": "26fd7129833ef70e427be79767cac0eba35a35c495a9cb422c3ef0ef3ef67836",
     "data/politicians.json": "e5aef172bb72705a3375920403fc90e182960621d4b0fbca832fa768dc1a807d"
   },
   "rootFileCounts": {
-    "events": 6426,
+    "events": 6465,
     "politicians": 2158
   },
   "sourceIntegrationStatus": "FULL_INTEGRATION_INCOMPLETE",
   "sourceConflictedIds": 41,
-  "sourceAuxiliaryRecords": 2190,
+  "sourceAuxiliaryRecords": 2179,
   "policy": "Only named domestic person nodes enter the operational politician root. Foreign officials and collective/unresolved labels remain outside the domestic root. Stable candidate prefixes pol-, cand-, candidate- and candNNN- are supported. Safe field-wise merges retain source alternatives and field-variant history; no name-only identity merge. The six cand172- legacy snapshot IDs remain DISCOVERED pending source validation."
 }
