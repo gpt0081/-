@@ -1,5 +1,5 @@
 {
-  "conflictCount": 31,
+  "conflictCount": 30,
   "conflictQueue": [
     {
       "id": "pol-cho-bong-am",
@@ -358,19 +358,6 @@
       "variantCount": 2
     },
     {
-      "id": "org-unkra",
-      "mergeReview": {
-        "reason": "NO_COMMON_ORGANIZATION_NAME",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/organizations/registry.json",
-        "data/organizations/run148-institutions.json"
-      ],
-      "type": "organizations",
-      "variantCount": 2
-    },
-    {
       "id": "cand-1959-ministry-education-faculty-allocation-official",
       "mergeReview": {
         "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS",
@@ -456,7 +443,6 @@
     "NO_COMMON_CLAIM_STATEMENT": 6,
     "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION": 1,
     "NO_COMMON_EVENT_NAME_OR_COMPATIBLE_DATE": 6,
-    "NO_COMMON_ORGANIZATION_NAME": 1,
     "NO_COMMON_PERSON_NAME_OR_ALIAS": 8,
     "NO_COMMON_ROLE_NAME_OR_TITLE": 1
   },
@@ -10476,64 +10462,6 @@
     {
       "candidates": [
         {
-          "candidateRows": 17,
-          "field": "existingCanonicalActors",
-          "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 17
-          },
-          "rows": 17
-        },
-        {
-          "candidateRows": 4,
-          "field": "newCandidateActors",
-          "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 4
-          },
-          "rows": 4
-        }
-      ],
-      "path": "data/politicians/run198-october-actor-network.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
-      "schemaGroupId": "schema-05084f732d7b61bd1020",
-      "sha256": "0374d054e4885165a2abe7872d51e5ca9be3397af2b5476f3d087a2661d45ae8",
-      "shape": [
-        [
-          "existingCanonicalActors",
-          "array:dict"
-        ],
-        [
-          "identityAndPromotionPolicy",
-          "str"
-        ],
-        [
-          "identityCollisionCorrection",
-          "dict"
-        ],
-        [
-          "newCandidateActors",
-          "array:dict"
-        ],
-        [
-          "nonPresidentExistingActors",
-          "int"
-        ],
-        [
-          "run",
-          "int"
-        ]
-      ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
-      "targetLayer": "politician_candidate_source",
-      "targetRegistries": [
-        "politicians",
-        "roles"
-      ]
-    },
-    {
-      "candidates": [
-        {
           "candidateRows": 8,
           "field": "newCandidateActors",
           "kind": "politicians",
@@ -19542,145 +19470,6 @@
     {
       "candidates": [
         {
-          "candidateRows": 3,
-          "field": "documentsOpened",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 3
-          },
-          "rows": 3
-        },
-        {
-          "candidateRows": 3,
-          "field": "documentsOpened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 3
-          },
-          "rows": 3
-        }
-      ],
-      "path": "data/research/evidence/pass-160-august31-disposition-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
-      "schemaGroupId": "schema-6a24cd4312aa4fa2e029",
-      "sha256": "31eac81932280e3c2a55d132b99dafae0d40a5a1ce1ba0076e086b7588b33f87",
-      "shape": [
-        [
-          "accessedAt",
-          "str"
-        ],
-        [
-          "adversarialChecks",
-          "array:dict"
-        ],
-        [
-          "documentsOpened",
-          "array:dict"
-        ],
-        [
-          "openQuestions",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "schemaVersion",
-          "int"
-        ],
-        [
-          "topic",
-          "str"
-        ]
-      ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
-      "targetLayer": "research_supporting_layer",
-      "targetRegistries": [
-        "documents",
-        "claims",
-        "events",
-        "politicians",
-        "organizations"
-      ]
-    },
-    {
-      "candidates": [
-        {
-          "candidateRows": 6,
-          "field": "documentsOpened",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 6
-          },
-          "rows": 6
-        },
-        {
-          "candidateRows": 6,
-          "field": "documentsOpened",
-          "kind": "events",
-          "rowShapes": {
-            "CANDIDATE": 6
-          },
-          "rows": 6
-        },
-        {
-          "candidateRows": 6,
-          "field": "documentsOpened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 6
-          },
-          "rows": 6
-        }
-      ],
-      "path": "data/research/evidence/pass-161-institutional-dismantling-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
-      "schemaGroupId": "schema-6a24cd4312aa4fa2e029",
-      "sha256": "d615fe566d97c969732ddca0bcd9826a15f9efff23e289bc0e629c02a108f090",
-      "shape": [
-        [
-          "accessedAt",
-          "str"
-        ],
-        [
-          "adversarialChecks",
-          "array:dict"
-        ],
-        [
-          "documentsOpened",
-          "array:dict"
-        ],
-        [
-          "openQuestions",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "schemaVersion",
-          "int"
-        ],
-        [
-          "topic",
-          "str"
-        ]
-      ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
-      "targetLayer": "research_supporting_layer",
-      "targetRegistries": [
-        "documents",
-        "claims",
-        "events",
-        "politicians",
-        "organizations"
-      ]
-    },
-    {
-      "candidates": [
-        {
           "candidateRows": 7,
           "field": "documentsOpened",
           "kind": "documents",
@@ -20872,144 +20661,6 @@
         [
           "focus",
           "str"
-        ],
-        [
-          "pass",
-          "int"
-        ]
-      ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
-      "targetLayer": "research_supporting_layer",
-      "targetRegistries": [
-        "documents",
-        "claims",
-        "events",
-        "politicians",
-        "organizations"
-      ]
-    },
-    {
-      "candidates": [
-        {
-          "candidateRows": 4,
-          "field": "documents_opened",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 4
-          },
-          "rows": 4
-        },
-        {
-          "candidateRows": 4,
-          "field": "documents_opened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 4
-          },
-          "rows": 4
-        }
-      ],
-      "path": "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
-      "schemaGroupId": "schema-53e54f0bf524b29136f0",
-      "sha256": "596d61a2b8947d951560b0935ff1f950efc298bb4862ae141b7ca0f73cf42605",
-      "shape": [
-        [
-          "adversarial_findings",
-          "array:str"
-        ],
-        [
-          "cross_checks",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "notes",
-          "str"
-        ],
-        [
-          "open_leads_narrowed",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ]
-      ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
-      "targetLayer": "research_supporting_layer",
-      "targetRegistries": [
-        "documents",
-        "claims",
-        "events",
-        "politicians",
-        "organizations"
-      ]
-    },
-    {
-      "candidates": [
-        {
-          "candidateRows": 26,
-          "field": "documents_opened",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 26
-          },
-          "rows": 26
-        },
-        {
-          "candidateRows": 26,
-          "field": "documents_opened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 26
-          },
-          "rows": 26
-        }
-      ],
-      "path": "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
-      "schemaGroupId": "schema-53e54f0bf524b29136f0",
-      "sha256": "7dfc4c911c52a6abc6acae440693f482ed3e8e490ff8d05ff25786b933e72a6e",
-      "shape": [
-        [
-          "adversarial_findings",
-          "array:str"
-        ],
-        [
-          "cross_checks",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "notes",
-          "str"
-        ],
-        [
-          "open_leads_narrowed",
-          "array:str"
         ],
         [
           "pass",
@@ -80952,7 +80603,7 @@
     }
   ],
   "policy": "Read-only candidate hints; counts may overlap across registry types. No integration or historical verification implied.",
-  "schemaGroupCount": 1075,
+  "schemaGroupCount": 1072,
   "schemaGroups": [
     {
       "candidateFileCount": 4,
@@ -81169,51 +80820,6 @@
     },
     {
       "candidateFileCount": 2,
-      "candidateRowOccurrences": 60,
-      "fileCount": 2,
-      "files": [
-        "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json",
-        "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json"
-      ],
-      "id": "schema-53e54f0bf524b29136f0",
-      "shape": [
-        [
-          "adversarial_findings",
-          "array:str"
-        ],
-        [
-          "cross_checks",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "notes",
-          "str"
-        ],
-        [
-          "open_leads_narrowed",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ]
-      ],
-      "targetLayer": "research_supporting_layer"
-    },
-    {
-      "candidateFileCount": 2,
       "candidateRowOccurrences": 18,
       "fileCount": 2,
       "files": [
@@ -81253,47 +80859,6 @@
         [
           "scope",
           "str"
-        ],
-        [
-          "topic",
-          "str"
-        ]
-      ],
-      "targetLayer": "research_supporting_layer"
-    },
-    {
-      "candidateFileCount": 2,
-      "candidateRowOccurrences": 24,
-      "fileCount": 2,
-      "files": [
-        "data/research/evidence/pass-160-august31-disposition-audit.json",
-        "data/research/evidence/pass-161-institutional-dismantling-audit.json"
-      ],
-      "id": "schema-6a24cd4312aa4fa2e029",
-      "shape": [
-        [
-          "accessedAt",
-          "str"
-        ],
-        [
-          "adversarialChecks",
-          "array:dict"
-        ],
-        [
-          "documentsOpened",
-          "array:dict"
-        ],
-        [
-          "openQuestions",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "schemaVersion",
-          "int"
         ],
         [
           "topic",
@@ -81528,42 +81093,6 @@
         ],
         [
           "pass",
-          "int"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 21,
-      "fileCount": 1,
-      "files": [
-        "data/politicians/run198-october-actor-network.json"
-      ],
-      "id": "schema-05084f732d7b61bd1020",
-      "shape": [
-        [
-          "existingCanonicalActors",
-          "array:dict"
-        ],
-        [
-          "identityAndPromotionPolicy",
-          "str"
-        ],
-        [
-          "identityCollisionCorrection",
-          "dict"
-        ],
-        [
-          "newCandidateActors",
-          "array:dict"
-        ],
-        [
-          "nonPresidentExistingActors",
-          "int"
-        ],
-        [
-          "run",
           "int"
         ]
       ],
@@ -138280,10 +137809,10 @@
   ],
   "schemaVersion": 1,
   "sourceInventoryCount": 5191,
-  "sourceSnapshotCommit": "5ce1455f470ec3b3cd61bc2a9d6d7dd0262f0a58",
+  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
   "statusCounts": {
-    "CANDIDATE_SCHEMA_REVIEW": 135,
+    "CANDIDATE_SCHEMA_REVIEW": 130,
     "SPECIALIZED_OR_UNMAPPED_REVIEW": 1411
   },
-  "unresolvedFileCount": 1546
+  "unresolvedFileCount": 1541
 }

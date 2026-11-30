@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-30T09:56:16+00:00",
-  "sourceSnapshotCommit": "5ce1455f470ec3b3cd61bc2a9d6d7dd0262f0a58",
-  "sourceTreeSha": "d5a28bd54e3d73be44b5ef798a15496eaa33c4aa",
+  "updatedAt": "2026-11-30T10:36:37+00:00",
+  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
+  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
   "sourceFiles": 5191,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 78,
-    "CANONICAL_MATERIALIZED": 2249,
+    "BLOCKED_ID_CONFLICT": 76,
+    "CANONICAL_MATERIALIZED": 2256,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 10,
     "PRESIDENTIAL_BACKBONE_PRESERVED": 1,
-    "UNMAPPED_AUXILIARY_OR_PARTIAL": 1534
+    "UNMAPPED_AUXILIARY_OR_PARTIAL": 1529
   },
   "centralSyncStatus": "CENTRAL_SYNC_PARTIAL",
   "canonicalSyncVerified": false,
@@ -51856,19 +51856,9 @@
       "targetRegistries": [
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "organizations",
-          "id": "org-unkra",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_ORGANIZATION_NAME"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -52335,9 +52325,9 @@
     },
     {
       "path": "data/organizations/run148-institutions.json",
-      "gitBlobSha": "92d01b8a4cca4e43a701b26a298de2eab519c89f",
-      "sha256": "d6b9ca0497e381a1bf00ff6a26031b8a81181d3a2fe297229a49c83fad42a0eb",
-      "bytes": 2870,
+      "gitBlobSha": "df61845ed78a14eeb100cbe9c418589ac718fd60",
+      "sha256": "1d80df1e77a634a99273bfba5aec9b6e027850263b47d8ca56f82d5a9e261744",
+      "bytes": 3002,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -52350,19 +52340,9 @@
       "targetRegistries": [
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "organizations",
-          "id": "org-unkra",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_ORGANIZATION_NAME"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -59880,7 +59860,7 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 21,
         "organizations": 0,
         "roles": 0
       },
@@ -59889,10 +59869,10 @@
         "politicians",
         "roles"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/politicians/run198b-nov-actor-network.json",
@@ -61510,7 +61490,7 @@
     },
     {
       "path": "data/politicians.json",
-      "gitBlobSha": "e76cc8858af46dd8421cc51e915bd47a59a6ee23",
+      "gitBlobSha": "80f2f31b22ddaf27ab2a17b8ee7b41536e30420d",
       "sha256": "3aeb2eb60e7bd763a5b282df232ce8c9d08da66719443904d6311e9d3d7cdaef",
       "bytes": 16460396,
       "recordCounts": {
@@ -73407,7 +73387,7 @@
       "sha256": "31eac81932280e3c2a55d132b99dafae0d40a5a1ce1ba0076e086b7588b33f87",
       "bytes": 4495,
       "recordCounts": {
-        "documents": 0,
+        "documents": 3,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -73422,10 +73402,10 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/research/evidence/pass-161-institutional-dismantling-audit.json",
@@ -73433,7 +73413,7 @@
       "sha256": "d615fe566d97c969732ddca0bcd9826a15f9efff23e289bc0e629c02a108f090",
       "bytes": 6118,
       "recordCounts": {
-        "documents": 0,
+        "documents": 6,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -73448,10 +73428,10 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/research/evidence/pass-162-anti-collaboration-legislative-actors.json",
@@ -75039,7 +75019,7 @@
       "sha256": "596d61a2b8947d951560b0935ff1f950efc298bb4862ae141b7ca0f73cf42605",
       "bytes": 5349,
       "recordCounts": {
-        "documents": 0,
+        "documents": 4,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -75054,10 +75034,10 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json",
@@ -75065,7 +75045,7 @@
       "sha256": "7dfc4c911c52a6abc6acae440693f482ed3e8e490ff8d05ff25786b933e72a6e",
       "bytes": 16577,
       "recordCounts": {
-        "documents": 0,
+        "documents": 26,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -75080,10 +75060,10 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/research/evidence/pass-241-june-crisis-diplomatic-pressure-audit.json",

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "group": "data-politicians.json",
-  "sourceSnapshotCommit": "5ce1455f470ec3b3cd61bc2a9d6d7dd0262f0a58",
-  "sourceTreeSha": "d5a28bd54e3d73be44b5ef798a15496eaa33c4aa",
+  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
+  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
   "fileCount": 366,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 28,
-    "CANONICAL_MATERIALIZED": 290,
+    "CANONICAL_MATERIALIZED": 291,
     "NON_JSON_SOURCE_PRESERVED": 9,
     "PARTIAL_CANONICAL_MATERIALIZED": 9,
-    "UNMAPPED_AUXILIARY_OR_PARTIAL": 30
+    "UNMAPPED_AUXILIARY_OR_PARTIAL": 29
   },
   "files": [
     {
@@ -7109,7 +7109,7 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 21,
         "organizations": 0,
         "roles": 0
       },
@@ -7118,10 +7118,10 @@
         "politicians",
         "roles"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/politicians/run198b-nov-actor-network.json",

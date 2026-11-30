@@ -5171,6 +5171,70 @@
       }
     },
     {
+      "aliases": [
+        "유엔한국재건단",
+        "유엔한국재건단 UNKRA",
+        "UNKRA"
+      ],
+      "document_ids": [
+        "DOC-P257P-UN-A2750-19541012"
+      ],
+      "id": "org-unkra",
+      "identityStatus": "provisional registry; continuity and exact establishment dates require official administrative history",
+      "jurisdiction": "UN",
+      "name": "United Nations Korean Reconstruction Agency",
+      "research_status": "VERIFIED",
+      "role": "Long-term reconstruction, financial and project administration 1951-1958",
+      "sourceId": "d148b-unkra",
+      "type": "유엔기구",
+      "_integration": {
+        "id": "org-unkra",
+        "digest": "c429e9ccc96a1a5798fb040bef48e6ba12ba6b14f8e3fc1be1a8ee5bcb90cb4f",
+        "provenance": [
+          {
+            "path": "data/organizations/registry.json",
+            "pointer": "/organizations/1"
+          },
+          {
+            "path": "data/organizations/run148-institutions.json",
+            "pointer": "/organizations/7"
+          }
+        ],
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "fieldVariantHistory": [
+          {
+            "fieldPath": "period",
+            "values": [
+              {
+                "value": "1950-1957 (per cited evidence; exact founding/abolition dates not inferred)",
+                "provenance": [
+                  {
+                    "path": "data/organizations/registry.json",
+                    "pointer": "/organizations/1"
+                  }
+                ]
+              },
+              {
+                "value": "1950-1960",
+                "provenance": [
+                  {
+                    "path": "data/organizations/run148-institutions.json",
+                    "pointer": "/organizations/7"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2,
+        "identityBasis": {
+          "basis": "SAME_STABLE_ORGANIZATION_ID_AND_SHARED_NAME",
+          "identityKey": "unitednationskoreanreconstructionagency"
+        }
+      }
+    },
+    {
       "id": "org-unkra-1953",
       "name": "유엔한국재건단",
       "type": "international_agency",

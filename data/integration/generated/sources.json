@@ -52427,7 +52427,7 @@
       "path": "data/organizations/registry.json",
       "sha256": "bbf8be0c164e07bcf4c404f3ea829c820ac113f4f4654304688826e8ef4359fb",
       "bytes": 16491,
-      "status": "CONFLICT_REVIEW_REQUIRED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "organization_registry_source",
       "targetRegistries": [
         "organizations"
@@ -52442,8 +52442,8 @@
       },
       "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 25,
-        "conflicted": 1
+        "integrated": 26,
+        "conflicted": 0
       }
     },
     {
@@ -52931,9 +52931,9 @@
     },
     {
       "path": "data/organizations/run148-institutions.json",
-      "sha256": "d6b9ca0497e381a1bf00ff6a26031b8a81181d3a2fe297229a49c83fad42a0eb",
-      "bytes": 2870,
-      "status": "CONFLICT_REVIEW_REQUIRED",
+      "sha256": "1d80df1e77a634a99273bfba5aec9b6e027850263b47d8ca56f82d5a9e261744",
+      "bytes": 3002,
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "organization_registry_source",
       "targetRegistries": [
         "organizations"
@@ -52948,8 +52948,8 @@
       },
       "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 8,
-        "conflicted": 1
+        "integrated": 9,
+        "conflicted": 0
       }
     },
     {
@@ -60507,7 +60507,7 @@
       "path": "data/politicians/run198-october-actor-network.json",
       "sha256": "0374d054e4885165a2abe7872d51e5ca9be3397af2b5476f3d087a2661d45ae8",
       "bytes": 17136,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -60517,15 +60517,14 @@
         "documents": 0,
         "claims": 0,
         "events": 0,
-        "politicians": 0,
+        "politicians": 21,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 21,
+        "conflicted": 0
       }
     },
     {
@@ -74037,7 +74036,7 @@
       "path": "data/research/evidence/pass-160-august31-disposition-audit.json",
       "sha256": "31eac81932280e3c2a55d132b99dafae0d40a5a1ce1ba0076e086b7588b33f87",
       "bytes": 4495,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "research_supporting_layer",
       "targetRegistries": [
         "documents",
@@ -74047,25 +74046,24 @@
         "organizations"
       ],
       "recordCounts": {
-        "documents": 0,
+        "documents": 3,
         "claims": 0,
         "events": 0,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 3,
+        "conflicted": 0
       }
     },
     {
       "path": "data/research/evidence/pass-161-institutional-dismantling-audit.json",
       "sha256": "d615fe566d97c969732ddca0bcd9826a15f9efff23e289bc0e629c02a108f090",
       "bytes": 6118,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "research_supporting_layer",
       "targetRegistries": [
         "documents",
@@ -74075,18 +74073,17 @@
         "organizations"
       ],
       "recordCounts": {
-        "documents": 0,
+        "documents": 6,
         "claims": 0,
         "events": 0,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 6,
+        "conflicted": 0
       }
     },
     {
@@ -75727,7 +75724,7 @@
       "path": "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json",
       "sha256": "596d61a2b8947d951560b0935ff1f950efc298bb4862ae141b7ca0f73cf42605",
       "bytes": 5349,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "research_supporting_layer",
       "targetRegistries": [
         "documents",
@@ -75737,25 +75734,24 @@
         "organizations"
       ],
       "recordCounts": {
-        "documents": 0,
+        "documents": 4,
         "claims": 0,
         "events": 0,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 4,
+        "conflicted": 0
       }
     },
     {
       "path": "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json",
       "sha256": "7dfc4c911c52a6abc6acae440693f482ed3e8e490ff8d05ff25786b933e72a6e",
       "bytes": 16577,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "research_supporting_layer",
       "targetRegistries": [
         "documents",
@@ -75765,18 +75761,17 @@
         "organizations"
       ],
       "recordCounts": {
-        "documents": 0,
+        "documents": 26,
         "claims": 0,
         "events": 0,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 26,
+        "conflicted": 0
       }
     },
     {

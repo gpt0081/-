@@ -1,18 +1,18 @@
 {
   "canonicalMaterialized": {
-    "documents": 12327,
+    "documents": 12366,
     "claims": 4899,
     "events": 6059,
     "politicians": 2248,
-    "organizations": 261,
+    "organizations": 262,
     "roles": 44
   },
   "canonicalDirectory": "data/integration/canonical",
   "sourceFiles": 5191,
   "sourceStatusCounts": {
-    "AUXILIARY_JSON_INDEXED": 1534,
-    "CANONICAL_MATERIALIZED": 2249,
-    "CONFLICT_REVIEW_REQUIRED": 76,
+    "AUXILIARY_JSON_INDEXED": 1529,
+    "CANONICAL_MATERIALIZED": 2256,
+    "CONFLICT_REVIEW_REQUIRED": 74,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 12,
@@ -39,8 +39,8 @@
   },
   "totals": {
     "documents": {
-      "sourceRecords": 12527,
-      "uniqueIds": 12329,
+      "sourceRecords": 12566,
+      "uniqueIds": 12368,
       "conflictedIds": 2
     },
     "claims": {
@@ -54,14 +54,14 @@
       "conflictedIds": 12
     },
     "politicians": {
-      "sourceRecords": 4526,
+      "sourceRecords": 4547,
       "uniqueIds": 2257,
       "conflictedIds": 9
     },
     "organizations": {
       "sourceRecords": 275,
       "uniqueIds": 262,
-      "conflictedIds": 1
+      "conflictedIds": 0
     },
     "roles": {
       "sourceRecords": 47,
@@ -490,19 +490,6 @@
       "mergeReview": {
         "status": "BLOCKED",
         "reason": "CONFLICTING_BIRTH_DATES"
-      }
-    },
-    {
-      "type": "organizations",
-      "id": "org-unkra",
-      "variantCount": 2,
-      "sources": [
-        "data/organizations/registry.json",
-        "data/organizations/run148-institutions.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_ORGANIZATION_NAME"
       }
     },
     {
@@ -3645,22 +3632,29 @@
     {
       "type": "politicians",
       "id": "cand-r198-jang-du-gwan",
-      "variantCount": 3,
+      "variantCount": 4,
       "fieldVariantCount": 6,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
       "type": "politicians",
       "id": "cand-r198-kim-chang-ryong",
-      "variantCount": 2,
+      "variantCount": 3,
       "fieldVariantCount": 0,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
       "type": "politicians",
       "id": "cand-r198-kim-yun-geun-youth1950",
-      "variantCount": 2,
+      "variantCount": 3,
       "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
+    },
+    {
+      "type": "politicians",
+      "id": "cand-r198-lee-jeong-il",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -4373,8 +4367,8 @@
     {
       "type": "politicians",
       "id": "pol-chang-myon",
-      "variantCount": 33,
-      "fieldVariantCount": 15,
+      "variantCount": 34,
+      "fieldVariantCount": 17,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -4401,8 +4395,8 @@
     {
       "type": "politicians",
       "id": "pol-cho-byeong-ok",
-      "variantCount": 21,
-      "fieldVariantCount": 13,
+      "variantCount": 22,
+      "fieldVariantCount": 14,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -4520,7 +4514,7 @@
     {
       "type": "politicians",
       "id": "pol-choi-soon-ju",
-      "variantCount": 5,
+      "variantCount": 6,
       "fieldVariantCount": 3,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
@@ -5031,8 +5025,8 @@
     {
       "type": "politicians",
       "id": "pol-kim-tae-seon",
-      "variantCount": 13,
-      "fieldVariantCount": 7,
+      "variantCount": 14,
+      "fieldVariantCount": 8,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5157,8 +5151,8 @@
     {
       "type": "politicians",
       "id": "pol-lee-beom-seok",
-      "variantCount": 31,
-      "fieldVariantCount": 18,
+      "variantCount": 32,
+      "fieldVariantCount": 19,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5388,8 +5382,8 @@
     {
       "type": "politicians",
       "id": "pol-paek-nak-jun-1960-candidate",
-      "variantCount": 14,
-      "fieldVariantCount": 12,
+      "variantCount": 15,
+      "fieldVariantCount": 14,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5598,7 +5592,7 @@
     {
       "type": "politicians",
       "id": "pol-r141-lee-ik-heung",
-      "variantCount": 3,
+      "variantCount": 4,
       "fieldVariantCount": 3,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
@@ -5612,8 +5606,8 @@
     {
       "type": "politicians",
       "id": "pol-r141-lee-yun-yeong",
-      "variantCount": 8,
-      "fieldVariantCount": 6,
+      "variantCount": 9,
+      "fieldVariantCount": 8,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5626,8 +5620,8 @@
     {
       "type": "politicians",
       "id": "pol-r141-shin-ik-hui",
-      "variantCount": 26,
-      "fieldVariantCount": 18,
+      "variantCount": 27,
+      "fieldVariantCount": 20,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5934,15 +5928,15 @@
     {
       "type": "politicians",
       "id": "pol-r164-yang-seong-bong",
-      "variantCount": 6,
-      "fieldVariantCount": 8,
+      "variantCount": 7,
+      "fieldVariantCount": 9,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
       "type": "politicians",
       "id": "pol-r164-yun-yeong-seon",
-      "variantCount": 5,
-      "fieldVariantCount": 4,
+      "variantCount": 6,
+      "fieldVariantCount": 6,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5976,8 +5970,8 @@
     {
       "type": "politicians",
       "id": "pol-r166-kim-seok-gwan",
-      "variantCount": 8,
-      "fieldVariantCount": 6,
+      "variantCount": 9,
+      "fieldVariantCount": 9,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -5997,8 +5991,8 @@
     {
       "type": "politicians",
       "id": "pol-r166-pyongyang-im-jeong-deuk",
-      "variantCount": 2,
-      "fieldVariantCount": 0,
+      "variantCount": 3,
+      "fieldVariantCount": 1,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -6046,8 +6040,8 @@
     {
       "type": "politicians",
       "id": "pol-r166-pyongyang-o-jin-hwan",
-      "variantCount": 2,
-      "fieldVariantCount": 0,
+      "variantCount": 3,
+      "fieldVariantCount": 1,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -6683,8 +6677,8 @@
     {
       "type": "politicians",
       "id": "pol-shin-sung-mo",
-      "variantCount": 31,
-      "fieldVariantCount": 16,
+      "variantCount": 32,
+      "fieldVariantCount": 18,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -6725,8 +6719,8 @@
     {
       "type": "politicians",
       "id": "pol-sohn-won-yil",
-      "variantCount": 28,
-      "fieldVariantCount": 16,
+      "variantCount": 29,
+      "fieldVariantCount": 17,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -6837,8 +6831,8 @@
     {
       "type": "politicians",
       "id": "pol-yi-ki-pung",
-      "variantCount": 47,
-      "fieldVariantCount": 21,
+      "variantCount": 48,
+      "fieldVariantCount": 23,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -6975,6 +6969,13 @@
       "identityBasis": "SAME_STABLE_ORGANIZATION_ID_AND_SHARED_NAME"
     },
     {
+      "type": "organizations",
+      "id": "org-unkra",
+      "variantCount": 2,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_ORGANIZATION_ID_AND_SHARED_NAME"
+    },
+    {
       "type": "roles",
       "id": "role-cand-kib-representative-liquidator-choi-1954",
       "variantCount": 2,
@@ -6982,7 +6983,7 @@
       "identityBasis": "SAME_STABLE_ROLE_ID_AND_SHARED_TITLE"
     }
   ],
-  "safeMergeCount": 923,
+  "safeMergeCount": 925,
   "exactDuplicateIds": [
     {
       "type": "politicians",
@@ -7613,7 +7614,6 @@
     "data/politicians/run178b-1948-government-organization-actors.json",
     "data/politicians/run184-1949-june06-actors.json",
     "data/politicians/run188-local-finance-actors.json",
-    "data/politicians/run198-october-actor-network.json",
     "data/politicians/run198b-nov-actor-network.json",
     "data/politicians/run199-nov-actor-network.json",
     "data/politicians/run199b-nov-actor-network.json",
@@ -7787,8 +7787,6 @@
     "data/research/events/pass-285-jinbo-procedural-chain.json",
     "data/research/evidence/2026-10-05-rhee-pass207-postarmistice-statecraft.json",
     "data/research/evidence/pass-159-anti-national-law-july-audit.json",
-    "data/research/evidence/pass-160-august31-disposition-audit.json",
-    "data/research/evidence/pass-161-institutional-dismantling-audit.json",
     "data/research/evidence/pass-162-anti-collaboration-legislative-actors.json",
     "data/research/evidence/pass-163-primary-minute-and-government-amendment-audit.json",
     "data/research/evidence/pass-170-antimin-interim-division-operation.json",
@@ -7807,8 +7805,6 @@
     "data/research/evidence/pass-215-institutional-adversarial-verification.json",
     "data/research/evidence/pass-216-foreign-security-institutional-verification.json",
     "data/research/evidence/pass-227-jang-seok-yun-state-administration-expansion.json",
-    "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json",
-    "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json",
     "data/research/evidence/pass-269-1952-election-enforcement-adversarial.json",
     "data/research/evidence/pass-301-april19-firing-command-adversarial-audit.json",
     "data/research/first-to-second-republic-institutional-coverage.json",
@@ -8923,7 +8919,7 @@
     "data/research/weekly-history-debt-review-2026-10-11-run146-continuation.json",
     "data/votes/1960-06-15-constitutional-amendment.json"
   ],
-  "auxiliaryRecords": 2174,
+  "auxiliaryRecords": 2169,
   "partialSources": [
     "data/politicians/pass-247c-june1960-original-actors.json",
     "data/politicians/pass-247d-assembly-actors.json",
@@ -9889,10 +9885,6 @@
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
     {
-      "path": "data/politicians/run198-october-actor-network.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
-    },
-    {
       "path": "data/politicians/run198b-nov-actor-network.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
@@ -10585,14 +10577,6 @@
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
     {
-      "path": "data/research/evidence/pass-160-august31-disposition-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
-    },
-    {
-      "path": "data/research/evidence/pass-161-institutional-dismantling-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
-    },
-    {
       "path": "data/research/evidence/pass-162-anti-collaboration-legislative-actors.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
@@ -10662,14 +10646,6 @@
     },
     {
       "path": "data/research/evidence/pass-227-jang-seok-yun-state-administration-expansion.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
-    },
-    {
-      "path": "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json",
-      "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
-    },
-    {
-      "path": "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
     {

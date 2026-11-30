@@ -6737,7 +6737,7 @@
     },
     {
       "id": "org-unkra",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
           "digest": "b4e658130a9c82cb14cbc2faab8d20b9d351401069ac9521c7619b0c8c03718b",
@@ -6764,14 +6764,19 @@
           ]
         },
         {
-          "digest": "f693184ffc24864a2c735f3d193ede59f83fa5401675b85f74df6245627cc175",
+          "digest": "ef58c8e4066ec87ec3b53a7a59fd8341b8561b037defba426c44bbb45cc9ac08",
           "data": {
             "id": "org-unkra",
-            "name": "유엔한국재건단 UNKRA",
+            "name": "United Nations Korean Reconstruction Agency",
             "period": "1950-1960",
             "type": "유엔기구",
             "sourceId": "d148b-unkra",
-            "identityStatus": "provisional registry; continuity and exact establishment dates require official administrative history"
+            "identityStatus": "provisional registry; continuity and exact establishment dates require official administrative history",
+            "aliases": [
+              "유엔한국재건단 UNKRA",
+              "유엔한국재건단",
+              "UNKRA"
+            ]
           },
           "provenance": [
             {
@@ -6782,9 +6787,70 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_ORGANIZATION_NAME"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_ORGANIZATION_ID_AND_SHARED_NAME",
+          "identityKey": "unitednationskoreanreconstructionagency"
+        },
+        "data": {
+          "aliases": [
+            "유엔한국재건단",
+            "유엔한국재건단 UNKRA",
+            "UNKRA"
+          ],
+          "document_ids": [
+            "DOC-P257P-UN-A2750-19541012"
+          ],
+          "id": "org-unkra",
+          "identityStatus": "provisional registry; continuity and exact establishment dates require official administrative history",
+          "jurisdiction": "UN",
+          "name": "United Nations Korean Reconstruction Agency",
+          "research_status": "VERIFIED",
+          "role": "Long-term reconstruction, financial and project administration 1951-1958",
+          "sourceId": "d148b-unkra",
+          "type": "유엔기구"
+        },
+        "digest": "c429e9ccc96a1a5798fb040bef48e6ba12ba6b14f8e3fc1be1a8ee5bcb90cb4f",
+        "provenance": [
+          {
+            "path": "data/organizations/registry.json",
+            "pointer": "/organizations/1"
+          },
+          {
+            "path": "data/organizations/run148-institutions.json",
+            "pointer": "/organizations/7"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "period",
+            "values": [
+              {
+                "value": "1950-1957 (per cited evidence; exact founding/abolition dates not inferred)",
+                "provenance": [
+                  {
+                    "path": "data/organizations/registry.json",
+                    "pointer": "/organizations/1"
+                  }
+                ]
+              },
+              {
+                "value": "1950-1960",
+                "provenance": [
+                  {
+                    "path": "data/organizations/run148-institutions.json",
+                    "pointer": "/organizations/7"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2
       }
     },
     {

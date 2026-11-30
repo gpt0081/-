@@ -1,12 +1,11 @@
 {
   "schemaVersion": 2,
   "group": "data-organizations.json",
-  "sourceSnapshotCommit": "5ce1455f470ec3b3cd61bc2a9d6d7dd0262f0a58",
-  "sourceTreeSha": "d5a28bd54e3d73be44b5ef798a15496eaa33c4aa",
+  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
+  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
   "fileCount": 53,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 2,
-    "CANONICAL_MATERIALIZED": 48,
+    "CANONICAL_MATERIALIZED": 50,
     "NON_JSON_SOURCE_PRESERVED": 1,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 2
   },
@@ -270,19 +269,9 @@
       "targetRegistries": [
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "organizations",
-          "id": "org-unkra",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_ORGANIZATION_NAME"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -749,9 +738,9 @@
     },
     {
       "path": "data/organizations/run148-institutions.json",
-      "gitBlobSha": "92d01b8a4cca4e43a701b26a298de2eab519c89f",
-      "sha256": "d6b9ca0497e381a1bf00ff6a26031b8a81181d3a2fe297229a49c83fad42a0eb",
-      "bytes": 2870,
+      "gitBlobSha": "df61845ed78a14eeb100cbe9c418589ac718fd60",
+      "sha256": "1d80df1e77a634a99273bfba5aec9b6e027850263b47d8ca56f82d5a9e261744",
+      "bytes": 3002,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -764,19 +753,9 @@
       "targetRegistries": [
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "organizations",
-          "id": "org-unkra",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_ORGANIZATION_NAME"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
