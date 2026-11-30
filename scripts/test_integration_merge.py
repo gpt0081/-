@@ -227,6 +227,24 @@ def test_reviewed_actor_addendum_keeps_original_field_and_status():
     path = "data/politicians/run215-oct05-28-second-wave-actors.json"
     assert extract_additional_registry_collections(obj, {"politicians"}, path) == [("politicians", "records", [row])]
 
+def test_reviewed_evidence_document_source_not_misclassified():
+    row = {"id":"doc-test","title":"test","url":"https://example.invalid/d","verifiedFacts":["reported"]}
+    path = "data/research/evidence/pass-160-august31-disposition-audit.json"
+    obj = {"pass":160,"documentsOpened":[row]}
+    assert extract_additional_registry_collections(obj, {"documents","organizations"}, path) == [("documents","documentsOpened",[row])]
+    assert extract_additional_registry_collections(obj, {"organizations"}, path) == []
+    assert extract_additional_registry_collections(dict(obj, documentsOpened=[row,dict(row,id="doc-b",url="")]), {"documents"}, path) == []
+
+def test_reviewed_network_requires_both_batches_and_distinct_ids():
+    row = {"id":"pol-test","name":"test","evidenceDocumentIds":["doc-a"],"eventIds":["evt-a"]}
+    candidate = dict(row,id="cand-test",researchStatus="DISCOVERED")
+    path = "data/politicians/run198-october-actor-network.json"
+    obj = {"run":198,"existingCanonicalActors":[row],"newCandidateActors":[candidate]}
+    assert extract_additional_registry_collections(obj, {"politicians"}, path) == [
+        ("politicians","existingCanonicalActors",[row]),("politicians","newCandidateActors",[candidate])]
+    assert extract_additional_registry_collections(dict(obj,newCandidateActors=[row]), {"politicians"}, path) == []
+    assert extract_additional_registry_collections(dict(obj,newCandidateActors=[]), {"politicians"}, path) == []
+
 if __name__ == "__main__":
     tests = [value for name, value in sorted(globals().items())
              if name.startswith("test_") and callable(value)]

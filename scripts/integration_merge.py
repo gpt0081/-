@@ -416,6 +416,40 @@ def _reviewed_legacy_collections(obj, allowed_kinds, source_path):
             if items is not None:
                 yield ("documents", "directlyOpened", items)
 
+    # Reviewed evidence reports contain full document records, not merely IDs.
+    evidence_sources = {
+        "data/research/evidence/pass-160-august31-disposition-audit.json": (160, "documentsOpened"),
+        "data/research/evidence/pass-161-institutional-dismantling-audit.json": (161, "documentsOpened"),
+        "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json": (239, "documents_opened"),
+        "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json": (240, "documents_opened"),
+    }
+    if "documents" in allowed_kinds and source_path in evidence_sources:
+        pass_number, field = evidence_sources[source_path]
+        def valid_doc(row):
+            return (obj.get("pass") == pass_number
+                    and bool(row["id"].strip())
+                    and isinstance(row.get("title"), str) and bool(row["title"].strip())
+                    and isinstance(row.get("url"), str) and row["url"].startswith("https://"))
+        items = batch(field, valid_doc)
+        if items is not None:
+            yield ("documents", field, items)
+
+    if "politicians" in allowed_kinds and source_path == "data/politicians/run198-october-actor-network.json":
+        def valid_network_actor(row):
+            return (obj.get("run") == 198
+                    and bool(re.fullmatch(r"(?:pol|cand)-[A-Za-z0-9-]+", row["id"]))
+                    and isinstance(row.get("name"), str) and bool(row["name"].strip())
+                    and all(isinstance(row.get(key), list) and bool(row[key])
+                            and all(isinstance(ref, str) and bool(ref.strip()) for ref in row[key])
+                            for key in ("evidenceDocumentIds", "eventIds")))
+        existing = batch("existingCanonicalActors", valid_network_actor)
+        candidates = batch("newCandidateActors", valid_network_actor)
+        if existing is not None and candidates is not None and not (
+            {row["id"] for row in existing} & {row["id"] for row in candidates}
+        ):
+            yield ("politicians", "existingCanonicalActors", existing)
+            yield ("politicians", "newCandidateActors", candidates)
+
     # Actor overlays explicitly reviewed against the original source schema.
     # Keep stable IDs, evidence boundaries and research status verbatim.
     actor_sources = {
