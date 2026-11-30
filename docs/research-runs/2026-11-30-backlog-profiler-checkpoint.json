@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "baseCommit": "89dc7ca89f79b1acc18c3191416e04f5d116ef6c",
+  "verifiedPrior": {
+    "run": 46378798053,
+    "referenceIssues": 4,
+    "conflicts": 41,
+    "unintegrated": 1546,
+    "auxiliary": 2174,
+    "politicians": 2248
+  },
+  "change": "Full unresolved-file schema profiler with hash checks, exact coverage, grouped candidate hints and persistent conflict queue. Five fixture tests; no mutation of historical records.",
+  "next": "Read backlog-schema-queue.json after Actions and prioritize actual schema groups; resolve identity conflicts using exact variants. Four outstanding reference IDs remain unresolved.",
+  "status": "IMPLEMENTED_RUNTIME_PENDING"
+}
