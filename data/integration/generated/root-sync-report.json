@@ -241,11 +241,11 @@
     "skipped": []
   },
   "politicianSync": {
-    "rootBefore": 2158,
+    "rootBefore": 2159,
     "canonicalMaterialized": 2102,
-    "added": 1,
+    "added": 0,
     "manualAdded": 0,
-    "merged": 2101,
+    "merged": 2102,
     "rootAfter": 2159,
     "missingCanonicalIdsAfterSync": [],
     "fieldConflicts": [
@@ -9668,6 +9668,22 @@
           }
         ],
         "decision": "PRESERVED_HIGHER_EXISTING_RESEARCH_STATUS",
+        "status": "RECONCILED_VARIANT",
+        "recordedAt": "2026-11-30"
+      },
+      {
+        "kind": "politicians",
+        "id": "cand-r217-kim-ju-hak",
+        "field": "researchStatus",
+        "rootValue": "IDENTIFIED",
+        "incomingValue": "IDENTIFIED_CANDIDATE",
+        "incomingProvenance": [
+          {
+            "path": "data/politicians/run217-dec1951-party-actors.json",
+            "pointer": "/actorRecords/4"
+          }
+        ],
+        "decision": "NORMALIZED_TO_STANDARD_RESEARCH_STATUS",
         "status": "RECONCILED_VARIANT",
         "recordedAt": "2026-11-30"
       },
@@ -20073,7 +20089,7 @@
   },
   "rootFileHashes": {
     "data/events.json": "7edd770679770a73668bb1441d9574b2a4e4ddfd721524f9e93c29efce6d313d",
-    "data/politicians.json": "c3e19915c70e0823b12f0e88b4f0f46bdbf9b27b09117975b70c81a3c92c1e11"
+    "data/politicians.json": "3aeb2eb60e7bd763a5b282df232ce8c9d08da66719443904d6311e9d3d7cdaef"
   },
   "rootFileCounts": {
     "events": 6465,

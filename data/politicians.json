@@ -167618,10 +167618,28 @@
           }
         ],
         "mergePolicy": null,
-        "fieldVariantHistory": [],
+        "fieldVariantHistory": [
+          {
+            "kind": "politicians",
+            "id": "cand-r217-kim-ju-hak",
+            "field": "researchStatus",
+            "rootValue": "IDENTIFIED",
+            "incomingValue": "IDENTIFIED_CANDIDATE",
+            "incomingProvenance": [
+              {
+                "path": "data/politicians/run217-dec1951-party-actors.json",
+                "pointer": "/actorRecords/4"
+              }
+            ],
+            "decision": "NORMALIZED_TO_STANDARD_RESEARCH_STATUS",
+            "status": "RECONCILED_VARIANT",
+            "recordedAt": "2026-11-30"
+          }
+        ],
         "sourceVariantCount": 1,
         "identityBasis": null,
-        "syncDate": "2026-11-30"
+        "syncDate": "2026-11-30",
+        "mergePolicyHistory": []
       },
       "researchRefs": [
         "data/politicians/run217-dec1951-party-actors.json"
@@ -167632,6 +167650,21 @@
           "id": "cand-r202-kim-ju-hak",
           "status": "UNRESOLVED_NOT_MERGED",
           "basis": "exact normalized name/alias overlap only; verify Hanja, lifespan and dated roles"
+        }
+      ],
+      "researchStatusDetails": [
+        {
+          "value": {
+            "rawValue": "IDENTIFIED_CANDIDATE",
+            "standardStatus": "IDENTIFIED"
+          },
+          "provenance": [
+            {
+              "path": "data/politicians/run217-dec1951-party-actors.json",
+              "pointer": "/actorRecords/4"
+            }
+          ],
+          "recordedAt": "2026-11-30"
         }
       ]
     },
