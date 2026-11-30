@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from profile_integration_backlog import build, inspect
+from profile_integration_backlog import build, inspect, compact_summary
 
 class BacklogTests(unittest.TestCase):
     def fixture(self, root, values):
@@ -53,5 +53,15 @@ class BacklogTests(unittest.TestCase):
             r["unintegratedSources"] = [{"path":"data/missing.json"}]
             with self.assertRaises(ValueError):
                 build(Path(tmp),t,r)
+    def test_compact_summary_keeps_priorities_and_full_report_pointer(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            t,r = self.fixture(Path(tmp),[{"entries":[{"id":"d1","url":"x"}]},{"entries":[{"id":"d2","url":"y"}]}])
+            result = build(Path(tmp),t,r)
+            s = compact_summary(result)
+            self.assertEqual(s["unresolvedFileCount"],2)
+            self.assertEqual(s["topFieldPriorities"][0]["fileCount"],2)
+            self.assertEqual(s["topFieldPriorities"][0]["candidateRowOccurrences"],2)
+            self.assertNotIn("files",s)
+            self.assertEqual(s,compact_summary(result))
 if __name__ == "__main__":
     unittest.main()
