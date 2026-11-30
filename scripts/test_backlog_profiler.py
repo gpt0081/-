@@ -63,5 +63,16 @@ class BacklogTests(unittest.TestCase):
             self.assertEqual(s["topFieldPriorities"][0]["candidateRowOccurrences"],2)
             self.assertNotIn("files",s)
             self.assertEqual(s,compact_summary(result))
+    def test_document_and_actor_collections_not_cross_classified(self):
+        row = {"id":"doc-a","title":"document","url":"https://example.invalid","date":"1952-01-01"}
+        _, c = inspect({"documents_opened":[row]},["documents","organizations","events","roles"])
+        self.assertEqual([x["kind"] for x in c],["documents"])
+        _, c = inspect({"documents_opened":[row]},["politicians","roles"])
+        self.assertEqual(c,[])
+        actor = {"id":"cand-a","name":"actor","role":"minister"}
+        _, c = inspect({"actor_nodes_to_deepen":[actor]},["politicians","roles","organizations"])
+        self.assertEqual([x["kind"] for x in c],["politicians"])
+        _, c = inspect({"researchLines":[row]},["documents"])
+        self.assertEqual(c,[])
 if __name__ == "__main__":
     unittest.main()

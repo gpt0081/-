@@ -38,13 +38,29 @@ def shape_of(value):
         return "array:" + ",".join(sorted({type(x).__name__ for x in value})) if value else "array:empty"
     return type(value).__name__
 
+def field_kinds(field, targets):
+    # Explicit semantic collection names take precedence over weak row shape.
+    # Unknown fields remain heuristic review candidates, never auto-integrated.
+    key = field.lower().replace("_", "").replace("-", "")
+    if key in {"documents", "documentsopened", "documentsdirectlyverified",
+               "documentsdirectlyopened", "directopened", "directlyopened",
+               "sourcedocuments", "documentsources"}:
+        return {"documents"} & set(targets)
+    if key in {"actorrecords", "actorstodeepen", "actornodestodeepen",
+               "actornetworkupdates", "newcandidateactors", "existingcanonicalactors",
+               "existingactors", "actornodes", "politicians"}:
+        return {"politicians"} & set(targets)
+    if key in {"researchlines", "independentresearchlines", "debts", "historydebtupdates"}:
+        return set()
+    return set(targets) & set(FIELDS)
+
 def inspect(obj, targets):
     shape, candidates = [], []
     for field, value in sorted(obj.items() if isinstance(obj, dict) else [("$", obj)]):
         shape.append([field, shape_of(value)])
         if not isinstance(value, list) or not value:
             continue
-        for kind in sorted(set(targets) & set(FIELDS)):
+        for kind in sorted(field_kinds(field, targets)):
             counts = Counter(row_shape(row, kind) for row in value)
             if counts["CANDIDATE"]:
                 candidates.append({"field":field,"kind":kind,"rows":len(value),
