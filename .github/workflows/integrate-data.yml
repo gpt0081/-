@@ -5,6 +5,8 @@ on:
     paths:
       - 'scripts/integrate_all.py'
       - 'scripts/integration_merge.py'
+      - 'scripts/recover_missing.py'
+      - 'scripts/test_recovery.py'
       - 'scripts/test_integration_merge.py'
       - 'scripts/reconcile_central_registries.py'
       - 'scripts/audit_integration.py'
@@ -84,6 +86,12 @@ jobs:
           exit 0
       - name: Build complete per-file and grouped source inventory
         run: python scripts/triage_integration.py
+      - name: Test missing-event recovery planner
+        run: python scripts/test_recovery.py
+      - name: Plan missing-event recovery from pinned research snapshots
+        run: |
+          git fetch --no-tags --depth=1 origin 257b411e1f816002ac7e1f15492ed48bbf3e72c1 c23e4bb27b78782b63d6f3ab4d1991b48f16adf0
+          python scripts/recover_missing.py --source 257b411e1f816002ac7e1f15492ed48bbf3e72c1 --source c23e4bb27b78782b63d6f3ab4d1991b48f16adf0 --output data/integration/generated/recovery-report.json
       - name: Preserve generated audit and inventory reports
         if: always()
         uses: actions/upload-artifact@v4
