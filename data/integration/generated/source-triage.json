@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-30T08:23:18+00:00",
-  "sourceSnapshotCommit": "fd616d1b5f0c6e4b2c0d2b0fffcee1cc0bf7f3f6",
-  "sourceTreeSha": "945bcc6aba3e1ae99416a14d61217e87178b951b",
+  "updatedAt": "2026-11-30T08:36:05+00:00",
+  "sourceSnapshotCommit": "5f5f8d2e3867dc07f0110d00d7c43810ed714bb9",
+  "sourceTreeSha": "b015301ae0af040294050140775469af554dd24a",
   "sourceFiles": 5191,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 82,
-    "CANONICAL_MATERIALIZED": 2245,
+    "BLOCKED_ID_CONFLICT": 78,
+    "CANONICAL_MATERIALIZED": 2249,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 10,
@@ -24887,100 +24887,9 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "d108-frus49-268",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-281",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-290",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-294",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-300",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-303",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-306",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus51-304",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus51-332",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus51-339",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -25007,9 +24916,9 @@
     },
     {
       "path": "data/documents/run108-priority-metadata-a.json",
-      "gitBlobSha": "f2f7b476cc347a9557c58bff5f574cf01c27540a",
-      "sha256": "9650e09ebd0a2c74c5a30a130c6a827b0b1d4acc626897b640a52ba8d7c3f018",
-      "bytes": 2336,
+      "gitBlobSha": "6856c2add6f89809b913fd5d1d2badcbb2436ddf",
+      "sha256": "6c1960f317d43a7c1c1f4e994d40cadb3addde4301d940811e0f59dac3316f2e",
+      "bytes": 3597,
       "recordCounts": {
         "documents": 5,
         "claims": 0,
@@ -25022,62 +24931,16 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "d108-frus49-268",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-281",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-290",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-294",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-300",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
       "path": "data/documents/run108-priority-metadata-b.json",
-      "gitBlobSha": "64c954e9ffcd2898749a63406e0d1cbf1c9587a4",
-      "sha256": "eac6c02f1adb2da29ea57416e9615a6046c022e4bb48b2c561bec7a616b4ee8b",
-      "bytes": 1171,
+      "gitBlobSha": "2e7d2a081a86918f3d6c9b5187bc35b7a05f902a",
+      "sha256": "cc0eea3bfc97cc4c3a38c7967adf6553a5a2c3bae6afc1858d45fe71fe039857",
+      "bytes": 1925,
       "recordCounts": {
         "documents": 3,
         "claims": 0,
@@ -25090,44 +24953,16 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "d108-frus49-303",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus49-306",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus51-304",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
       "path": "data/documents/run108-priority-metadata-c.json",
-      "gitBlobSha": "4ec5c9295fb4b760daa2f5a2dd9bedeba990bbb0",
-      "sha256": "22dc7521ce1222324362d61902b8cff688fe0a2cba12b8f05031562be0f1daa6",
-      "bytes": 694,
+      "gitBlobSha": "909a0e469e5dbafafd44696a89a2b6d52263a853",
+      "sha256": "9869fecb0dcb60402d20040da7bb75e4d6623dabf38389a0ed57adff1156424e",
+      "bytes": 1190,
       "recordCounts": {
         "documents": 2,
         "claims": 0,
@@ -25140,28 +24975,9 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "d108-frus51-332",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        },
-        {
-          "kind": "documents",
-          "id": "d108-frus51-339",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -61695,8 +61511,8 @@
     {
       "path": "data/politicians.json",
       "gitBlobSha": "e76cc8858af46dd8421cc51e915bd47a59a6ee23",
-      "sha256": "c3e19915c70e0823b12f0e88b4f0f46bdbf9b27b09117975b70c81a3c92c1e11",
-      "bytes": 16459358,
+      "sha256": "3aeb2eb60e7bd763a5b282df232ce8c9d08da66719443904d6311e9d3d7cdaef",
+      "bytes": 16460396,
       "recordCounts": {
         "documents": 0,
         "claims": 0,

@@ -112551,30 +112551,8 @@
     },
     {
       "id": "d108-frus49-268",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
-        {
-          "digest": "692e1288234bc451676df247ffdfbf51a6faad1e85adc81d7f049e0416dfed44",
-          "data": {
-            "documentId": "d108-frus49-268",
-            "date": "1949-07-11",
-            "authorOrSender": "US Secretary of State",
-            "recipient": "US Secretary of State or conversation record",
-            "actors": "조병옥·장면",
-            "documentNumber": "895.24/7-1149",
-            "language": "en",
-            "provenance": "US State Department FRUS",
-            "originalTextViewed": true,
-            "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
-          },
-          "provenance": [
-            {
-              "path": "data/documents/run108-priority-metadata-a.json",
-              "pointer": "/records/0"
-            }
-          ]
-        },
         {
           "digest": "a6390c7d9d6445b9699ae87dca42641073205c92545e92c91f9364f69252a8ae",
           "data": {
@@ -112595,12 +112573,77 @@
               "pointer": "/documents/0"
             }
           ]
+        },
+        {
+          "digest": "d5cb30d73fae46ae04bb0cd1fb4bb351c859e60bd8a920af6f5880825e8c0779",
+          "data": {
+            "documentId": "d108-frus49-268",
+            "date": "1949-07-11",
+            "authorOrSender": "US Secretary of State",
+            "recipient": "US Secretary of State or conversation record",
+            "actors": "조병옥·장면",
+            "documentNumber": "FRUS 1949 VII/2 d268",
+            "language": "en",
+            "provenance": "US State Department FRUS",
+            "originalTextViewed": true,
+            "physicalOriginalObtained": false,
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "895.24/7-1149",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d268",
+            "archivalHeaderVerified": "895.24/7–1149",
+            "archivalHeaderVerificationDate": "2026-11-30"
+          },
+          "provenance": [
+            {
+              "path": "data/documents/run108-priority-metadata-a.json",
+              "pointer": "/records/0"
+            }
+          ]
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d268"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "actors": "조병옥·장면",
+          "archivalDocumentNumber": "895.24/7-1149",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895.24/7–1149",
+          "authorOrSender": "US Secretary of State",
+          "date": "1949-07-11",
+          "documentId": "d108-frus49-268",
+          "documentNumber": "FRUS 1949 VII/2 d268",
+          "id": "d108-frus49-268",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "provenance": "US State Department FRUS",
+          "recipient": "US Secretary of State or conversation record",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d268"
+        },
+        "digest": "eaa5db49e8a135a9e6deeb7a7af4fa6eb8e9d03d451c834a2a06d1b7756803b2",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/0"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-a.json",
+            "pointer": "/records/0"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 2
       }
     },
     {
@@ -112941,7 +112984,7 @@
     },
     {
       "id": "d108-frus49-281",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
           "digest": "59a723fa3a684d3a90a1137998b840102d42da22b81f20106bc8979301bcb221",
@@ -112965,19 +113008,23 @@
           ]
         },
         {
-          "digest": "dcade4737015f37910fd739e8b0191455d4fe3cea94a09cdf776ee5aa8b1c964",
+          "digest": "69e5ee3c5b8c805c3f27f248154f4d3da6646f1231ae171b45ec5d27c5149a67",
           "data": {
             "documentId": "d108-frus49-281",
             "date": "1949-09-19",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Secretary of State or conversation record",
             "actors": "이범석·임병직·손원일",
-            "documentNumber": "Airgram A-282",
+            "documentNumber": "FRUS 1949 VII/2 d281",
             "language": "en",
             "provenance": "US State Department FRUS",
             "originalTextViewed": true,
             "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Airgram A-282",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d281",
+            "archivalHeaderVerified": "893.34595/9–1949; A–282",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -112988,9 +113035,48 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d281"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "actors": "이범석·임병직·손원일",
+          "archivalDocumentNumber": "Airgram A-282",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "893.34595/9–1949; A–282",
+          "authorOrSender": "John J. Muccio",
+          "date": "1949-09-19",
+          "documentId": "d108-frus49-281",
+          "documentNumber": "FRUS 1949 VII/2 d281",
+          "id": "d108-frus49-281",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "provenance": "US State Department FRUS",
+          "recipient": "US Secretary of State or conversation record",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d281"
+        },
+        "digest": "1ce6173af32033a2a73314033043140529133b0b8af5ca15d5ca209df7224fe0",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/13"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-a.json",
+            "pointer": "/records/1"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 2
       }
     },
     {
@@ -113219,22 +113305,26 @@
     },
     {
       "id": "d108-frus49-290",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
-          "digest": "25c8526cdafbc9277b9b09a4eeeccc70a5368c9052baa6a1f99f0d6e7b88c784",
+          "digest": "8f8fab8ddc8fe8451857ffb865e6aa06384eb0de0e766870586b0598ebb859a0",
           "data": {
             "documentId": "d108-frus49-290",
             "date": "1949-10-27",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Secretary of State or conversation record",
             "actors": "이승만·중국대사관",
-            "documentNumber": "Despatch 672",
+            "documentNumber": "FRUS 1949 VII/2 d290",
             "language": "en",
             "provenance": "US State Department FRUS",
             "originalTextViewed": true,
             "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Despatch 672",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d290",
+            "archivalHeaderVerified": "895.20/10–2749; No. 672",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -113266,9 +113356,48 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d290"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "actors": "이승만·중국대사관",
+          "archivalDocumentNumber": "Despatch 672",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895.20/10–2749; No. 672",
+          "authorOrSender": "John J. Muccio",
+          "date": "1949-10-27",
+          "documentId": "d108-frus49-290",
+          "documentNumber": "FRUS 1949 VII/2 d290",
+          "id": "d108-frus49-290",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "provenance": "US State Department FRUS",
+          "recipient": "US Secretary of State or conversation record",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d290"
+        },
+        "digest": "9a7a972ffbef5d7e691abdf0f4989911127b54c0253267e7289925470ad20e74",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/22"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-a.json",
+            "pointer": "/records/2"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 2
       }
     },
     {
@@ -113357,7 +113486,7 @@
     },
     {
       "id": "d108-frus49-294",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
           "digest": "37427ac3480a4d472478023f6921a100a1cb00e17d0f7fce24baa521f422aa11",
@@ -113381,19 +113510,23 @@
           ]
         },
         {
-          "digest": "6fb534895ae3a7419b29a3caa9db4684b2548514a5b49ed65a6511b318e5ef06",
+          "digest": "b1cb701d7df5edda84565b24eba3f52e31147853b6dccdf3aa5480a64934d1d0",
           "data": {
             "documentId": "d108-frus49-294",
             "date": "1949-11-14",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Secretary of State or conversation record",
             "actors": "이범석·아서 번스",
-            "documentNumber": "Despatch 725",
+            "documentNumber": "FRUS 1949 VII/2 d294",
             "language": "en",
             "provenance": "US State Department FRUS",
             "originalTextViewed": true,
             "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Despatch 725",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d294",
+            "archivalHeaderVerified": "895.50 Recovery/11–1449; No. 725",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -113404,9 +113537,48 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d294"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "actors": "이범석·아서 번스",
+          "archivalDocumentNumber": "Despatch 725",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895.50 Recovery/11–1449; No. 725",
+          "authorOrSender": "John J. Muccio",
+          "date": "1949-11-14",
+          "documentId": "d108-frus49-294",
+          "documentNumber": "FRUS 1949 VII/2 d294",
+          "id": "d108-frus49-294",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "provenance": "US State Department FRUS",
+          "recipient": "US Secretary of State or conversation record",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d294"
+        },
+        "digest": "23b2a27627d88869ff8535e80bb6744e60b922ae2bf4c16fa4b57d3d215d4bd4",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/26"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-a.json",
+            "pointer": "/records/3"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 2
       }
     },
     {
@@ -113551,7 +113723,7 @@
     },
     {
       "id": "d108-frus49-300",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
           "digest": "421b5f875ab775659d708341c92d41b8a090953dc039e7be18089018a6a5075f",
@@ -113575,19 +113747,23 @@
           ]
         },
         {
-          "digest": "c710ed28818ab0522716c4644f5b51cd70277dc2ad238a30da13d4620a008511",
+          "digest": "f8fb59581c386f0cb812a23a25737b0bd978719ad1940e5e6da0635386356e44",
           "data": {
             "documentId": "d108-frus49-300",
             "date": "1949-12-07",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Secretary of State or conversation record",
             "actors": "이승만·러셀 랜달",
-            "documentNumber": "Despatch 777",
+            "documentNumber": "FRUS 1949 VII/2 d300",
             "language": "en",
             "provenance": "US State Department FRUS",
             "originalTextViewed": true,
             "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Despatch 777",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d300",
+            "archivalHeaderVerified": "895.248/12–749; No. 777",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -113598,9 +113774,48 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d300"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "actors": "이승만·러셀 랜달",
+          "archivalDocumentNumber": "Despatch 777",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895.248/12–749; No. 777",
+          "authorOrSender": "John J. Muccio",
+          "date": "1949-12-07",
+          "documentId": "d108-frus49-300",
+          "documentNumber": "FRUS 1949 VII/2 d300",
+          "id": "d108-frus49-300",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "provenance": "US State Department FRUS",
+          "recipient": "US Secretary of State or conversation record",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d300"
+        },
+        "digest": "000ac5bbedf2d79e26fd24ea6fa99d9647a0fd7670fbcc9f5161006c5dfea939",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/32"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-a.json",
+            "pointer": "/records/4"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 2
       }
     },
     {
@@ -113661,7 +113876,7 @@
     },
     {
       "id": "d108-frus49-303",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
           "digest": "22eda6af6b0c11517de0857665edd5016a9b89b1fd5359a6fbe1ca982c5af6cf",
@@ -113685,18 +113900,22 @@
           ]
         },
         {
-          "digest": "3025862cfe02bc16459d388dd05e10b5a014e670d7e04f76ec88ddf84b962620",
+          "digest": "fa717cf562f6842e4708e0f07b6b49b009d350d1cdb8c029b1330a2b993f33e7",
           "data": {
             "documentId": "d108-frus49-303",
             "date": "1949-12-16",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Department of State",
-            "documentNumber": "Telegram 1514",
+            "documentNumber": "FRUS 1949 VII/2 d303",
             "language": "en",
             "provenance": "FRUS",
             "originalTextViewed": true,
             "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Telegram 1514",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d303",
+            "archivalHeaderVerified": "895.20/12–1649; 1514",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -113707,9 +113926,71 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d303"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "archivalDocumentNumber": "Telegram 1514",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895.20/12–1649; 1514",
+          "authorOrSender": "John J. Muccio",
+          "date": "1949-12-16",
+          "documentId": "d108-frus49-303",
+          "documentNumber": "FRUS 1949 VII/2 d303",
+          "id": "d108-frus49-303",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "recipient": "US Department of State",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d303"
+        },
+        "digest": "0010e6889449d0572902349d2de44909df9ea546c141565eb534b9cdfce367d2",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/35"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-b.json",
+            "pointer": "/records/0"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "provenance",
+            "values": [
+              {
+                "value": "FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-priority-metadata-b.json",
+                    "pointer": "/records/0"
+                  }
+                ]
+              },
+              {
+                "value": "US State Department FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-direct-source-audit.json",
+                    "pointer": "/documents/35"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2
       }
     },
     {
@@ -113770,8 +114051,33 @@
     },
     {
       "id": "d108-frus49-306",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
+        {
+          "digest": "4e1f792d9600710729b9558141c8f31617111cad601e18791d687020221223a2",
+          "data": {
+            "documentId": "d108-frus49-306",
+            "date": "1949-12-30",
+            "authorOrSender": "US Secretary of State",
+            "recipient": "US Embassy in Korea",
+            "documentNumber": "FRUS 1949 VII/2 d306",
+            "language": "en",
+            "provenance": "FRUS",
+            "originalTextViewed": true,
+            "physicalOriginalObtained": false,
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Instruction 90",
+            "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d306",
+            "archivalHeaderVerified": "895.50 Recovery/11–1449; No. 90",
+            "archivalHeaderVerificationDate": "2026-11-30"
+          },
+          "provenance": [
+            {
+              "path": "data/documents/run108-priority-metadata-b.json",
+              "pointer": "/records/1"
+            }
+          ]
+        },
         {
           "digest": "6c8666719c22eb9aa3df139849b968ed4433167813ee7f33ea01b72839f74496",
           "data": {
@@ -113792,39 +114098,105 @@
               "pointer": "/documents/38"
             }
           ]
-        },
-        {
-          "digest": "81088a87f732f71523e9709f1810428ca191c972c9b8e9c1365d05f43f13cba6",
-          "data": {
-            "documentId": "d108-frus49-306",
-            "date": "1949-12-30",
-            "authorOrSender": "US Secretary of State",
-            "recipient": "US Department of State",
-            "documentNumber": "Instruction 90",
-            "language": "en",
-            "provenance": "FRUS",
-            "originalTextViewed": true,
-            "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
-          },
-          "provenance": [
-            {
-              "path": "data/documents/run108-priority-metadata-b.json",
-              "pointer": "/records/1"
-            }
-          ]
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1949v07p2d306"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "archivalDocumentNumber": "Instruction 90",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895.50 Recovery/11–1449; No. 90",
+          "authorOrSender": "US Secretary of State",
+          "date": "1949-12-30",
+          "documentId": "d108-frus49-306",
+          "documentNumber": "FRUS 1949 VII/2 d306",
+          "id": "d108-frus49-306",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "recipient": "US Embassy in Korea",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1949v07p2/d306"
+        },
+        "digest": "6c17e9bc4ead89b5a7e814ab82a987efe8fd93a3b7c69e0a5468c10d8a304143",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/38"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-b.json",
+            "pointer": "/records/1"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "provenance",
+            "values": [
+              {
+                "value": "FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-priority-metadata-b.json",
+                    "pointer": "/records/1"
+                  }
+                ]
+              },
+              {
+                "value": "US State Department FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-direct-source-audit.json",
+                    "pointer": "/documents/38"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2
       }
     },
     {
       "id": "d108-frus51-304",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
+        {
+          "digest": "071d6478e67c326e7572828609b713c660ed9b875c60cdcd8b05e6d2e2dc89ed",
+          "data": {
+            "documentId": "d108-frus51-304",
+            "date": "1951-05-29",
+            "authorOrSender": "John J. Muccio",
+            "recipient": "US Department of State",
+            "documentNumber": "FRUS 1951 VII/1 d304",
+            "language": "en",
+            "provenance": "FRUS",
+            "originalTextViewed": true,
+            "physicalOriginalObtained": false,
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "Telegram 995",
+            "url": "https://history.state.gov/historicaldocuments/frus1951v07p1/d304",
+            "archivalHeaderVerified": "895B.13/5–2951; 995",
+            "archivalHeaderVerificationDate": "2026-11-30"
+          },
+          "provenance": [
+            {
+              "path": "data/documents/run108-priority-metadata-b.json",
+              "pointer": "/records/2"
+            }
+          ]
+        },
         {
           "digest": "8e8da1629d625e1bd223d721e3dc175e38a20f6b79d9bcf52bee86019a1d35cf",
           "data": {
@@ -113845,38 +114217,79 @@
               "pointer": "/documents/40"
             }
           ]
-        },
-        {
-          "digest": "975b90b0f99bd0268d50227e0150d4a4f3d2042452616d02bd4fbda36a89097c",
-          "data": {
-            "documentId": "d108-frus51-304",
-            "date": "1951-05-29",
-            "authorOrSender": "John J. Muccio",
-            "recipient": "US Department of State",
-            "documentNumber": "Telegram 995",
-            "language": "en",
-            "provenance": "FRUS",
-            "originalTextViewed": true,
-            "physicalOriginalObtained": false,
-            "accessDate": "2026-10-09"
-          },
-          "provenance": [
-            {
-              "path": "data/documents/run108-priority-metadata-b.json",
-              "pointer": "/records/2"
-            }
-          ]
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1951v07p1d304"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "archivalDocumentNumber": "Telegram 995",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895B.13/5–2951; 995",
+          "authorOrSender": "John J. Muccio",
+          "date": "1951-05-29",
+          "documentId": "d108-frus51-304",
+          "documentNumber": "FRUS 1951 VII/1 d304",
+          "id": "d108-frus51-304",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "physicalOriginalObtained": false,
+          "recipient": "US Department of State",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1951v07p1/d304"
+        },
+        "digest": "85ad21da300e8e64e19e7bbc3ac7c4fa405e079d60211e11e9112ce636a13d36",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/40"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-b.json",
+            "pointer": "/records/2"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "provenance",
+            "values": [
+              {
+                "value": "FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-priority-metadata-b.json",
+                    "pointer": "/records/2"
+                  }
+                ]
+              },
+              {
+                "value": "US State Department FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-direct-source-audit.json",
+                    "pointer": "/documents/40"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2
       }
     },
     {
       "id": "d108-frus51-332",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
           "digest": "c4f3ad387679b754a733daf0c6278d592a7404dc9796b71ed519f3c2ce9d5a53",
@@ -113900,16 +114313,20 @@
           ]
         },
         {
-          "digest": "f74cbbe5148a1f4ab82848c4d3429b221e9e8df3d10dbb0c472543459bde2d18",
+          "digest": "fd25f5c159950eae8142f062d3c217ca8e4dd601a9d1450b3994082710dfbc93",
           "data": {
             "documentId": "d108-frus51-332",
             "date": "1951-06-06",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Secretary of State",
-            "documentNumber": "895B.13/6-651; Telegram 1019",
+            "documentNumber": "FRUS 1951 VII/1 d332",
             "provenance": "FRUS",
             "originalTextViewed": true,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "895B.13/6-651; Telegram 1019",
+            "url": "https://history.state.gov/historicaldocuments/frus1951v07p1/d332",
+            "archivalHeaderVerified": "895B.13/6–651; 1019",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -113920,26 +114337,91 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1951v07p1d332"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "archivalDocumentNumber": "895B.13/6-651; Telegram 1019",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895B.13/6–651; 1019",
+          "authorOrSender": "John J. Muccio",
+          "date": "1951-06-06",
+          "documentId": "d108-frus51-332",
+          "documentNumber": "FRUS 1951 VII/1 d332",
+          "id": "d108-frus51-332",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "recipient": "US Secretary of State",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1951v07p1/d332"
+        },
+        "digest": "6b78edbb9524079b258c593bfba9fa0f7f359f45748b161ef1de0767198219cc",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/41"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-c.json",
+            "pointer": "/records/0"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "provenance",
+            "values": [
+              {
+                "value": "FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-priority-metadata-c.json",
+                    "pointer": "/records/0"
+                  }
+                ]
+              },
+              {
+                "value": "US State Department FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-direct-source-audit.json",
+                    "pointer": "/documents/41"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2
       }
     },
     {
       "id": "d108-frus51-339",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
-          "digest": "017143c7ef84b300283dd6b3e7a21adb69ecac34a2d85769d71c5766b80361c4",
+          "digest": "5e75de48e50123352b2efbccd6b5b29e65bb6409ac007abdbf097628af91aa01",
           "data": {
             "documentId": "d108-frus51-339",
             "date": "1951-06-09",
             "authorOrSender": "John J. Muccio",
             "recipient": "US Secretary of State",
-            "documentNumber": "895B.13/6-951; Telegram 1033",
+            "documentNumber": "FRUS 1951 VII/1 d339",
             "provenance": "FRUS",
             "originalTextViewed": true,
-            "accessDate": "2026-10-09"
+            "accessDate": "2026-10-09",
+            "archivalDocumentNumber": "895B.13/6-951; Telegram 1033",
+            "url": "https://history.state.gov/historicaldocuments/frus1951v07p1/d339",
+            "archivalHeaderVerified": "895B.13/6–951; 1033",
+            "archivalHeaderVerificationDate": "2026-11-30"
           },
           "provenance": [
             {
@@ -113971,9 +114453,70 @@
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY",
+          "identityKey": "httpshistorystategovhistoricaldocumentsfrus1951v07p1d339"
+        },
+        "data": {
+          "accessDate": "2026-10-09",
+          "archivalDocumentNumber": "895B.13/6-951; Telegram 1033",
+          "archivalHeaderVerificationDate": "2026-11-30",
+          "archivalHeaderVerified": "895B.13/6–951; 1033",
+          "authorOrSender": "John J. Muccio",
+          "date": "1951-06-09",
+          "documentId": "d108-frus51-339",
+          "documentNumber": "FRUS 1951 VII/1 d339",
+          "id": "d108-frus51-339",
+          "language": "en",
+          "originalPhysicalObtained": false,
+          "originalTextViewed": true,
+          "recipient": "US Secretary of State",
+          "sourceType": "CONTEMPORANEOUS_DIPLOMATIC_RECORD",
+          "textDirectlyOpened": true,
+          "url": "https://history.state.gov/historicaldocuments/frus1951v07p1/d339"
+        },
+        "digest": "2c48cd2cc1e1eded76fb0cf97b7a0a8ef31f240c7821f1fbd4f76549f5b5424c",
+        "provenance": [
+          {
+            "path": "data/documents/run108-direct-source-audit.json",
+            "pointer": "/documents/42"
+          },
+          {
+            "path": "data/documents/run108-priority-metadata-c.json",
+            "pointer": "/records/1"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "provenance",
+            "values": [
+              {
+                "value": "FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-priority-metadata-c.json",
+                    "pointer": "/records/1"
+                  }
+                ]
+              },
+              {
+                "value": "US State Department FRUS",
+                "provenance": [
+                  {
+                    "path": "data/documents/run108-direct-source-audit.json",
+                    "pointer": "/documents/42"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 2
       }
     },
     {

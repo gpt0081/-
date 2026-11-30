@@ -1,6 +1,6 @@
 {
   "canonicalMaterialized": {
-    "documents": 12317,
+    "documents": 12327,
     "claims": 4899,
     "events": 6059,
     "politicians": 2248,
@@ -11,8 +11,8 @@
   "sourceFiles": 5191,
   "sourceStatusCounts": {
     "AUXILIARY_JSON_INDEXED": 1534,
-    "CANONICAL_MATERIALIZED": 2245,
-    "CONFLICT_REVIEW_REQUIRED": 80,
+    "CANONICAL_MATERIALIZED": 2249,
+    "CONFLICT_REVIEW_REQUIRED": 76,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 12,
@@ -41,7 +41,7 @@
     "documents": {
       "sourceRecords": 12527,
       "uniqueIds": 12329,
-      "conflictedIds": 12
+      "conflictedIds": 2
     },
     "claims": {
       "sourceRecords": 4928,
@@ -82,136 +82,6 @@
       "mergeReview": {
         "status": "BLOCKED",
         "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-268",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-a.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-281",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-a.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-290",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-a.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-294",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-a.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-300",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-a.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-303",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-b.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus49-306",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-b.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus51-304",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-b.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus51-332",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-c.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "d108-frus51-339",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run108-direct-source-audit.json",
-        "data/documents/run108-priority-metadata-c.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
       }
     },
     {
@@ -1276,6 +1146,76 @@
     {
       "type": "documents",
       "id": "KHD-CONS",
+      "variantCount": 2,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-268",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-281",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-290",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-294",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-300",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-303",
+      "variantCount": 2,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus49-306",
+      "variantCount": 2,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus51-304",
+      "variantCount": 2,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus51-332",
+      "variantCount": 2,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
+    },
+    {
+      "type": "documents",
+      "id": "d108-frus51-339",
       "variantCount": 2,
       "fieldVariantCount": 1,
       "identityBasis": "SAME_STABLE_DOCUMENT_ID_AND_SHARED_DOCUMENT_KEY"
@@ -7042,7 +6982,7 @@
       "identityBasis": "SAME_STABLE_ROLE_ID_AND_SHARED_TITLE"
     }
   ],
-  "safeMergeCount": 913,
+  "safeMergeCount": 923,
   "exactDuplicateIds": [
     {
       "type": "politicians",
