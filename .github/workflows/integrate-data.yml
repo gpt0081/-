@@ -7,6 +7,9 @@ on:
       - 'scripts/integration_merge.py'
       - 'scripts/recover_missing.py'
       - 'scripts/test_recovery.py'
+      - 'scripts/discover_recovery_history.py'
+      - 'scripts/fetch_recovery_refs.py'
+      - 'scripts/test_recovery_history.py'
       - 'scripts/test_integration_merge.py'
       - 'scripts/reconcile_central_registries.py'
       - 'scripts/audit_integration.py'
@@ -94,6 +97,15 @@ jobs:
           python scripts/test_recovery.py
           git fetch --no-tags --depth=1 origin 257b411e1f816002ac7e1f15492ed48bbf3e72c1 c23e4bb27b78782b63d6f3ab4d1991b48f16adf0
           python scripts/recover_missing.py --source 257b411e1f816002ac7e1f15492ed48bbf3e72c1 --source c23e4bb27b78782b63d6f3ab4d1991b48f16adf0 --output data/integration/generated/recovery-report.json
+      - name: Discover remaining missing records across research branch history
+        id: recovery_history
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          rm -f data/integration/generated/recovery-history-report.json
+          python scripts/test_recovery_history.py
+          python scripts/fetch_recovery_refs.py "${RUNNER_TEMP}/recovery-refs.json"
+          python scripts/discover_recovery_history.py --refs-file "${RUNNER_TEMP}/recovery-refs.json" --output data/integration/generated/recovery-history-report.json
       - name: Preserve generated audit and inventory reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -134,5 +146,14 @@ jobs:
         run: |
           if [ "$RECOVERY_OUTCOME" != "success" ]; then
             echo "::error::Recovery planner did not produce a verified candidate report; central integration gate remains independent."
+            exit 1
+          fi
+      - name: Enforce history discovery execution independently
+        if: always()
+        env:
+          DISCOVERY_OUTCOME: ${{ steps.recovery_history.outcome }}
+        run: |
+          if [ "$DISCOVERY_OUTCOME" != "success" ]; then
+            echo "::error::History discovery incomplete; inspect bounded scope and fetch/read errors."
             exit 1
           fi

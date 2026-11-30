@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "baseCommit": "3501f22f2d6d9119241abce6c39991f240054951",
+  "verified": {
+    "referenceErrors": 13,
+    "groups": 9,
+    "events": 6020,
+    "previousRun": 46360229642
+  },
+  "status": "HISTORY_DISCOVERY_IMPLEMENTED_RUNTIME_PENDING",
+  "next": "Inspect recovery-history-report.json; validate exact source payloads and typed references before restoring. If none, investigate aliases with source identity evidence; do not synthesize event records.",
+  "limits": {
+    "heads": 100,
+    "historyCommits": 200,
+    "blobs": 12000,
+    "historyDepth": 300
+  },
+  "notes": "No data changes; preserve existing gate. Discovery covers event/document shards and roots, not all historical file layouts; no claim of exhaustive absence."
+}
