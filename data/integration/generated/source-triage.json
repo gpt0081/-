@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-30T06:23:49+00:00",
-  "sourceSnapshotCommit": "0994fcd27cf36b4d89c1ee5b57e6973b6335d924",
-  "sourceTreeSha": "cecd7917b8ec8c37bebb6050bedc40b06caf4006",
+  "updatedAt": "2026-11-30T06:48:12+00:00",
+  "sourceSnapshotCommit": "ed49c83a0e881857a91b6c6a54694a264da250cc",
+  "sourceTreeSha": "29c944cb933d420056b5f1c20007bb02bfce54bd",
   "sourceFiles": 5191,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 81,
-    "CANONICAL_MATERIALIZED": 2229,
+    "CANONICAL_MATERIALIZED": 2230,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 10,
     "PRESIDENTIAL_BACKBONE_PRESERVED": 1,
-    "UNMAPPED_AUXILIARY_OR_PARTIAL": 1551
+    "UNMAPPED_AUXILIARY_OR_PARTIAL": 1550
   },
   "centralSyncStatus": "CENTRAL_SYNC_PARTIAL",
   "canonicalSyncVerified": false,
@@ -29790,7 +29790,7 @@
       "sha256": "c3fbfdaeb3ef838723f25641d02f10eb1157fefb295d7e9491d99b89d80d2872",
       "bytes": 5831,
       "recordCounts": {
-        "documents": 0,
+        "documents": 38,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -29801,10 +29801,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run144-korean-debt-crosschecks.json",
@@ -46720,8 +46720,8 @@
     {
       "path": "data/events.json",
       "gitBlobSha": "a5cc652d47d5f37907669318ae1cd688a7f3e93b",
-      "sha256": "4355c12cc6913f931f4d55150ce1c94a6f178bff54a3249fdc8eb2d47ca4f955",
-      "bytes": 8088343,
+      "sha256": "01909e4746ff396289230432a7c8f591c67d8b42b0c0b40f8afe79dce0e0422e",
+      "bytes": 8088373,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -61685,8 +61685,8 @@
     {
       "path": "data/politicians.json",
       "gitBlobSha": "702c16f773bcfb0b6328e1c80bf57714555ad5c5",
-      "sha256": "ee33e62dc84abdcaca1cc5b4d40464a3b7c7c9c37027243cf4b8546beddeec87",
-      "bytes": 15964952,
+      "sha256": "e5aef172bb72705a3375920403fc90e182960621d4b0fbca832fa768dc1a807d",
+      "bytes": 15965228,
       "recordCounts": {
         "documents": 0,
         "claims": 0,

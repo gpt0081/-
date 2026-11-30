@@ -1,16 +1,16 @@
 {
   "schemaVersion": 3,
   "createdAt": "2026-11-22",
-  "updatedAt": "2026-11-30T06:23:49+00:00",
-  "sourceSnapshotCommit": "0994fcd27cf36b4d89c1ee5b57e6973b6335d924",
-  "sourceTreeSha": "cecd7917b8ec8c37bebb6050bedc40b06caf4006",
-  "sourceFilesTotal": 5231,
+  "updatedAt": "2026-11-30T06:48:12+00:00",
+  "sourceSnapshotCommit": "ed49c83a0e881857a91b6c6a54694a264da250cc",
+  "sourceTreeSha": "29c944cb933d420056b5f1c20007bb02bfce54bd",
+  "sourceFilesTotal": 5232,
   "sourceDataFiles": 5191,
-  "nonDataFiles": 40,
+  "nonDataFiles": 41,
   "inventoryGroups": [
     {
       "path": "data/integration/inventory/data-actors.json",
-      "sha": "09522998d028b320554fd2c18ac260951916916c",
+      "sha": "6432a536cb3474ab808d31df86cc6ec98faa4ef2",
       "fileCount": 6,
       "statusCounts": {
         "UNMAPPED_AUXILIARY_OR_PARTIAL": 6
@@ -18,7 +18,7 @@
     },
     {
       "path": "data/integration/inventory/data-annals.json",
-      "sha": "2fa4053bce2cfd740f0da8d4d3ec9c0f0e3b80d1",
+      "sha": "75c1eb7cc967907f853248da73b92b8defc6ae19",
       "fileCount": 426,
       "statusCounts": {
         "NON_JSON_SOURCE_PRESERVED": 422,
@@ -27,7 +27,7 @@
     },
     {
       "path": "data/integration/inventory/data-claims.json",
-      "sha": "772e91d2c1cbb11de9cdc12f779dca2d9f9a98d9",
+      "sha": "0dd74b29c4d98520f69843ef497a676d186cfd9b",
       "fileCount": 488,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 2,
@@ -38,18 +38,18 @@
     },
     {
       "path": "data/integration/inventory/data-documents.json",
-      "sha": "1592682849e3458bdf1cc76e6d978d70627a791c",
+      "sha": "cc222f6fd4afb32edaf8c1953b0981ca510d6f2b",
       "fileCount": 636,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 6,
-        "CANONICAL_MATERIALIZED": 612,
+        "CANONICAL_MATERIALIZED": 613,
         "NON_JSON_SOURCE_PRESERVED": 1,
-        "UNMAPPED_AUXILIARY_OR_PARTIAL": 17
+        "UNMAPPED_AUXILIARY_OR_PARTIAL": 16
       }
     },
     {
       "path": "data/integration/inventory/data-events.json",
-      "sha": "2f3dcfcace333622b8531a0649f8a6b724378404",
+      "sha": "2f72eab922927eff5a91df13f06f8a04ad719cb9",
       "fileCount": 496,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 3,
@@ -60,7 +60,7 @@
     },
     {
       "path": "data/integration/inventory/data-events.json.json",
-      "sha": "736fbde3d802090a1de645e81baf352a9908ae92",
+      "sha": "e1fca969dbd3de7bbab743996d35259540b35291",
       "fileCount": 1,
       "statusCounts": {
         "OPERATIONAL_ROOT_PRESERVED": 1
@@ -68,7 +68,7 @@
     },
     {
       "path": "data/integration/inventory/data-evidence.json",
-      "sha": "01f59941f686d0155a2ec4413592ee2301f77e85",
+      "sha": "ff6db35562fe0bdffd46dd939fddbdc960f31439",
       "fileCount": 192,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 3,
@@ -78,7 +78,7 @@
     },
     {
       "path": "data/integration/inventory/data-laws.json",
-      "sha": "4f1f854195a2faea6e2d4794e83ab56d0bfef3a9",
+      "sha": "0f9a213ae23c84fc94f68890b2bcb6ea46c1a962",
       "fileCount": 1,
       "statusCounts": {
         "UNMAPPED_AUXILIARY_OR_PARTIAL": 1
@@ -86,7 +86,7 @@
     },
     {
       "path": "data/integration/inventory/data-organizations.json",
-      "sha": "f5e99c6972b5310ea66f8cf7eaf4fd2f1dcd8ad7",
+      "sha": "31d3d30cc64d77effc3983e050edf35fa51144fd",
       "fileCount": 53,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 2,
@@ -97,7 +97,7 @@
     },
     {
       "path": "data/integration/inventory/data-politicians.json",
-      "sha": "5ccd0ed70dd6eada2b565545f16f4729f7c34ecb",
+      "sha": "0f360ef2653627464f1dfd6fd8b3efe61d937a8d",
       "fileCount": 366,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 27,
@@ -109,7 +109,7 @@
     },
     {
       "path": "data/integration/inventory/data-politicians.json.json",
-      "sha": "2c5658886d5919343dc78b80bca9548f0b7e7c02",
+      "sha": "e7559f31ea4a8d1214d7172b1d02010729165eb7",
       "fileCount": 1,
       "statusCounts": {
         "OPERATIONAL_ROOT_PRESERVED": 1
@@ -117,7 +117,7 @@
     },
     {
       "path": "data/integration/inventory/data-presidents.json.json",
-      "sha": "17dd44b8a7cb6c0cc9742d765e54ce54c231b4b4",
+      "sha": "a64f5469ec514555c8ebc0b5525da9cb779a381d",
       "fileCount": 1,
       "statusCounts": {
         "PRESIDENTIAL_BACKBONE_PRESERVED": 1
@@ -125,7 +125,7 @@
     },
     {
       "path": "data/integration/inventory/data-research.json",
-      "sha": "bb2240575d9aea53cd7cbf67394b82cefa95d897",
+      "sha": "0bb1c57518c15f13c76d6fdb07ce1841619db910",
       "fileCount": 2523,
       "statusCounts": {
         "BLOCKED_ID_CONFLICT": 38,
@@ -137,7 +137,7 @@
     },
     {
       "path": "data/integration/inventory/data-votes.json",
-      "sha": "0a05a7a0c7661068daf2a3a4f05bdae285461f35",
+      "sha": "f0db343db2bbd32429540f76bc15b75028f0deea",
       "fileCount": 1,
       "statusCounts": {
         "UNMAPPED_AUXILIARY_OR_PARTIAL": 1
@@ -146,21 +146,21 @@
   ],
   "currentPerFileInventory": {
     "path": "data/integration/generated/source-triage.json",
-    "blobSha": "35808f729668c6a63729b03a4a0807181541459c",
+    "blobSha": "5e6c420acbfb4552e3f7396b9a87936ff1f96692",
     "sourceFiles": 5191,
     "status": "CENTRAL_SYNC_PARTIAL"
   },
   "semanticIntegrationStatus": "FULL_INTEGRATION_INCOMPLETE",
   "centralSync": "CENTRAL_SYNC_PARTIAL",
   "canonicalMaterialized": {
-    "documents": 12191,
+    "documents": 12208,
     "claims": 4899,
     "events": 6020,
     "politicians": 2247,
     "organizations": 261,
     "roles": 44
   },
-  "safeMergeCount": 867,
+  "safeMergeCount": 881,
   "conflictedIdCount": 41,
   "conflictsByRegistry": {
     "claims": 6,
@@ -170,8 +170,8 @@
     "politicians": 9,
     "roles": 1
   },
-  "auxiliaryRecords": 2191,
-  "unintegratedSources": 1563,
+  "auxiliaryRecords": 2190,
+  "unintegratedSources": 1562,
   "partialSources": 12,
   "rootSync": {
     "status": "PARTIAL",
@@ -183,8 +183,8 @@
     "politicianFieldConflicts": 60
   },
   "integrityAudit": {
-    "structuralIssues": 6,
-    "referenceIssues": 6
+    "structuralIssues": 4,
+    "referenceIssues": 4
   },
   "politicianReferenceAudit": {
     "canonicalSyncVerified": false,
@@ -195,27 +195,27 @@
   },
   "referenceRepairQueue": {
     "path": "data/integration/generated/reference-repair-queue.json",
-    "blobSha": "a018bd803871e2fefe12ce5244c41bf9a7dc06c7",
-    "targetGroupCount": 5,
-    "occurrenceCount": 6
+    "blobSha": "8cd904a1379521223b120678ba99bde45dc72ab9",
+    "targetGroupCount": 4,
+    "occurrenceCount": 4
   },
   "priority": [
-    "Investigate 5 target groups covering 6 reference errors; fix exact source IDs or malformed reference shapes.",
+    "Investigate 4 target groups covering 4 reference errors; fix exact source IDs or malformed reference shapes.",
     "Resolve 41 source identity conflicts using provenance.",
-    "Classify 2191 auxiliary records across 1563 unresolved source files.",
+    "Classify 2190 auxiliary records across 1562 unresolved source files.",
     "Resolve root field variants and link operational sidecars without name-only identity inference.",
     "Review shared PR #74 field variants without wholesale branch replacement."
   ],
   "migrationRule": "Unambiguous records and conservative field-wise merges are materialized; ambiguous scalar values remain field variants with provenance. Original source alternatives are retained.",
   "lastAudit": {
     "date": "2026-11-30",
-    "sourceSnapshotCommit": "0994fcd27cf36b4d89c1ee5b57e6973b6335d924",
+    "sourceSnapshotCommit": "ed49c83a0e881857a91b6c6a54694a264da250cc",
     "sourceDataFiles": 5191,
-    "safeMergeCount": 867,
+    "safeMergeCount": 881,
     "conflictedIds": 41,
-    "auxiliaryRecords": 2191,
-    "unintegratedSources": 1563,
-    "referenceIssueCount": 6,
+    "auxiliaryRecords": 2190,
+    "unintegratedSources": 1562,
+    "referenceIssueCount": 4,
     "centralSync": "CENTRAL_SYNC_PARTIAL"
   },
   "note": "Registry presence is not proof of historical truth. Source identity, claim truth, provenance independence and historical responsibility remain separate review questions."

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "group": "data-documents.json",
-  "sourceSnapshotCommit": "0994fcd27cf36b4d89c1ee5b57e6973b6335d924",
-  "sourceTreeSha": "cecd7917b8ec8c37bebb6050bedc40b06caf4006",
+  "sourceSnapshotCommit": "ed49c83a0e881857a91b6c6a54694a264da250cc",
+  "sourceTreeSha": "29c944cb933d420056b5f1c20007bb02bfce54bd",
   "fileCount": 636,
   "statusCounts": {
     "BLOCKED_ID_CONFLICT": 6,
-    "CANONICAL_MATERIALIZED": 612,
+    "CANONICAL_MATERIALIZED": 613,
     "NON_JSON_SOURCE_PRESERVED": 1,
-    "UNMAPPED_AUXILIARY_OR_PARTIAL": 17
+    "UNMAPPED_AUXILIARY_OR_PARTIAL": 16
   },
   "files": [
     {
@@ -8231,7 +8231,7 @@
       "sha256": "c3fbfdaeb3ef838723f25641d02f10eb1157fefb295d7e9491d99b89d80d2872",
       "bytes": 5831,
       "recordCounts": {
-        "documents": 0,
+        "documents": 38,
         "claims": 0,
         "events": 0,
         "politicians": 0,
@@ -8242,10 +8242,10 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "AUXILIARY_JSON_INDEXED",
-      "status": "UNMAPPED_AUXILIARY_OR_PARTIAL",
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
       "conflicts": [],
-      "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
+      "unintegratedReason": null
     },
     {
       "path": "data/documents/run144-korean-debt-crosschecks.json",

@@ -29156,24 +29156,23 @@
       "path": "data/documents/run144-frus-june1953.json",
       "sha256": "c3fbfdaeb3ef838723f25641d02f10eb1157fefb295d7e9491d99b89d80d2872",
       "bytes": 5831,
-      "status": "AUXILIARY_JSON_INDEXED",
+      "status": "CANONICAL_MATERIALIZED",
       "targetLayer": "document_registry_source",
       "targetRegistries": [
         "documents"
       ],
       "recordCounts": {
-        "documents": 0,
+        "documents": 38,
         "claims": 0,
         "events": 0,
         "politicians": 0,
         "organizations": 0,
         "roles": 0
       },
-      "unmappedRecordCount": 1,
+      "unmappedRecordCount": 0,
       "centralMapping": {
-        "integrated": 0,
-        "conflicted": 0,
-        "reason": "NO_RECOGNIZED_REGISTRY_RECORDS"
+        "integrated": 38,
+        "conflicted": 0
       }
     },
     {
@@ -46792,8 +46791,8 @@
     },
     {
       "path": "data/events.json",
-      "sha256": "4355c12cc6913f931f4d55150ce1c94a6f178bff54a3249fdc8eb2d47ca4f955",
-      "bytes": 8088343,
+      "sha256": "01909e4746ff396289230432a7c8f591c67d8b42b0c0b40f8afe79dce0e0422e",
+      "bytes": 8088373,
       "status": "OPERATIONAL_ROOT_PRESERVED",
       "targetLayer": "operational_root",
       "targetRegistries": [
@@ -62186,8 +62185,8 @@
     },
     {
       "path": "data/politicians.json",
-      "sha256": "ee33e62dc84abdcaca1cc5b4d40464a3b7c7c9c37027243cf4b8546beddeec87",
-      "bytes": 15964952,
+      "sha256": "e5aef172bb72705a3375920403fc90e182960621d4b0fbca832fa768dc1a807d",
+      "bytes": 15965228,
       "status": "OPERATIONAL_ROOT_PRESERVED",
       "targetLayer": "operational_root",
       "targetRegistries": [

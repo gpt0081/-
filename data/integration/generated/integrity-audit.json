@@ -1,7 +1,7 @@
 {
   "sourceFiles": 5191,
   "uniqueCentralIds": {
-    "documents": 12203,
+    "documents": 12220,
     "claims": 4905,
     "events": 6032,
     "politicians": 2256,
@@ -9,7 +9,7 @@
     "roles": 45
   },
   "conflictedIds": 41,
-  "auxiliaryRecords": 2191,
+  "auxiliaryRecords": 2190,
   "unresolvedSources": [
     "data/actors/run125b-us-external-actors.json",
     "data/actors/run125c-us-economic-mission.json",
@@ -45,7 +45,6 @@
     "data/documents/run128-source-index.json",
     "data/documents/run131-index.json",
     "data/documents/run142-frus-treaty-negotiation.json",
-    "data/documents/run144-frus-june1953.json",
     "data/documents/run160-frus1961-source-headers.json",
     "data/documents/run51-robertson-armistice-bargain.json",
     "data/documents/run52-armistice-implementation-reconstruction.json",
@@ -1595,14 +1594,6 @@
     {
       "code": "DANGLING_REFERENCE",
       "kind": "politicians",
-      "id": "pol-paik-too-chin",
-      "field": "documentIds",
-      "targetKind": "documents",
-      "targetId": "frus-1953-605"
-    },
-    {
-      "code": "DANGLING_REFERENCE",
-      "kind": "politicians",
       "id": "pol-r149-jang-myeon",
       "field": "eventIds",
       "targetKind": "events",
@@ -1615,17 +1606,9 @@
       "field": "eventIds",
       "targetKind": "events",
       "targetId": "evt107-pa-354"
-    },
-    {
-      "code": "DANGLING_REFERENCE",
-      "kind": "politicians",
-      "id": "pol-yang-yu-chan",
-      "field": "documentIds",
-      "targetKind": "documents",
-      "targetId": "frus-1953-605"
     }
   ],
-  "referenceIssueCount": 6,
+  "referenceIssueCount": 4,
   "crosswalkGaps": [],
   "rootSyncStatus": "PARTIAL",
   "centralSync": "PARTIAL",
