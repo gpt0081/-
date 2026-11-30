@@ -15,6 +15,8 @@ on:
       - 'scripts/audit_integration.py'
       - 'scripts/link_operational_layers.py'
       - 'scripts/triage_integration.py'
+      - 'scripts/profile_integration_backlog.py'
+      - 'scripts/test_backlog_profiler.py'
       - 'scripts/audit_politician_references.py'
       - 'data/**'
       - '!data/integration/generated/**'
@@ -106,6 +108,13 @@ jobs:
           python scripts/test_recovery_history.py
           python scripts/fetch_recovery_refs.py "${RUNNER_TEMP}/recovery-refs.json"
           python scripts/discover_recovery_history.py --refs-file "${RUNNER_TEMP}/recovery-refs.json" --output data/integration/generated/recovery-history-report.json
+      - name: Profile every unresolved source and preserve conflict queue
+        id: backlog_profile
+        continue-on-error: true
+        run: |
+          rm -f data/integration/generated/backlog-schema-queue.json
+          python scripts/test_backlog_profiler.py
+          python scripts/profile_integration_backlog.py
       - name: Preserve generated audit and inventory reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -155,5 +164,14 @@ jobs:
         run: |
           if [ "$DISCOVERY_OUTCOME" != "success" ]; then
             echo "::error::History discovery incomplete; inspect bounded scope and fetch/read errors."
+            exit 1
+          fi
+      - name: Enforce complete backlog profiling independently
+        if: always()
+        env:
+          PROFILE_OUTCOME: ${{ steps.backlog_profile.outcome }}
+        run: |
+          if [ "$PROFILE_OUTCOME" != "success" ]; then
+            echo "::error::Backlog profiling incomplete; review source hashes and read errors."
             exit 1
           fi
