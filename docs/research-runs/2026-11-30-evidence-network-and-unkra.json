@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "baseCommit": "527bb2a24ef508775cfe21d9d799a97012864cad",
+  "priorAuditRun": 46395149257,
+  "prior": {
+    "referenceIssues": 4,
+    "conflicts": 31,
+    "unintegrated": 1546,
+    "documents": 12327,
+    "politicians": 2248
+  },
+  "sourceFiles": [
+    {
+      "path": "data/research/evidence/pass-160-august31-disposition-audit.json",
+      "blobSha": "dea0b3abf7e9ac66709be086d0b658d05b9334fe",
+      "rows": 3
+    },
+    {
+      "path": "data/research/evidence/pass-161-institutional-dismantling-audit.json",
+      "blobSha": "baadd2dc17b23fa341ae1ff3ee5a71ea679dd3ca",
+      "rows": 6
+    },
+    {
+      "path": "data/research/evidence/pass-239-domestic-constitutional-primary-audit.json",
+      "blobSha": "d57f64e24f154063918c92427fcd053da2eb8ed0",
+      "rows": 4
+    },
+    {
+      "path": "data/research/evidence/pass-240-busan-martial-law-domestic-command-audit.json",
+      "blobSha": "9bb9c9a3e397a723fc2490645c0d9c2ca2444fba",
+      "rows": 26
+    },
+    {
+      "path": "data/politicians/run198-october-actor-network.json",
+      "blobSha": "a3c94fd5efac4482847148fff9d5541242521520",
+      "rows": 21
+    }
+  ],
+  "candidateRows": 60,
+  "identityCorrection": {
+    "id": "org-unkra",
+    "path": "data/organizations/run148-institutions.json",
+    "blobSha": "92d01b8a4cca4e43a701b26a298de2eab519c89f",
+    "pointer": "/organizations/7",
+    "before": {
+      "id": "org-unkra",
+      "name": "유엔한국재건단 UNKRA",
+      "period": "1950-1960",
+      "type": "유엔기구",
+      "sourceId": "d148b-unkra",
+      "identityStatus": "provisional registry; continuity and exact establishment dates require official administrative history"
+    },
+    "after": {
+      "id": "org-unkra",
+      "name": "United Nations Korean Reconstruction Agency",
+      "period": "1950-1960",
+      "type": "유엔기구",
+      "sourceId": "d148b-unkra",
+      "identityStatus": "provisional registry; continuity and exact establishment dates require official administrative history",
+      "aliases": [
+        "유엔한국재건단 UNKRA",
+        "유엔한국재건단",
+        "UNKRA"
+      ]
+    },
+    "canonicalSource": "data/organizations/registry.json",
+    "canonicalBlobSha": "a758741661d410bebdee5a1115e2e90cf886f2fe",
+    "document": "d148b-unkra",
+    "basis": "Existing stable ID, explicit Korean alias and UNKRA acronym in source, linked National Archives UNKRA guide. Period differences retained, no new historical verification."
+  },
+  "blocked": [
+    {
+      "id": "doc-r218-nahf-0121",
+      "reason": "Two distinct archive item IDs and dates. Requires reference-by-reference disambiguation before splitting."
+    },
+    {
+      "id": "NARA-USAFIK-GUIDE",
+      "reason": "Specific collection guide vs generic archive homepage; do not merge or split without reference audit."
+    }
+  ],
+  "policy": "Only scoped reviewed batches, exact payload and source offsets. No automatic promotion; no existing gate weakening. Source research reports include additional findings which remain separate.",
+  "postMergeAudit": "PENDING",
+  "next": "Check actual conflict and canonical deltas; then review distinct archive document ID collisions and remaining evidence schemas."
+}
