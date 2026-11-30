@@ -369,11 +369,78 @@ def existing_status_is_more_mature(existing, incoming):
     return STATUS_RANK[left] > STATUS_RANK[right]
 
 
-def extract_additional_registry_collections(obj, allowed_kinds):
+
+def _reviewed_legacy_collections(obj, allowed_kinds, source_path):
+    """Explicit, reviewed migration adapters; keep payload and original index unchanged."""
+    def batch(field, validator):
+        items = obj.get(field)
+        if not isinstance(items, list) or not items:
+            return None
+        if not all(isinstance(row, dict) and isinstance(row.get("id"), str)
+                   and validator(row) for row in items):
+            return None
+        if len({row["id"] for row in items}) != len(items):
+            return None
+        return items
+
+    def date_ok(row):
+        return isinstance(row.get("date"), str) and bool(re.fullmatch(r"\d{4}-\d{2}(?:-\d{2})?", row["date"]))
+
+    if "documents" in allowed_kinds:
+        if re.fullmatch(r"data/documents/run128-frus-metadata-[a-d]\.json", source_path):
+            def valid(row):
+                return (bool(re.fullmatch(r"r128-frus-\d+", row["id"]))
+                        and row.get("originalLocation") == "https://history.state.gov/historicaldocuments/frus1952-54v15p1/d" + row["id"].rsplit("-", 1)[1]
+                        and row.get("provenance") == "US FRUS" and date_ok(row)
+                        and isinstance(row.get("title"), str) and bool(row["title"]))
+            items = batch("entries", valid)
+            if items is not None:
+                yield ("documents", "entries", items)
+        elif source_path == "data/documents/run128-korean-metadata.json":
+            def valid(row):
+                return (bool(re.fullmatch(r"r128-dh-\d{4}", row["id"]))
+                        and row.get("originalLocation") == "https://db.history.go.kr/contemp/level.do?levelId=dh_025_1952_06_14_" + row["id"].rsplit("-", 1)[1]
+                        and date_ok(row) and isinstance(row.get("title"), str) and bool(row["title"]))
+            items = batch("entries", valid)
+            if items is not None:
+                yield ("documents", "entries", items)
+        elif source_path in {
+            "data/documents/run51-robertson-armistice-bargain.json",
+            "data/documents/run52-armistice-implementation-reconstruction.json",
+        }:
+            def valid(row):
+                return (bool(re.fullmatch(r"FRUS-XV2-d\d+", row["id"]))
+                        and row.get("url") == "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d" + row["id"].rsplit("-d", 1)[1]
+                        and isinstance(row.get("officialPrimary"), bool))
+            items = batch("directlyOpened", valid)
+            if items is not None:
+                yield ("documents", "directlyOpened", items)
+
+    action_prefixes = {
+        "data/events/run113-15principles-policy-actions.json": (113, "evt113-"),
+        "data/events/run114-institutional-actions.json": (114, "evt114-"),
+        "data/events/run114b-april21-actions.json": ("114b", "act114b-"),
+        "data/events/run142-1948-constitutional-budget-votes.json": (142, "act142-"),
+    }
+    if "events" in allowed_kinds and source_path in action_prefixes:
+        run, prefix = action_prefixes[source_path]
+        def valid(row):
+            evidence = row.get("documentIds", row.get("observed_by"))
+            return (obj.get("run") == run and row["id"].startswith(prefix)
+                    and date_ok(row) and any(isinstance(row.get(key), str) and row[key]
+                        for key in ("name", "title", "description", "scope"))
+                    and isinstance(evidence, list) and bool(evidence)
+                    and all(isinstance(ref, str) and ref for ref in evidence))
+        items = batch("actions", valid)
+        if items is not None:
+            yield ("events", "actions", items)
+
+
+def extract_additional_registry_collections(obj, allowed_kinds, source_path=""):
     """Extract legacy document arrays and one nested additional event conservatively."""
     if not isinstance(obj, dict):
         return []
-    extracted = []
+    extracted = list(_reviewed_legacy_collections(obj, allowed_kinds, source_path))
     document_id_fields = ("id", "documentId", "document_id",
                           "candidateDocumentId", "candidate_document_id")
     document_descriptors = ("title", "originalLocation", "original_location", "url",

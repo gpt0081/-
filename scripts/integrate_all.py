@@ -143,7 +143,7 @@ for path in sorted(DATA.rglob("*")):
         # Preserve older document bundles stored in "sources"/"metadataOnly"
         # and event corrections carrying one nested "additionalEvent".
         collections_to_read.extend(
-            extract_additional_registry_collections(obj, allowed_kinds)
+            extract_additional_registry_collections(obj, allowed_kinds, rel)
         )
     elif isinstance(obj, list) and kind in KINDS and kind in allowed_kinds:
         collections_to_read.append((kind, kind, obj))
