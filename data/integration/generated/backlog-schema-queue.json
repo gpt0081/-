@@ -1,5 +1,5 @@
 {
-  "conflictCount": 30,
+  "conflictCount": 26,
   "conflictQueue": [
     {
       "id": "pol-cho-bong-am",
@@ -136,20 +136,6 @@
       "variantCount": 3
     },
     {
-      "id": "cand-p239k-choi-kyoo-ok",
-      "mergeReview": {
-        "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/politicians/pass-239k-1955-actors.json",
-        "data/politicians/pass-239m-1954-constitutional-actors.json",
-        "data/politicians/pass-257q-1954-cabinet-actors.json"
-      ],
-      "type": "politicians",
-      "variantCount": 3
-    },
-    {
       "id": "CLM-JSY-EXCERPT-AMENDMENT-LEADERSHIP",
       "mergeReview": {
         "reason": "NO_COMMON_CLAIM_STATEMENT",
@@ -158,32 +144,6 @@
       "sources": [
         "data/research/evidence/pass-228-jang-seok-yun-transition-and-assassination-warning.json",
         "data/research/evidence/pass-229-jang-seok-yun-may23-attribution.json"
-      ],
-      "type": "claims",
-      "variantCount": 2
-    },
-    {
-      "id": "claim-19520615-chinese-pow-options-accepted",
-      "mergeReview": {
-        "reason": "NO_COMMON_CLAIM_STATEMENT",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/claims/pass-229-1952-cabinet-economy-trial.json",
-        "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json"
-      ],
-      "type": "claims",
-      "variantCount": 2
-    },
-    {
-      "id": "claim-19520618-us-intervention-executed",
-      "mergeReview": {
-        "reason": "NO_COMMON_CLAIM_STATEMENT",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/claims/pass-229-1952-cabinet-economy-trial.json",
-        "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json"
       ],
       "type": "claims",
       "variantCount": 2
@@ -410,19 +370,6 @@
       "variantCount": 2
     },
     {
-      "id": "cand-p239k-lee-sun-kun",
-      "mergeReview": {
-        "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/politicians/pass-239k-1955-actors.json",
-        "data/politicians/pass-257v-1954-education-election-actors.json"
-      ],
-      "type": "politicians",
-      "variantCount": 2
-    },
-    {
       "id": "role-cand-kib-head-hong-1954",
       "mergeReview": {
         "reason": "NO_COMMON_ROLE_NAME_OR_TITLE",
@@ -440,10 +387,10 @@
     "CONFLICTING_BIRTH_DATES": 1,
     "CONFLICTING_DOCUMENT_NUMBERS": 1,
     "CONFLICTING_EVENT_DATES": 6,
-    "NO_COMMON_CLAIM_STATEMENT": 6,
+    "NO_COMMON_CLAIM_STATEMENT": 4,
     "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION": 1,
     "NO_COMMON_EVENT_NAME_OR_COMPATIBLE_DATE": 6,
-    "NO_COMMON_PERSON_NAME_OR_ALIAS": 8,
+    "NO_COMMON_PERSON_NAME_OR_ALIAS": 6,
     "NO_COMMON_ROLE_NAME_OR_TITLE": 1
   },
   "errors": [],
@@ -10356,15 +10303,6 @@
     {
       "candidates": [
         {
-          "candidateRows": 16,
-          "field": "existingActors",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 16
-          },
-          "rows": 16
-        },
-        {
           "candidateRows": 5,
           "field": "newPeople",
           "kind": "politicians",
@@ -11656,17 +11594,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 10,
-          "field": "documents",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-101-peace-line-prehistory-graph.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-c847d022dcde7ab9c343",
@@ -11705,7 +11633,7 @@
           "str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -12157,15 +12085,6 @@
             "CANDIDATE": 10
           },
           "rows": 10
-        },
-        {
-          "candidateRows": 10,
-          "field": "actor_network_updates",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
         }
       ],
       "path": "data/research/candidates/pass-145-teachers-bill-deliberation-and-counterpressure.json",
@@ -12227,15 +12146,6 @@
           "candidateRows": 10,
           "field": "actor_network_updates",
           "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
-        },
-        {
-          "candidateRows": 10,
-          "field": "actor_network_updates",
-          "kind": "roles",
           "rowShapes": {
             "CANDIDATE": 10
           },
@@ -12370,15 +12280,6 @@
             "CANDIDATE": 10
           },
           "rows": 10
-        },
-        {
-          "candidateRows": 6,
-          "field": "documents",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 6
-          },
-          "rows": 6
         }
       ],
       "path": "data/research/candidates/pass-148-postcoup-education-legislation-lineage.json",
@@ -12444,15 +12345,6 @@
             "CANDIDATE": 10
           },
           "rows": 10
-        },
-        {
-          "candidateRows": 4,
-          "field": "documents",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 4
-          },
-          "rows": 4
         }
       ],
       "path": "data/research/candidates/pass-149-law708-teacher-labor-control.json",
@@ -12518,15 +12410,6 @@
           "candidateRows": 10,
           "field": "actor_nodes_to_deepen",
           "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
-        },
-        {
-          "candidateRows": 10,
-          "field": "documents",
-          "kind": "roles",
           "rowShapes": {
             "CANDIDATE": 10
           },
@@ -12974,17 +12857,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 11,
-          "field": "documents_directly_verified",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 11
-          },
-          "rows": 11
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-204-1949-governance-primary-expansion.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-5c17dee6b70262fc683b",
@@ -13031,7 +12904,7 @@
           "str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -13040,15 +12913,6 @@
     },
     {
       "candidates": [
-        {
-          "candidateRows": 18,
-          "field": "documents_directly_verified",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 18
-          },
-          "rows": 18
-        },
         {
           "candidateRows": 8,
           "field": "event_candidates",
@@ -13109,17 +12973,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 14,
-          "field": "documents_directly_verified",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 14
-          },
-          "rows": 14
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-206-institutions-legislation-party-network.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-c6bec278cddfe607eec0",
@@ -13162,7 +13016,7 @@
           "str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -13170,17 +13024,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 10,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-260-peacetime-state-building-network.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-2cd48f1d708850dd704c",
@@ -13223,7 +13067,7 @@
           "array:str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -13231,17 +13075,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 15,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 15
-          },
-          "rows": 15
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-261-central-bank-labor-local-election-network.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-bd94cc0debbcf09fd2eb",
@@ -13288,7 +13122,7 @@
           "array:str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -13832,17 +13666,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 11,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 11
-          },
-          "rows": 11
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-267-so-min-ho-release-and-investigator-identities.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-b6045c1437d6308aa6d8",
@@ -13897,7 +13721,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -13976,17 +13800,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 10,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-268-so-min-ho-committee-composition-audit.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-40eb27589fddd9499e02",
@@ -14041,7 +13855,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14049,17 +13863,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 12,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 12
-          },
-          "rows": 12
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-269-so-min-ho-release-delay-and-judicial-actors.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-4bb55d1fdada3b2f471e",
@@ -14126,7 +13930,7 @@
           "str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14134,17 +13938,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 5,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 5
-          },
-          "rows": 5
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-270-so-min-ho-release-public-reaction-corroboration.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-40eb27589fddd9499e02",
@@ -14199,7 +13993,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14207,17 +14001,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 9,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 9
-          },
-          "rows": 9
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-271-busan-crisis-military-neutrality-command-chain.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-40eb27589fddd9499e02",
@@ -14272,7 +14056,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14280,17 +14064,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 12,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 12
-          },
-          "rows": 12
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-272-directive-217-frus-command-chain.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-40eb27589fddd9499e02",
@@ -14345,7 +14119,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14353,17 +14127,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 8,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 8
-          },
-          "rows": 8
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-273-domestic-martial-law-instruments.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-87ef6c0767a2933d2700",
@@ -14422,7 +14186,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14430,17 +14194,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 13,
-          "field": "documents_opened",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 13
-          },
-          "rows": 13
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-274-yun-woo-kyong-rhee-direct-command.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-8948821611605685a8ba",
@@ -14495,7 +14249,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -14504,15 +14258,6 @@
     },
     {
       "candidates": [
-        {
-          "candidateRows": 10,
-          "field": "documents",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 10
-          },
-          "rows": 10
-        },
         {
           "candidateRows": 2,
           "field": "officialMilitaryActors",
@@ -14599,15 +14344,6 @@
           "rows": 6
         },
         {
-          "candidateRows": 3,
-          "field": "documents",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 3
-          },
-          "rows": 3
-        },
-        {
           "candidateRows": 4,
           "field": "organizations",
           "kind": "politicians",
@@ -14667,17 +14403,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 8,
-          "field": "documents",
-          "kind": "roles",
-          "rowShapes": {
-            "CANDIDATE": 8
-          },
-          "rows": 8
-        }
-      ],
+      "candidates": [],
       "path": "data/research/candidates/pass-96-fisheries-terminal-series.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-c8834137803c144e5e7e",
@@ -14712,7 +14438,7 @@
           "str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "politician_candidate_source",
       "targetRegistries": [
         "politicians",
@@ -18996,25 +18722,6 @@
           "rows": 12
         },
         {
-          "candidateRows": 11,
-          "field": "documentsOpened",
-          "kind": "events",
-          "rowShapes": {
-            "CANDIDATE": 11,
-            "MISSING_EVENT_DATE": 1
-          },
-          "rows": 12
-        },
-        {
-          "candidateRows": 12,
-          "field": "documentsOpened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 12
-          },
-          "rows": 12
-        },
-        {
           "candidateRows": 10,
           "field": "politicianNodesToPromoteOrAdd",
           "kind": "organizations",
@@ -19412,15 +19119,6 @@
             "CANDIDATE": 5
           },
           "rows": 5
-        },
-        {
-          "candidateRows": 5,
-          "field": "documentsOpened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 5
-          },
-          "rows": 5
         }
       ],
       "path": "data/research/evidence/pass-159-anti-national-law-july-audit.json",
@@ -19473,25 +19171,6 @@
           "candidateRows": 7,
           "field": "documentsOpened",
           "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 7
-          },
-          "rows": 7
-        },
-        {
-          "candidateRows": 1,
-          "field": "documentsOpened",
-          "kind": "events",
-          "rowShapes": {
-            "CANDIDATE": 1,
-            "MISSING_EVENT_DATE": 6
-          },
-          "rows": 7
-        },
-        {
-          "candidateRows": 7,
-          "field": "documentsOpened",
-          "kind": "organizations",
           "rowShapes": {
             "CANDIDATE": 7
           },
@@ -19552,25 +19231,6 @@
           "candidateRows": 3,
           "field": "documentsOpened",
           "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 3
-          },
-          "rows": 3
-        },
-        {
-          "candidateRows": 1,
-          "field": "documentsOpened",
-          "kind": "events",
-          "rowShapes": {
-            "CANDIDATE": 1,
-            "MISSING_EVENT_DATE": 2
-          },
-          "rows": 3
-        },
-        {
-          "candidateRows": 3,
-          "field": "documentsOpened",
-          "kind": "organizations",
           "rowShapes": {
             "CANDIDATE": 3
           },
@@ -20017,15 +19677,6 @@
           "candidateRows": 8,
           "field": "documentsOpened",
           "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 8
-          },
-          "rows": 8
-        },
-        {
-          "candidateRows": 8,
-          "field": "documentsOpened",
-          "kind": "organizations",
           "rowShapes": {
             "CANDIDATE": 8
           },
@@ -20612,25 +20263,6 @@
             "CANDIDATE": 5
           },
           "rows": 5
-        },
-        {
-          "candidateRows": 4,
-          "field": "documents_directly_opened",
-          "kind": "events",
-          "rowShapes": {
-            "CANDIDATE": 4,
-            "MISSING_EVENT_DATE": 1
-          },
-          "rows": 5
-        },
-        {
-          "candidateRows": 5,
-          "field": "documents_directly_opened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 5
-          },
-          "rows": 5
         }
       ],
       "path": "data/research/evidence/pass-227-jang-seok-yun-state-administration-expansion.json",
@@ -21112,6 +20744,15 @@
         },
         {
           "candidateRows": 2,
+          "field": "claims",
+          "kind": "claims",
+          "rowShapes": {
+            "CANDIDATE": 2
+          },
+          "rows": 2
+        },
+        {
+          "candidateRows": 2,
           "field": "documents",
           "kind": "documents",
           "rowShapes": {
@@ -21123,7 +20764,7 @@
       "path": "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-a67e95ef074b6ed41582",
-      "sha256": "4af819a4923800fc5818b684b0500fb844aa7e54e1695f308a1146905ed61dab",
+      "sha256": "9d672611a9e920fbab279f2668f3bacf868496f5ca5725a33dcc468c37d26ea1",
       "shape": [
         [
           "accessDate",
@@ -21705,17 +21346,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 4,
-          "field": "debts",
-          "kind": "claims",
-          "rowShapes": {
-            "CANDIDATE": 4
-          },
-          "rows": 4
-        }
-      ],
+      "candidates": [],
       "path": "data/research/history-debt-run92.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-a7d223baff4b50371c4f",
@@ -21738,7 +21369,7 @@
           "bool"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "research_supporting_layer",
       "targetRegistries": [
         "documents",
@@ -22091,17 +21722,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 13,
-          "field": "debts",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 13
-          },
-          "rows": 13
-        }
-      ],
+      "candidates": [],
       "path": "data/research/history-debt/run206-may-june1951.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-fc4272b0c95670c27a06",
@@ -22128,7 +21749,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "history_debt_layer",
       "targetRegistries": [
         "history_debt",
@@ -22139,17 +21760,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 4,
-          "field": "debts",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 4
-          },
-          "rows": 4
-        }
-      ],
+      "candidates": [],
       "path": "data/research/history-debt/run206b-june02-05.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-da701f1af45f6e323023",
@@ -22172,7 +21783,7 @@
           "bool"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "history_debt_layer",
       "targetRegistries": [
         "history_debt",
@@ -22221,17 +21832,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 3,
-          "field": "debts",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 3
-          },
-          "rows": 3
-        }
-      ],
+      "candidates": [],
       "path": "data/research/history-debt/run206d-economic-biography.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-da701f1af45f6e323023",
@@ -22254,7 +21855,7 @@
           "bool"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "history_debt_layer",
       "targetRegistries": [
         "history_debt",
@@ -40804,17 +40405,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 24,
-          "field": "researchLines",
-          "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 24
-          },
-          "rows": 24
-        }
-      ],
+      "candidates": [],
       "path": "data/research/pass-251-execution-ledger.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-fac8f39072b4f9820f61",
@@ -40889,7 +40480,7 @@
           "bool"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "execution_ledger_layer",
       "targetRegistries": [
         "execution_ledger",
@@ -42107,15 +41698,6 @@
           "candidateRows": 13,
           "field": "documentsOpened",
           "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 13
-          },
-          "rows": 13
-        },
-        {
-          "candidateRows": 13,
-          "field": "documentsOpened",
-          "kind": "organizations",
           "rowShapes": {
             "CANDIDATE": 13
           },
@@ -47621,24 +47203,6 @@
             "CANDIDATE": 25
           },
           "rows": 25
-        },
-        {
-          "candidateRows": 25,
-          "field": "documentsOpened",
-          "kind": "events",
-          "rowShapes": {
-            "CANDIDATE": 25
-          },
-          "rows": 25
-        },
-        {
-          "candidateRows": 25,
-          "field": "documentsOpened",
-          "kind": "organizations",
-          "rowShapes": {
-            "CANDIDATE": 25
-          },
-          "rows": 25
         }
       ],
       "path": "data/research/run44_pow_won_counterorder_and_command_split.json",
@@ -47729,15 +47293,6 @@
           "candidateRows": 12,
           "field": "documentsOpened",
           "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 12
-          },
-          "rows": 12
-        },
-        {
-          "candidateRows": 12,
-          "field": "documentsOpened",
-          "kind": "organizations",
           "rowShapes": {
             "CANDIDATE": 12
           },
@@ -49798,17 +49353,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 23,
-          "field": "independentResearchLines",
-          "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 23
-          },
-          "rows": 23
-        }
-      ],
+      "candidates": [],
       "path": "data/research/runs/2026-10-08-run92-research-lines.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-e0c8946b6c64f79636a4",
@@ -49827,7 +49372,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "execution_ledger_layer",
       "targetRegistries": [
         "execution_ledger",
@@ -60200,17 +59745,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 40,
-          "field": "independentResearchLines",
-          "kind": "politicians",
-          "rowShapes": {
-            "CANDIDATE": 40
-          },
-          "rows": 40
-        }
-      ],
+      "candidates": [],
       "path": "data/research/runs/2026-10-26-run160-ledger.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-2d310aeadb0c3c0cb825",
@@ -60325,7 +59860,7 @@
           "str"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "execution_ledger_layer",
       "targetRegistries": [
         "execution_ledger",
@@ -78558,17 +78093,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 14,
-          "field": "researchLines",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 14
-          },
-          "rows": 14
-        }
-      ],
+      "candidates": [],
       "path": "data/research/runs/run110-lines-a.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-c9e946c7d368f7e5d838",
@@ -78583,7 +78108,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "execution_ledger_layer",
       "targetRegistries": [
         "execution_ledger",
@@ -78594,17 +78119,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 7,
-          "field": "researchLines",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 7
-          },
-          "rows": 7
-        }
-      ],
+      "candidates": [],
       "path": "data/research/runs/run110-lines-b1.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-c9e946c7d368f7e5d838",
@@ -78619,7 +78134,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "execution_ledger_layer",
       "targetRegistries": [
         "execution_ledger",
@@ -78630,17 +78145,7 @@
       ]
     },
     {
-      "candidates": [
-        {
-          "candidateRows": 7,
-          "field": "researchLines",
-          "kind": "documents",
-          "rowShapes": {
-            "CANDIDATE": 7
-          },
-          "rows": 7
-        }
-      ],
+      "candidates": [],
       "path": "data/research/runs/run110-lines-b2.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-c9e946c7d368f7e5d838",
@@ -78655,7 +78160,7 @@
           "int"
         ]
       ],
-      "status": "CANDIDATE_SCHEMA_REVIEW",
+      "status": "SPECIALIZED_OR_UNMAPPED_REVIEW",
       "targetLayer": "execution_ledger_layer",
       "targetRegistries": [
         "execution_ledger",
@@ -80606,69 +80111,6 @@
   "schemaGroupCount": 1072,
   "schemaGroups": [
     {
-      "candidateFileCount": 4,
-      "candidateRowOccurrences": 36,
-      "fileCount": 4,
-      "files": [
-        "data/research/candidates/pass-268-so-min-ho-committee-composition-audit.json",
-        "data/research/candidates/pass-270-so-min-ho-release-public-reaction-corroboration.json",
-        "data/research/candidates/pass-271-busan-crisis-military-neutrality-command-chain.json",
-        "data/research/candidates/pass-272-directive-217-frus-command-chain.json"
-      ],
-      "id": "schema-40eb27589fddd9499e02",
-      "shape": [
-        [
-          "actor_updates",
-          "array:dict"
-        ],
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "continuation_from",
-          "str"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "event_updates",
-          "array:dict"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "history_debt_updates",
-          "array:dict"
-        ],
-        [
-          "material_findings",
-          "array:dict"
-        ],
-        [
-          "next_leads",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
       "candidateFileCount": 3,
       "candidateRowOccurrences": 30,
       "fileCount": 3,
@@ -80725,28 +80167,6 @@
         ]
       ],
       "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 3,
-      "candidateRowOccurrences": 28,
-      "fileCount": 3,
-      "files": [
-        "data/research/runs/run110-lines-a.json",
-        "data/research/runs/run110-lines-b1.json",
-        "data/research/runs/run110-lines-b2.json"
-      ],
-      "id": "schema-c9e946c7d368f7e5d838",
-      "shape": [
-        [
-          "researchLines",
-          "array:dict"
-        ],
-        [
-          "run",
-          "int"
-        ]
-      ],
-      "targetLayer": "execution_ledger_layer"
     },
     {
       "candidateFileCount": 2,
@@ -81017,35 +80437,6 @@
       "targetLayer": "politician_candidate_source"
     },
     {
-      "candidateFileCount": 2,
-      "candidateRowOccurrences": 7,
-      "fileCount": 2,
-      "files": [
-        "data/research/history-debt/run206b-june02-05.json",
-        "data/research/history-debt/run206d-economic-biography.json"
-      ],
-      "id": "schema-da701f1af45f6e323023",
-      "shape": [
-        [
-          "debts",
-          "array:dict"
-        ],
-        [
-          "extension",
-          "str"
-        ],
-        [
-          "run",
-          "int"
-        ],
-        [
-          "weeklyFullReview",
-          "bool"
-        ]
-      ],
-      "targetLayer": "history_debt_layer"
-    },
-    {
       "candidateFileCount": 1,
       "candidateRowOccurrences": 4,
       "fileCount": 2,
@@ -81100,7 +80491,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 14,
+      "candidateRowOccurrences": 5,
       "fileCount": 1,
       "files": [
         "data/research/evidence/pass-227-jang-seok-yun-state-administration-expansion.json"
@@ -81384,7 +80775,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 26,
+      "candidateRowOccurrences": 13,
       "fileCount": 1,
       "files": [
         "data/research/passes/pass-283-primary-record-followup.json"
@@ -81632,7 +81023,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 17,
+      "candidateRowOccurrences": 14,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-89-kdb-founding-liquidator-authority.json"
@@ -81744,7 +81135,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 16,
+      "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-148-postcoup-education-legislation-lineage.json"
@@ -81860,7 +81251,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 30,
+      "candidateRowOccurrences": 18,
       "fileCount": 1,
       "files": [
         "data/research/run45_paik_roundup_countermand_audit.json"
@@ -82096,7 +81487,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 87,
+      "candidateRowOccurrences": 37,
       "fileCount": 1,
       "files": [
         "data/research/run44_pow_won_counterorder_and_command_split.json"
@@ -82153,174 +81544,6 @@
         ]
       ],
       "targetLayer": "research_supporting_layer"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 10,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-260-peacetime-state-building-network.json"
-      ],
-      "id": "schema-2cd48f1d708850dd704c",
-      "shape": [
-        [
-          "adversarial_notes",
-          "array:str"
-        ],
-        [
-          "candidate_politicians",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "events",
-          "array:dict"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "next_leads",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "research_lines",
-          "array:str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 40,
-      "fileCount": 1,
-      "files": [
-        "data/research/runs/2026-10-26-run160-ledger.json"
-      ],
-      "id": "schema-2d310aeadb0c3c0cb825",
-      "shape": [
-        [
-          "actorCandidatesAdded",
-          "int"
-        ],
-        [
-          "actorEventLinksQA",
-          "bool"
-        ],
-        [
-          "additionalPrimaryDiscovery",
-          "dict"
-        ],
-        [
-          "adversarialKeywordSearchCount",
-          "str"
-        ],
-        [
-          "adversarialPropositions",
-          "int"
-        ],
-        [
-          "branch",
-          "str"
-        ],
-        [
-          "claimEvidenceQACorrected",
-          "int"
-        ],
-        [
-          "claimStatusPolicy",
-          "str"
-        ],
-        [
-          "contemporaneousOrOriginalTranscription",
-          "int"
-        ],
-        [
-          "crossProvenance",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "directMeaningfulDocuments",
-          "int"
-        ],
-        [
-          "eventsAdded",
-          "int"
-        ],
-        [
-          "executionTime",
-          "str"
-        ],
-        [
-          "existingActorsDeepened",
-          "int"
-        ],
-        [
-          "facsimileOpened",
-          "int"
-        ],
-        [
-          "flootUntouched",
-          "bool"
-        ],
-        [
-          "identityLeadsAdded",
-          "int"
-        ],
-        [
-          "independentResearchLines",
-          "array:dict"
-        ],
-        [
-          "nextLeadsCreated",
-          "int"
-        ],
-        [
-          "nextPriority",
-          "array:str"
-        ],
-        [
-          "presidentBackboneActorAdded",
-          "int"
-        ],
-        [
-          "priorLeadsTracked",
-          "array:dict"
-        ],
-        [
-          "run",
-          "int"
-        ],
-        [
-          "semanticQACorrections",
-          "array:str"
-        ],
-        [
-          "sourceCountGuardrail",
-          "str"
-        ],
-        [
-          "weeklyFullReview",
-          "str"
-        ]
-      ],
-      "targetLayer": "execution_ledger_layer"
     },
     {
       "candidateFileCount": 1,
@@ -82516,7 +81739,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 22,
+      "candidateRowOccurrences": 12,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-75-korean-actor-breadth.json"
@@ -82560,7 +81783,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 24,
+      "candidateRowOccurrences": 8,
       "fileCount": 1,
       "files": [
         "data/politicians/run184-1949-june06-actors.json"
@@ -82684,78 +81907,6 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 12,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-269-so-min-ho-release-delay-and-judicial-actors.json"
-      ],
-      "id": "schema-4bb55d1fdada3b2f471e",
-      "shape": [
-        [
-          "actor_updates",
-          "array:dict"
-        ],
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "continuation_from",
-          "str"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "event_updates",
-          "array:dict"
-        ],
-        [
-          "execution_counts",
-          "dict"
-        ],
-        [
-          "floor_note",
-          "str"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "history_debt_updates",
-          "array:dict"
-        ],
-        [
-          "material_findings",
-          "array:dict"
-        ],
-        [
-          "next_leads",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "weekly_history_debt_review",
-          "str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
       "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
@@ -82796,7 +81947,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 26,
+      "candidateRowOccurrences": 8,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-205-identity-and-adversarial-expansion.json"
@@ -82869,58 +82020,6 @@
         ]
       ],
       "targetLayer": "open_lead_layer"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 11,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-204-1949-governance-primary-expansion.json"
-      ],
-      "id": "schema-5c17dee6b70262fc683b",
-      "shape": [
-        [
-          "access_date",
-          "str"
-        ],
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_directly_verified",
-          "array:dict"
-        ],
-        [
-          "event_candidates",
-          "array:dict"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "politician_nodes_deepened",
-          "array:dict"
-        ],
-        [
-          "research_lines",
-          "array:str"
-        ],
-        [
-          "scope",
-          "str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
     },
     {
       "candidateFileCount": 1,
@@ -83028,7 +82127,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 7,
+      "candidateRowOccurrences": 3,
       "fileCount": 1,
       "files": [
         "data/research/evidence/pass-163-primary-minute-and-government-amendment-audit.json"
@@ -83068,7 +82167,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 20,
+      "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-150-law708-article13-enforcement-and-successor-lineage.json"
@@ -83188,7 +82287,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 15,
+      "candidateRowOccurrences": 7,
       "fileCount": 1,
       "files": [
         "data/research/evidence/pass-162-anti-collaboration-legislative-actors.json"
@@ -83372,7 +82471,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 20,
+      "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-146-teachers-organization-bill-military-government-reappearance.json"
@@ -83632,71 +82731,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 8,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-273-domestic-martial-law-instruments.json"
-      ],
-      "id": "schema-87ef6c0767a2933d2700",
-      "shape": [
-        [
-          "actor_updates",
-          "array:dict"
-        ],
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "continuation_from",
-          "str"
-        ],
-        [
-          "cross_provenance_bundles",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "event_updates",
-          "array:dict"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "history_debt_updates",
-          "array:dict"
-        ],
-        [
-          "material_findings",
-          "array:dict"
-        ],
-        [
-          "next_leads",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 20,
+      "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-145-teachers-bill-deliberation-and-counterpressure.json"
@@ -83742,66 +82777,6 @@
         [
           "scope",
           "str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 13,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-274-yun-woo-kyong-rhee-direct-command.json"
-      ],
-      "id": "schema-8948821611605685a8ba",
-      "shape": [
-        [
-          "actor_updates",
-          "array:dict"
-        ],
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "continuation_from",
-          "str"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "event_updates",
-          "array:dict"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "history_debt_updates",
-          "array:dict"
-        ],
-        [
-          "lead_queue",
-          "array:str"
-        ],
-        [
-          "material_findings",
-          "array:dict"
-        ],
-        [
-          "pass",
-          "int"
         ]
       ],
       "targetLayer": "politician_candidate_source"
@@ -84072,7 +83047,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 4,
+      "candidateRowOccurrences": 6,
       "fileCount": 1,
       "files": [
         "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json"
@@ -84117,34 +83092,6 @@
         ]
       ],
       "targetLayer": "cross_registry_graph"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 4,
-      "fileCount": 1,
-      "files": [
-        "data/research/history-debt-run92.json"
-      ],
-      "id": "schema-a7d223baff4b50371c4f",
-      "shape": [
-        [
-          "debts",
-          "array:dict"
-        ],
-        [
-          "run",
-          "int"
-        ],
-        [
-          "schemaVersion",
-          "int"
-        ],
-        [
-          "weeklyFullReview",
-          "bool"
-        ]
-      ],
-      "targetLayer": "research_supporting_layer"
     },
     {
       "candidateFileCount": 1,
@@ -84284,66 +83231,6 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 11,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-267-so-min-ho-release-and-investigator-identities.json"
-      ],
-      "id": "schema-b6045c1437d6308aa6d8",
-      "shape": [
-        [
-          "actor_updates",
-          "array:dict"
-        ],
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "continuation_from",
-          "str"
-        ],
-        [
-          "correction_history",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "event_updates",
-          "array:dict"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "history_debt_updates",
-          "array:dict"
-        ],
-        [
-          "next_leads",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
       "candidateRowOccurrences": 7,
       "fileCount": 1,
       "files": [
@@ -84424,59 +83311,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 15,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-261-central-bank-labor-local-election-network.json"
-      ],
-      "id": "schema-bd94cc0debbcf09fd2eb",
-      "shape": [
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "candidate_politicians",
-          "array:dict"
-        ],
-        [
-          "corrections_and_conflicts",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_opened",
-          "array:dict"
-        ],
-        [
-          "events",
-          "array:dict"
-        ],
-        [
-          "focus",
-          "str"
-        ],
-        [
-          "next_leads",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "research_lines",
-          "array:str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 30,
+      "candidateRowOccurrences": 22,
       "fileCount": 1,
       "files": [
         "data/research/evidence/pass-175-antimin-legislative-network.json"
@@ -84525,138 +83360,6 @@
         ]
       ],
       "targetLayer": "research_supporting_layer"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 14,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-206-institutions-legislation-party-network.json"
-      ],
-      "id": "schema-c6bec278cddfe607eec0",
-      "shape": [
-        [
-          "adversarial_checks",
-          "array:str"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents_directly_verified",
-          "array:dict"
-        ],
-        [
-          "event_candidates",
-          "array:dict"
-        ],
-        [
-          "floot_touched",
-          "bool"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "politician_nodes_deepened",
-          "array:dict"
-        ],
-        [
-          "research_lines",
-          "array:str"
-        ],
-        [
-          "scope",
-          "str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 10,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-101-peace-line-prehistory-graph.json"
-      ],
-      "id": "schema-c847d022dcde7ab9c343",
-      "shape": [
-        [
-          "actor_candidates",
-          "array:dict"
-        ],
-        [
-          "claims",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents",
-          "array:dict"
-        ],
-        [
-          "event_candidates",
-          "array:dict"
-        ],
-        [
-          "migration_note",
-          "str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "scope",
-          "str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 8,
-      "fileCount": 1,
-      "files": [
-        "data/research/candidates/pass-96-fisheries-terminal-series.json"
-      ],
-      "id": "schema-c8834137803c144e5e7e",
-      "shape": [
-        [
-          "claims",
-          "array:dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "documents",
-          "array:dict"
-        ],
-        [
-          "events",
-          "array:dict"
-        ],
-        [
-          "methodNote",
-          "str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "scope",
-          "str"
-        ]
-      ],
-      "targetLayer": "politician_candidate_source"
     },
     {
       "candidateFileCount": 1,
@@ -85264,30 +83967,6 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 23,
-      "fileCount": 1,
-      "files": [
-        "data/research/runs/2026-10-08-run92-research-lines.json"
-      ],
-      "id": "schema-e0c8946b6c64f79636a4",
-      "shape": [
-        [
-          "count",
-          "int"
-        ],
-        [
-          "independentResearchLines",
-          "array:dict"
-        ],
-        [
-          "run",
-          "int"
-        ]
-      ],
-      "targetLayer": "execution_ledger_layer"
-    },
-    {
-      "candidateFileCount": 1,
       "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
@@ -85412,7 +84091,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 55,
+      "candidateRowOccurrences": 32,
       "fileCount": 1,
       "files": [
         "data/research/depth/f1-rhee-high-priority-leads-pass8.json"
@@ -85528,86 +84207,6 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 24,
-      "fileCount": 1,
-      "files": [
-        "data/research/pass-251-execution-ledger.json"
-      ],
-      "id": "schema-fac8f39072b4f9820f61",
-      "shape": [
-        [
-          "adversarialPaths",
-          "array:dict"
-        ],
-        [
-          "commits",
-          "array:str"
-        ],
-        [
-          "counts",
-          "dict"
-        ],
-        [
-          "date",
-          "str"
-        ],
-        [
-          "files",
-          "str"
-        ],
-        [
-          "flootModified",
-          "bool"
-        ],
-        [
-          "limitations",
-          "array:str"
-        ],
-        [
-          "nextLeadQueue",
-          "str"
-        ],
-        [
-          "nextTopTargets",
-          "array:str"
-        ],
-        [
-          "pass",
-          "int"
-        ],
-        [
-          "provenanceGroups",
-          "array:dict"
-        ],
-        [
-          "researchLines",
-          "array:dict"
-        ],
-        [
-          "schemaVersion",
-          "int"
-        ],
-        [
-          "scope",
-          "str"
-        ],
-        [
-          "timezone",
-          "str"
-        ],
-        [
-          "wallClockOneHourClaimed",
-          "bool"
-        ],
-        [
-          "weeklyHistoryDebtFullReview",
-          "bool"
-        ]
-      ],
-      "targetLayer": "execution_ledger_layer"
-    },
-    {
-      "candidateFileCount": 1,
       "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
@@ -85640,39 +84239,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 13,
-      "fileCount": 1,
-      "files": [
-        "data/research/history-debt/run206-may-june1951.json"
-      ],
-      "id": "schema-fc4272b0c95670c27a06",
-      "shape": [
-        [
-          "date",
-          "str"
-        ],
-        [
-          "debts",
-          "array:dict"
-        ],
-        [
-          "fullWeeklyReview",
-          "bool"
-        ],
-        [
-          "lastFullReviewUnchanged",
-          "bool"
-        ],
-        [
-          "run",
-          "int"
-        ]
-      ],
-      "targetLayer": "history_debt_layer"
-    },
-    {
-      "candidateFileCount": 1,
-      "candidateRowOccurrences": 14,
+      "candidateRowOccurrences": 10,
       "fileCount": 1,
       "files": [
         "data/research/candidates/pass-149-law708-teacher-labor-control.json"
@@ -85728,7 +84295,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 10,
+      "candidateRowOccurrences": 5,
       "fileCount": 1,
       "files": [
         "data/research/evidence/pass-159-anti-national-law-july-audit.json"
@@ -86969,6 +85536,69 @@
       "candidateRowOccurrences": 0,
       "fileCount": 4,
       "files": [
+        "data/research/candidates/pass-268-so-min-ho-committee-composition-audit.json",
+        "data/research/candidates/pass-270-so-min-ho-release-public-reaction-corroboration.json",
+        "data/research/candidates/pass-271-busan-crisis-military-neutrality-command-chain.json",
+        "data/research/candidates/pass-272-directive-217-frus-command-chain.json"
+      ],
+      "id": "schema-40eb27589fddd9499e02",
+      "shape": [
+        [
+          "actor_updates",
+          "array:dict"
+        ],
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "continuation_from",
+          "str"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "event_updates",
+          "array:dict"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "history_debt_updates",
+          "array:dict"
+        ],
+        [
+          "material_findings",
+          "array:dict"
+        ],
+        [
+          "next_leads",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 4,
+      "files": [
         "data/research/lead-queues/run92-next-a.json",
         "data/research/lead-queues/run92-next-b.json",
         "data/research/lead-queues/run92-next-c.json",
@@ -87575,6 +86205,28 @@
         ]
       ],
       "targetLayer": "evidence_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 3,
+      "files": [
+        "data/research/runs/run110-lines-a.json",
+        "data/research/runs/run110-lines-b1.json",
+        "data/research/runs/run110-lines-b2.json"
+      ],
+      "id": "schema-c9e946c7d368f7e5d838",
+      "shape": [
+        [
+          "researchLines",
+          "array:dict"
+        ],
+        [
+          "run",
+          "int"
+        ]
+      ],
+      "targetLayer": "execution_ledger_layer"
     },
     {
       "candidateFileCount": 0,
@@ -89763,6 +88415,35 @@
         ]
       ],
       "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 2,
+      "files": [
+        "data/research/history-debt/run206b-june02-05.json",
+        "data/research/history-debt/run206d-economic-biography.json"
+      ],
+      "id": "schema-da701f1af45f6e323023",
+      "shape": [
+        [
+          "debts",
+          "array:dict"
+        ],
+        [
+          "extension",
+          "str"
+        ],
+        [
+          "run",
+          "int"
+        ],
+        [
+          "weeklyFullReview",
+          "bool"
+        ]
+      ],
+      "targetLayer": "history_debt_layer"
     },
     {
       "candidateFileCount": 0,
@@ -98335,6 +97016,54 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/candidates/pass-260-peacetime-state-building-network.json"
+      ],
+      "id": "schema-2cd48f1d708850dd704c",
+      "shape": [
+        [
+          "adversarial_notes",
+          "array:str"
+        ],
+        [
+          "candidate_politicians",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "events",
+          "array:dict"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "next_leads",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "research_lines",
+          "array:str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/evidence/song-in-sang.json"
       ],
       "id": "schema-2cdb681eeb5011f2f1ca",
@@ -98653,6 +97382,126 @@
         ],
         [
           "sourceCountMethod",
+          "str"
+        ],
+        [
+          "weeklyFullReview",
+          "str"
+        ]
+      ],
+      "targetLayer": "execution_ledger_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/runs/2026-10-26-run160-ledger.json"
+      ],
+      "id": "schema-2d310aeadb0c3c0cb825",
+      "shape": [
+        [
+          "actorCandidatesAdded",
+          "int"
+        ],
+        [
+          "actorEventLinksQA",
+          "bool"
+        ],
+        [
+          "additionalPrimaryDiscovery",
+          "dict"
+        ],
+        [
+          "adversarialKeywordSearchCount",
+          "str"
+        ],
+        [
+          "adversarialPropositions",
+          "int"
+        ],
+        [
+          "branch",
+          "str"
+        ],
+        [
+          "claimEvidenceQACorrected",
+          "int"
+        ],
+        [
+          "claimStatusPolicy",
+          "str"
+        ],
+        [
+          "contemporaneousOrOriginalTranscription",
+          "int"
+        ],
+        [
+          "crossProvenance",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "directMeaningfulDocuments",
+          "int"
+        ],
+        [
+          "eventsAdded",
+          "int"
+        ],
+        [
+          "executionTime",
+          "str"
+        ],
+        [
+          "existingActorsDeepened",
+          "int"
+        ],
+        [
+          "facsimileOpened",
+          "int"
+        ],
+        [
+          "flootUntouched",
+          "bool"
+        ],
+        [
+          "identityLeadsAdded",
+          "int"
+        ],
+        [
+          "independentResearchLines",
+          "array:dict"
+        ],
+        [
+          "nextLeadsCreated",
+          "int"
+        ],
+        [
+          "nextPriority",
+          "array:str"
+        ],
+        [
+          "presidentBackboneActorAdded",
+          "int"
+        ],
+        [
+          "priorLeadsTracked",
+          "array:dict"
+        ],
+        [
+          "run",
+          "int"
+        ],
+        [
+          "semanticQACorrections",
+          "array:str"
+        ],
+        [
+          "sourceCountGuardrail",
           "str"
         ],
         [
@@ -105863,6 +104712,78 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/candidates/pass-269-so-min-ho-release-delay-and-judicial-actors.json"
+      ],
+      "id": "schema-4bb55d1fdada3b2f471e",
+      "shape": [
+        [
+          "actor_updates",
+          "array:dict"
+        ],
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "continuation_from",
+          "str"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "event_updates",
+          "array:dict"
+        ],
+        [
+          "execution_counts",
+          "dict"
+        ],
+        [
+          "floor_note",
+          "str"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "history_debt_updates",
+          "array:dict"
+        ],
+        [
+          "material_findings",
+          "array:dict"
+        ],
+        [
+          "next_leads",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "weekly_history_debt_review",
+          "str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/research/rhee-syngman-coverage-run113.json"
       ],
       "id": "schema-4c225bdd8c937ad04593",
@@ -109333,6 +108254,58 @@
         ]
       ],
       "targetLayer": "execution_ledger_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/candidates/pass-204-1949-governance-primary-expansion.json"
+      ],
+      "id": "schema-5c17dee6b70262fc683b",
+      "shape": [
+        [
+          "access_date",
+          "str"
+        ],
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_directly_verified",
+          "array:dict"
+        ],
+        [
+          "event_candidates",
+          "array:dict"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "politician_nodes_deepened",
+          "array:dict"
+        ],
+        [
+          "research_lines",
+          "array:str"
+        ],
+        [
+          "scope",
+          "str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
     },
     {
       "candidateFileCount": 0,
@@ -117427,6 +116400,70 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/candidates/pass-273-domestic-martial-law-instruments.json"
+      ],
+      "id": "schema-87ef6c0767a2933d2700",
+      "shape": [
+        [
+          "actor_updates",
+          "array:dict"
+        ],
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "continuation_from",
+          "str"
+        ],
+        [
+          "cross_provenance_bundles",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "event_updates",
+          "array:dict"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "history_debt_updates",
+          "array:dict"
+        ],
+        [
+          "material_findings",
+          "array:dict"
+        ],
+        [
+          "next_leads",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/research/runs/2026-10-12-run150-ledger.json"
       ],
       "id": "schema-886ec56bb024511d1f72",
@@ -117649,6 +116686,66 @@
         ]
       ],
       "targetLayer": "coverage_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/candidates/pass-274-yun-woo-kyong-rhee-direct-command.json"
+      ],
+      "id": "schema-8948821611605685a8ba",
+      "shape": [
+        [
+          "actor_updates",
+          "array:dict"
+        ],
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "continuation_from",
+          "str"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "event_updates",
+          "array:dict"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "history_debt_updates",
+          "array:dict"
+        ],
+        [
+          "lead_queue",
+          "array:str"
+        ],
+        [
+          "material_findings",
+          "array:dict"
+        ],
+        [
+          "pass",
+          "int"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
     },
     {
       "candidateFileCount": 0,
@@ -122199,6 +121296,34 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/history-debt-run92.json"
+      ],
+      "id": "schema-a7d223baff4b50371c4f",
+      "shape": [
+        [
+          "debts",
+          "array:dict"
+        ],
+        [
+          "run",
+          "int"
+        ],
+        [
+          "schemaVersion",
+          "int"
+        ],
+        [
+          "weeklyFullReview",
+          "bool"
+        ]
+      ],
+      "targetLayer": "research_supporting_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/politicians/run92-identity-resolution.json"
       ],
       "id": "schema-a8217dbdfb6b1d6629b3",
@@ -124799,6 +123924,66 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/candidates/pass-267-so-min-ho-release-and-investigator-identities.json"
+      ],
+      "id": "schema-b6045c1437d6308aa6d8",
+      "shape": [
+        [
+          "actor_updates",
+          "array:dict"
+        ],
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "continuation_from",
+          "str"
+        ],
+        [
+          "correction_history",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "event_updates",
+          "array:dict"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "history_debt_updates",
+          "array:dict"
+        ],
+        [
+          "next_leads",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/politicians/run119-election-a-ids.json"
       ],
       "id": "schema-b6a6bd58f7437c30dfbe",
@@ -125957,6 +125142,58 @@
         ]
       ],
       "targetLayer": "open_lead_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/candidates/pass-261-central-bank-labor-local-election-network.json"
+      ],
+      "id": "schema-bd94cc0debbcf09fd2eb",
+      "shape": [
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "candidate_politicians",
+          "array:dict"
+        ],
+        [
+          "corrections_and_conflicts",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_opened",
+          "array:dict"
+        ],
+        [
+          "events",
+          "array:dict"
+        ],
+        [
+          "focus",
+          "str"
+        ],
+        [
+          "next_leads",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "research_lines",
+          "array:str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
     },
     {
       "candidateFileCount": 0,
@@ -127695,6 +126932,54 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/candidates/pass-206-institutions-legislation-party-network.json"
+      ],
+      "id": "schema-c6bec278cddfe607eec0",
+      "shape": [
+        [
+          "adversarial_checks",
+          "array:str"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents_directly_verified",
+          "array:dict"
+        ],
+        [
+          "event_candidates",
+          "array:dict"
+        ],
+        [
+          "floot_touched",
+          "bool"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "politician_nodes_deepened",
+          "array:dict"
+        ],
+        [
+          "research_lines",
+          "array:str"
+        ],
+        [
+          "scope",
+          "str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/research/runs/pass-238-execution-ledger.json"
       ],
       "id": "schema-c6d52863c2f5a79d9309",
@@ -128041,6 +127326,90 @@
         ]
       ],
       "targetLayer": "execution_ledger_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/candidates/pass-101-peace-line-prehistory-graph.json"
+      ],
+      "id": "schema-c847d022dcde7ab9c343",
+      "shape": [
+        [
+          "actor_candidates",
+          "array:dict"
+        ],
+        [
+          "claims",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents",
+          "array:dict"
+        ],
+        [
+          "event_candidates",
+          "array:dict"
+        ],
+        [
+          "migration_note",
+          "str"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "scope",
+          "str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/candidates/pass-96-fisheries-terminal-series.json"
+      ],
+      "id": "schema-c8834137803c144e5e7e",
+      "shape": [
+        [
+          "claims",
+          "array:dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "documents",
+          "array:dict"
+        ],
+        [
+          "events",
+          "array:dict"
+        ],
+        [
+          "methodNote",
+          "str"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "scope",
+          "str"
+        ]
+      ],
+      "targetLayer": "politician_candidate_source"
     },
     {
       "candidateFileCount": 0,
@@ -132301,6 +131670,30 @@
         ],
         [
           "schemaVersion",
+          "int"
+        ]
+      ],
+      "targetLayer": "execution_ledger_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/runs/2026-10-08-run92-research-lines.json"
+      ],
+      "id": "schema-e0c8946b6c64f79636a4",
+      "shape": [
+        [
+          "count",
+          "int"
+        ],
+        [
+          "independentResearchLines",
+          "array:dict"
+        ],
+        [
+          "run",
           "int"
         ]
       ],
@@ -136935,6 +136328,86 @@
       "candidateRowOccurrences": 0,
       "fileCount": 1,
       "files": [
+        "data/research/pass-251-execution-ledger.json"
+      ],
+      "id": "schema-fac8f39072b4f9820f61",
+      "shape": [
+        [
+          "adversarialPaths",
+          "array:dict"
+        ],
+        [
+          "commits",
+          "array:str"
+        ],
+        [
+          "counts",
+          "dict"
+        ],
+        [
+          "date",
+          "str"
+        ],
+        [
+          "files",
+          "str"
+        ],
+        [
+          "flootModified",
+          "bool"
+        ],
+        [
+          "limitations",
+          "array:str"
+        ],
+        [
+          "nextLeadQueue",
+          "str"
+        ],
+        [
+          "nextTopTargets",
+          "array:str"
+        ],
+        [
+          "pass",
+          "int"
+        ],
+        [
+          "provenanceGroups",
+          "array:dict"
+        ],
+        [
+          "researchLines",
+          "array:dict"
+        ],
+        [
+          "schemaVersion",
+          "int"
+        ],
+        [
+          "scope",
+          "str"
+        ],
+        [
+          "timezone",
+          "str"
+        ],
+        [
+          "wallClockOneHourClaimed",
+          "bool"
+        ],
+        [
+          "weeklyHistoryDebtFullReview",
+          "bool"
+        ]
+      ],
+      "targetLayer": "execution_ledger_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
         "data/research/history-debt/run221.json"
       ],
       "id": "schema-fb2ac4cf2dd1a1afe880",
@@ -137265,6 +136738,38 @@
         ]
       ],
       "targetLayer": "open_lead_layer"
+    },
+    {
+      "candidateFileCount": 0,
+      "candidateRowOccurrences": 0,
+      "fileCount": 1,
+      "files": [
+        "data/research/history-debt/run206-may-june1951.json"
+      ],
+      "id": "schema-fc4272b0c95670c27a06",
+      "shape": [
+        [
+          "date",
+          "str"
+        ],
+        [
+          "debts",
+          "array:dict"
+        ],
+        [
+          "fullWeeklyReview",
+          "bool"
+        ],
+        [
+          "lastFullReviewUnchanged",
+          "bool"
+        ],
+        [
+          "run",
+          "int"
+        ]
+      ],
+      "targetLayer": "history_debt_layer"
     },
     {
       "candidateFileCount": 0,
@@ -137809,10 +137314,10 @@
   ],
   "schemaVersion": 1,
   "sourceInventoryCount": 5191,
-  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
+  "sourceSnapshotCommit": "c3b1bdaef1de76b98d9ebef3a80ec379d231235b",
   "statusCounts": {
-    "CANDIDATE_SCHEMA_REVIEW": 130,
-    "SPECIALIZED_OR_UNMAPPED_REVIEW": 1411
+    "CANDIDATE_SCHEMA_REVIEW": 106,
+    "SPECIALIZED_OR_UNMAPPED_REVIEW": 1435
   },
   "unresolvedFileCount": 1541
 }

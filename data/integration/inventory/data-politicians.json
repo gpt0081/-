@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "group": "data-politicians.json",
-  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
-  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
+  "sourceSnapshotCommit": "c3b1bdaef1de76b98d9ebef3a80ec379d231235b",
+  "sourceTreeSha": "03e89f14082d94b78eaa1421bc572cc4ab809782",
   "fileCount": 366,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 28,
-    "CANONICAL_MATERIALIZED": 291,
+    "BLOCKED_ID_CONFLICT": 26,
+    "CANONICAL_MATERIALIZED": 293,
     "NON_JSON_SOURCE_PRESERVED": 9,
     "PARTIAL_CANONICAL_MATERIALIZED": 9,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 29
@@ -951,9 +951,9 @@
     },
     {
       "path": "data/politicians/pass-239k-1955-actors.json",
-      "gitBlobSha": "69e7bb18b9697e1d3983457a39ac704c6514f578",
-      "sha256": "354863e27fd9999e8a875d27a26ae9331acc56b805f46192c74f7fb0a384427c",
-      "bytes": 16879,
+      "gitBlobSha": "f9a808e28e9f33ae274119c694022926cb89a825",
+      "sha256": "be494d09730b2ba4b6b808b7d80c82075100f67f27868356cbf0904257e90a0f",
+      "bytes": 16921,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -970,24 +970,6 @@
       "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
       "status": "BLOCKED_ID_CONFLICT",
       "conflicts": [
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-choi-kyoo-ok",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        },
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-lee-sun-kun",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        },
         {
           "kind": "politicians",
           "id": "pol-cho-bong-am",
@@ -1104,15 +1086,6 @@
           "kind": "politicians",
           "id": "cand-p239j-1954-choe-sun-chu",
           "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        },
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-choi-kyoo-ok",
-          "variantCount": 3,
           "mergeReview": {
             "status": "BLOCKED",
             "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
@@ -2050,19 +2023,9 @@
         "politicians",
         "roles"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-choi-kyoo-ok",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -2129,19 +2092,9 @@
         "politicians",
         "roles"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-lee-sun-kun",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {

@@ -75034,7 +75034,8 @@
       "name": "최규옥 (Choi Kyoo-Ok, 잠정)",
       "aliases": [
         "Choi Kyoo-Ok",
-        "崔圭鈺"
+        "崔圭鈺",
+        "최규옥"
       ],
       "lifespan": {
         "born": null,
@@ -75067,8 +75068,234 @@
       "identityCaveat": "Korean official gazette needed before full promotion",
       "researchRefs": [
         "data/politicians/pass-239m-1954-constitutional-actors.json",
-        "data/politicians/pass-257q-1954-cabinet-actors.json"
-      ]
+        "data/politicians/pass-257q-1954-cabinet-actors.json",
+        "data/politicians/pass-239k-1955-actors.json"
+      ],
+      "access_date": "2026-10-29",
+      "action": "OFFICIAL_GAZETTE_SIGNATORY",
+      "date": "1954-09-08",
+      "document_id": "DOC-P239M2-GAZETTE-1174",
+      "document_ids": [
+        "DOC-P239M-GAZETTE-1228",
+        "DOC-P239K-UN-A2711"
+      ],
+      "event_ids": [
+        "evt-p239m-09",
+        "evt-p239k-28"
+      ],
+      "hanja": "崔圭鈺",
+      "identity_caveat": "Korean official gazette needed before full promotion",
+      "identity_note": "exact appointment start/end date and same-name identity not yet independently checked",
+      "lifespan_verification": "NOT_VERIFIED_THIS_PASS",
+      "_integration": {
+        "fieldVariantHistory": [
+          {
+            "kind": "politicians",
+            "id": "cand-p239k-choi-kyoo-ok",
+            "field": "name",
+            "rootValue": "최규옥 (Choi Kyoo-Ok, 잠정)",
+            "incomingValue": "최규옥",
+            "incomingProvenance": [
+              {
+                "path": "data/politicians/pass-239k-1955-actors.json",
+                "pointer": "/actors/14"
+              },
+              {
+                "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+                "pointer": "/actors/14"
+              },
+              {
+                "path": "data/politicians/pass-257q-1954-cabinet-actors.json",
+                "pointer": "/politicians/17"
+              }
+            ],
+            "decision": "UNRESOLVED_SCALAR_CONFLICT",
+            "status": "UNRESOLVED_CONFLICT",
+            "recordedAt": "2026-11-30"
+          },
+          {
+            "fieldPath": "action_type",
+            "values": [
+              {
+                "value": "official appointment listed in UN roster",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239k-1955-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              },
+              {
+                "value": "헌법 공포 부서",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          },
+          {
+            "fieldPath": "name",
+            "values": [
+              {
+                "value": "최규옥 (Choi Kyoo-Ok, 잠정)",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239k-1955-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              },
+              {
+                "value": "최규옥",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-257q-1954-cabinet-actors.json",
+                    "pointer": "/politicians/17"
+                  },
+                  {
+                    "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              }
+            ],
+            "resolution": "NORMALIZED_TO_SHARED_PERSON_NAME"
+          },
+          {
+            "fieldPath": "open_lead",
+            "values": [
+              {
+                "value": "LEAD-P239K-41",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239k-1955-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              },
+              {
+                "value": "LEAD-P257Q-PERSON-cand-p239k-choi-kyoo-ok",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-257q-1954-cabinet-actors.json",
+                    "pointer": "/politicians/17"
+                  }
+                ]
+              },
+              {
+                "value": "선거구·임명일·생몰 및 중복 후보 정체성은 국회·관보 인사원본 확인",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              }
+            ],
+            "resolution": "MOVED_TO_ADDITIVE_OPEN_LEADS"
+          },
+          {
+            "fieldPath": "research_status",
+            "values": [
+              {
+                "value": "EVIDENCE_DEEPENED_NOT_AUTOMATIC_PROMOTION",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              },
+              {
+                "value": "EXISTING_NODE_DEEPENED",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-257q-1954-cabinet-actors.json",
+                    "pointer": "/politicians/17"
+                  }
+                ]
+              },
+              {
+                "value": "IDENTIFIED_PROVISIONAL",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239k-1955-actors.json",
+                    "pointer": "/actors/14"
+                  }
+                ]
+              }
+            ],
+            "resolution": "CONSERVATIVE_MINIMUM_RESEARCH_STATUS"
+          }
+        ],
+        "fieldConflicts": [
+          {
+            "kind": "politicians",
+            "id": "cand-p239k-choi-kyoo-ok",
+            "field": "name",
+            "rootValue": "최규옥 (Choi Kyoo-Ok, 잠정)",
+            "incomingValue": "최규옥",
+            "incomingProvenance": [
+              {
+                "path": "data/politicians/pass-239k-1955-actors.json",
+                "pointer": "/actors/14"
+              },
+              {
+                "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+                "pointer": "/actors/14"
+              },
+              {
+                "path": "data/politicians/pass-257q-1954-cabinet-actors.json",
+                "pointer": "/politicians/17"
+              }
+            ],
+            "decision": "UNRESOLVED_SCALAR_CONFLICT",
+            "status": "UNRESOLVED_CONFLICT",
+            "recordedAt": "2026-11-30"
+          }
+        ],
+        "id": "cand-p239k-choi-kyoo-ok",
+        "provenance": [
+          {
+            "path": "data/politicians/pass-239k-1955-actors.json",
+            "pointer": "/actors/14"
+          },
+          {
+            "path": "data/politicians/pass-239m-1954-constitutional-actors.json",
+            "pointer": "/actors/14"
+          },
+          {
+            "path": "data/politicians/pass-257q-1954-cabinet-actors.json",
+            "pointer": "/politicians/17"
+          }
+        ],
+        "mergePolicyHistory": [
+          "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT"
+        ],
+        "syncDate": "2026-11-30"
+      },
+      "open_leads": [
+        "LEAD-P257Q-PERSON-cand-p239k-choi-kyoo-ok",
+        "선거구·임명일·생몰 및 중복 후보 정체성은 국회·관보 인사원본 확인",
+        "LEAD-P239K-41"
+      ],
+      "research_status": "DISCOVERED",
+      "role": "농림장관",
+      "roles_by_period": [
+        {
+          "period": "1954",
+          "description": "1954 농림부장관"
+        },
+        {
+          "period": "1953-1954",
+          "description": "농림부장관 1954-06-30"
+        }
+      ],
+      "romanization": "Choi Kyoo-Ok"
     },
     {
       "id": "cand-p239k-kang-commerce",
@@ -76148,7 +76375,8 @@
         "Lee Sun-Kun",
         "李瑄根",
         "Lee Seon-geun",
-        "Lee Sun Keun"
+        "Lee Sun Keun",
+        "이선근"
       ],
       "lifespan": {
         "born": "1905",
@@ -76188,7 +76416,148 @@
           "DOC-P257V-MOE-MINISTERS",
           "DOC-P257V-AKS-LEE"
         ]
-      }
+      },
+      "actionType": "OFFICE_HOLDER_NOT_INFERRED_AUTHOR",
+      "action_type": "official appointment listed in UN roster",
+      "caveat": "1954-07-03 간소화안 문교부 상정 당시 장관; 개인 발안·승인 서명은 미확인",
+      "documentIds": [
+        "DOC-P257V-MOE-MINISTERS",
+        "DOC-P257V-AKS-LEE"
+      ],
+      "document_ids": [
+        "DOC-P239K-UN-A2711"
+      ],
+      "event_ids": [
+        "evt-p239k-27"
+      ],
+      "hanja": "李瑄根",
+      "identity_caveat": "Korean official gazette needed before full promotion",
+      "_integration": {
+        "fieldVariantHistory": [
+          {
+            "kind": "politicians",
+            "id": "cand-p239k-lee-sun-kun",
+            "field": "name",
+            "rootValue": "이선근 (Lee Sun-Kun, 잠정)",
+            "incomingValue": "이선근",
+            "incomingProvenance": [
+              {
+                "path": "data/politicians/pass-239k-1955-actors.json",
+                "pointer": "/actors/16"
+              },
+              {
+                "path": "data/politicians/pass-257v-1954-education-election-actors.json",
+                "pointer": "/actors/0"
+              }
+            ],
+            "decision": "UNRESOLVED_SCALAR_CONFLICT",
+            "status": "UNRESOLVED_CONFLICT",
+            "recordedAt": "2026-11-30"
+          },
+          {
+            "fieldPath": "lifespan.verification",
+            "values": [
+              {
+                "value": "AKS later biography; original civil registry pending",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-257v-1954-education-election-actors.json",
+                    "pointer": "/actors/0"
+                  }
+                ]
+              },
+              {
+                "value": "UN 1954 roster only; Korean hanja and lifespan unknown",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239k-1955-actors.json",
+                    "pointer": "/actors/16"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          },
+          {
+            "fieldPath": "name",
+            "values": [
+              {
+                "value": "이선근 (Lee Sun-Kun, 잠정)",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-239k-1955-actors.json",
+                    "pointer": "/actors/16"
+                  }
+                ]
+              },
+              {
+                "value": "이선근",
+                "provenance": [
+                  {
+                    "path": "data/politicians/pass-257v-1954-education-election-actors.json",
+                    "pointer": "/actors/0"
+                  }
+                ]
+              }
+            ],
+            "resolution": "NORMALIZED_TO_SHARED_PERSON_NAME"
+          }
+        ],
+        "fieldConflicts": [
+          {
+            "kind": "politicians",
+            "id": "cand-p239k-lee-sun-kun",
+            "field": "name",
+            "rootValue": "이선근 (Lee Sun-Kun, 잠정)",
+            "incomingValue": "이선근",
+            "incomingProvenance": [
+              {
+                "path": "data/politicians/pass-239k-1955-actors.json",
+                "pointer": "/actors/16"
+              },
+              {
+                "path": "data/politicians/pass-257v-1954-education-election-actors.json",
+                "pointer": "/actors/0"
+              }
+            ],
+            "decision": "UNRESOLVED_SCALAR_CONFLICT",
+            "status": "UNRESOLVED_CONFLICT",
+            "recordedAt": "2026-11-30"
+          }
+        ],
+        "id": "cand-p239k-lee-sun-kun",
+        "provenance": [
+          {
+            "path": "data/politicians/pass-239k-1955-actors.json",
+            "pointer": "/actors/16"
+          },
+          {
+            "path": "data/politicians/pass-257v-1954-education-election-actors.json",
+            "pointer": "/actors/0"
+          }
+        ],
+        "mergePolicyHistory": [
+          "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT"
+        ],
+        "syncDate": "2026-11-30"
+      },
+      "openLead": "LEAD-P257V-ACTOR-cand-p239k-lee-sun-kun",
+      "open_lead": "LEAD-P239K-43",
+      "research_status": "IDENTIFIED_PROVISIONAL",
+      "reviewStatus": "VERIFY_REVIEW",
+      "role": "문교부 장관",
+      "rolePeriod": "1954-04-21 to 1956-06-07",
+      "roles_by_period": [
+        {
+          "period": "1953-1954",
+          "description": "문교부장관 1954-04-21"
+        }
+      ],
+      "romanization": "Lee Sun-Kun; Lee Seon-geun",
+      "researchRefs": [
+        "data/politicians/pass-239k-1955-actors.json",
+        "data/politicians/pass-257v-1954-education-election-actors.json"
+      ]
     },
     {
       "id": "cand-p239k-minister-han",

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "group": "data-research.json",
-  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
-  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
+  "sourceSnapshotCommit": "c3b1bdaef1de76b98d9ebef3a80ec379d231235b",
+  "sourceTreeSha": "03e89f14082d94b78eaa1421bc572cc4ab809782",
   "fileCount": 2523,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 38,
+    "BLOCKED_ID_CONFLICT": 37,
     "CANONICAL_MATERIALIZED": 314,
     "NON_JSON_SOURCE_PRESERVED": 877,
-    "PARTIAL_CANONICAL_MATERIALIZED": 1,
+    "PARTIAL_CANONICAL_MATERIALIZED": 2,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 1293
   },
   "files": [
@@ -14553,9 +14553,9 @@
     },
     {
       "path": "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json",
-      "gitBlobSha": "2de7a53c7bb0fe4c922cf4db03a3b6d38422d1e5",
-      "sha256": "4af819a4923800fc5818b684b0500fb844aa7e54e1695f308a1146905ed61dab",
-      "bytes": 3831,
+      "gitBlobSha": "6832f6b3b46f906350c71eb4b4cc212104c12042",
+      "sha256": "9d672611a9e920fbab279f2668f3bacf868496f5ca5725a33dcc468c37d26ea1",
+      "bytes": 4043,
       "recordCounts": {
         "documents": 2,
         "claims": 2,
@@ -14573,27 +14573,8 @@
         "organizations"
       ],
       "sourceStatus": "PARTIAL_CANONICAL_MATERIALIZED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "claim-19520615-chinese-pow-options-accepted",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "claim-19520618-us-intervention-executed",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "status": "PARTIAL_CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
     {

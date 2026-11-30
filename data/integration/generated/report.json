@@ -1,9 +1,9 @@
 {
   "canonicalMaterialized": {
     "documents": 12366,
-    "claims": 4899,
+    "claims": 4901,
     "events": 6059,
-    "politicians": 2248,
+    "politicians": 2250,
     "organizations": 262,
     "roles": 44
   },
@@ -11,8 +11,8 @@
   "sourceFiles": 5191,
   "sourceStatusCounts": {
     "AUXILIARY_JSON_INDEXED": 1529,
-    "CANONICAL_MATERIALIZED": 2256,
-    "CONFLICT_REVIEW_REQUIRED": 74,
+    "CANONICAL_MATERIALIZED": 2259,
+    "CONFLICT_REVIEW_REQUIRED": 71,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 12,
@@ -46,7 +46,7 @@
     "claims": {
       "sourceRecords": 4928,
       "uniqueIds": 4905,
-      "conflictedIds": 6
+      "conflictedIds": 4
     },
     "events": {
       "sourceRecords": 6138,
@@ -56,7 +56,7 @@
     "politicians": {
       "sourceRecords": 4547,
       "uniqueIds": 2257,
-      "conflictedIds": 9
+      "conflictedIds": 7
     },
     "organizations": {
       "sourceRecords": 275,
@@ -104,32 +104,6 @@
       "sources": [
         "data/research/evidence/pass-228-jang-seok-yun-transition-and-assassination-warning.json",
         "data/research/evidence/pass-229-jang-seok-yun-may23-attribution.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
-      }
-    },
-    {
-      "type": "claims",
-      "id": "claim-19520615-chinese-pow-options-accepted",
-      "variantCount": 2,
-      "sources": [
-        "data/claims/pass-229-1952-cabinet-economy-trial.json",
-        "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
-      }
-    },
-    {
-      "type": "claims",
-      "id": "claim-19520618-us-intervention-executed",
-      "variantCount": 2,
-      "sources": [
-        "data/claims/pass-229-1952-cabinet-economy-trial.json",
-        "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json"
       ],
       "mergeReview": {
         "status": "BLOCKED",
@@ -410,33 +384,6 @@
       "sources": [
         "data/politicians/pass-239j-1954-diplomacy-economy-actors.json",
         "data/politicians/pass-239m-1954-constitutional-actors.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-      }
-    },
-    {
-      "type": "politicians",
-      "id": "cand-p239k-choi-kyoo-ok",
-      "variantCount": 3,
-      "sources": [
-        "data/politicians/pass-239k-1955-actors.json",
-        "data/politicians/pass-239m-1954-constitutional-actors.json",
-        "data/politicians/pass-257q-1954-cabinet-actors.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-      }
-    },
-    {
-      "type": "politicians",
-      "id": "cand-p239k-lee-sun-kun",
-      "variantCount": 2,
-      "sources": [
-        "data/politicians/pass-239k-1955-actors.json",
-        "data/politicians/pass-257v-1954-education-election-actors.json"
       ],
       "mergeReview": {
         "status": "BLOCKED",
@@ -1681,6 +1628,20 @@
       "id": "CLM-POLICE-COERCED-QUORUM-19520702",
       "variantCount": 2,
       "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
+    },
+    {
+      "type": "claims",
+      "id": "claim-19520615-chinese-pow-options-accepted",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
+    },
+    {
+      "type": "claims",
+      "id": "claim-19520618-us-intervention-executed",
+      "variantCount": 2,
+      "fieldVariantCount": 0,
       "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
     },
     {
@@ -3008,6 +2969,13 @@
     },
     {
       "type": "politicians",
+      "id": "cand-p239k-choi-kyoo-ok",
+      "variantCount": 3,
+      "fieldVariantCount": 4,
+      "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
+    },
+    {
+      "type": "politicians",
       "id": "cand-p239k-kang-commerce",
       "variantCount": 2,
       "fieldVariantCount": 4,
@@ -3018,6 +2986,13 @@
       "id": "cand-p239k-kim-yong-chan",
       "variantCount": 2,
       "fieldVariantCount": 5,
+      "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
+    },
+    {
+      "type": "politicians",
+      "id": "cand-p239k-lee-sun-kun",
+      "variantCount": 2,
+      "fieldVariantCount": 2,
       "identityBasis": "SAME_STABLE_PERSON_ID_AND_SHARED_NAME_OR_ALIAS"
     },
     {
@@ -6983,7 +6958,7 @@
       "identityBasis": "SAME_STABLE_ROLE_ID_AND_SHARED_TITLE"
     }
   ],
-  "safeMergeCount": 925,
+  "safeMergeCount": 929,
   "exactDuplicateIds": [
     {
       "type": "politicians",

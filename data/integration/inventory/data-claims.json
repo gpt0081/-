@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "group": "data-claims.json",
-  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
-  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
+  "sourceSnapshotCommit": "c3b1bdaef1de76b98d9ebef3a80ec379d231235b",
+  "sourceTreeSha": "03e89f14082d94b78eaa1421bc572cc4ab809782",
   "fileCount": 488,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 2,
-    "CANONICAL_MATERIALIZED": 471,
+    "BLOCKED_ID_CONFLICT": 1,
+    "CANONICAL_MATERIALIZED": 472,
     "NON_JSON_SOURCE_PRESERVED": 3,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 12
   },
@@ -85,9 +85,9 @@
     },
     {
       "path": "data/claims/pass-229-1952-cabinet-economy-trial.json",
-      "gitBlobSha": "e82fa51b7f97c01d3006ba7c6bfe334ba5b423e9",
-      "sha256": "7834383bdd066e5866480dc3c0606f4fe4d02d5e982ae74a6222617893935d6c",
-      "bytes": 11195,
+      "gitBlobSha": "51ecd8a24e884880eea9efc0462e163fdd405a3c",
+      "sha256": "9c6396669cba683523b817e85e3451d7a43f36fb46b19d87b45549cbb147ada8",
+      "bytes": 11407,
       "recordCounts": {
         "documents": 0,
         "claims": 16,
@@ -100,28 +100,9 @@
       "targetRegistries": [
         "claims"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "claim-19520615-chinese-pow-options-accepted",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "claim-19520618-us-intervention-executed",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {

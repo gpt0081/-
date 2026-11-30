@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-11-30T10:36:37+00:00",
-  "sourceSnapshotCommit": "bf103c448d932c33db01c4106b73f39104927195",
-  "sourceTreeSha": "5a4a28d294382d6934d664c33c31837bc95e2d99",
+  "updatedAt": "2026-11-30T11:23:14+00:00",
+  "sourceSnapshotCommit": "c3b1bdaef1de76b98d9ebef3a80ec379d231235b",
+  "sourceTreeSha": "03e89f14082d94b78eaa1421bc572cc4ab809782",
   "sourceFiles": 5191,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 76,
-    "CANONICAL_MATERIALIZED": 2256,
+    "BLOCKED_ID_CONFLICT": 72,
+    "CANONICAL_MATERIALIZED": 2259,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
-    "PARTIAL_CANONICAL_MATERIALIZED": 10,
+    "PARTIAL_CANONICAL_MATERIALIZED": 11,
     "PRESIDENTIAL_BACKBONE_PRESERVED": 1,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 1529
   },
@@ -10861,9 +10861,9 @@
     },
     {
       "path": "data/claims/pass-229-1952-cabinet-economy-trial.json",
-      "gitBlobSha": "e82fa51b7f97c01d3006ba7c6bfe334ba5b423e9",
-      "sha256": "7834383bdd066e5866480dc3c0606f4fe4d02d5e982ae74a6222617893935d6c",
-      "bytes": 11195,
+      "gitBlobSha": "51ecd8a24e884880eea9efc0462e163fdd405a3c",
+      "sha256": "9c6396669cba683523b817e85e3451d7a43f36fb46b19d87b45549cbb147ada8",
+      "bytes": 11407,
       "recordCounts": {
         "documents": 0,
         "claims": 16,
@@ -10876,28 +10876,9 @@
       "targetRegistries": [
         "claims"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "claim-19520615-chinese-pow-options-accepted",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "claim-19520618-us-intervention-executed",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -53702,9 +53683,9 @@
     },
     {
       "path": "data/politicians/pass-239k-1955-actors.json",
-      "gitBlobSha": "69e7bb18b9697e1d3983457a39ac704c6514f578",
-      "sha256": "354863e27fd9999e8a875d27a26ae9331acc56b805f46192c74f7fb0a384427c",
-      "bytes": 16879,
+      "gitBlobSha": "f9a808e28e9f33ae274119c694022926cb89a825",
+      "sha256": "be494d09730b2ba4b6b808b7d80c82075100f67f27868356cbf0904257e90a0f",
+      "bytes": 16921,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -53721,24 +53702,6 @@
       "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
       "status": "BLOCKED_ID_CONFLICT",
       "conflicts": [
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-choi-kyoo-ok",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        },
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-lee-sun-kun",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        },
         {
           "kind": "politicians",
           "id": "pol-cho-bong-am",
@@ -53855,15 +53818,6 @@
           "kind": "politicians",
           "id": "cand-p239j-1954-choe-sun-chu",
           "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        },
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-choi-kyoo-ok",
-          "variantCount": 3,
           "mergeReview": {
             "status": "BLOCKED",
             "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
@@ -54801,19 +54755,9 @@
         "politicians",
         "roles"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-choi-kyoo-ok",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -54880,19 +54824,9 @@
         "politicians",
         "roles"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "politicians",
-          "id": "cand-p239k-lee-sun-kun",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_PERSON_NAME_OR_ALIAS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -61490,9 +61424,9 @@
     },
     {
       "path": "data/politicians.json",
-      "gitBlobSha": "80f2f31b22ddaf27ab2a17b8ee7b41536e30420d",
-      "sha256": "3aeb2eb60e7bd763a5b282df232ce8c9d08da66719443904d6311e9d3d7cdaef",
-      "bytes": 16460396,
+      "gitBlobSha": "3263dca6c4b47b492dc5ca2146ab2e5c80a5a27b",
+      "sha256": "41605fe2f1235625abc2be61c018efbd9e8888f6ae9b9f0b21f42f3adcf97f9b",
+      "bytes": 16684732,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -76074,9 +76008,9 @@
     },
     {
       "path": "data/research/graphs/2026-11-12-1916-frus181-182-overlay.json",
-      "gitBlobSha": "2de7a53c7bb0fe4c922cf4db03a3b6d38422d1e5",
-      "sha256": "4af819a4923800fc5818b684b0500fb844aa7e54e1695f308a1146905ed61dab",
-      "bytes": 3831,
+      "gitBlobSha": "6832f6b3b46f906350c71eb4b4cc212104c12042",
+      "sha256": "9d672611a9e920fbab279f2668f3bacf868496f5ca5725a33dcc468c37d26ea1",
+      "bytes": 4043,
       "recordCounts": {
         "documents": 2,
         "claims": 2,
@@ -76094,27 +76028,8 @@
         "organizations"
       ],
       "sourceStatus": "PARTIAL_CANONICAL_MATERIALIZED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "claim-19520615-chinese-pow-options-accepted",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "claim-19520618-us-intervention-executed",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "status": "PARTIAL_CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
     {
