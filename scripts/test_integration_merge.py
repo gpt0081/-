@@ -103,12 +103,6 @@ def test_event_date_conflict_is_blocked():
     assert merged is None and reason == "CONFLICTING_EVENT_DATES"
 
 
-if __name__ == "__main__":
-    tests = [value for name, value in sorted(globals().items())
-             if name.startswith("test_") and callable(value)]
-    for test_case in tests:
-        test_case()
-    print({"tests": len(tests), "status": "PASS"})
 
 def test_existing_higher_status_is_preserved_without_auto_promotion():
     assert existing_status_is_more_mature("ANNALS_ACTIVE", "DISCOVERED")
@@ -164,3 +158,24 @@ def test_extract_document_records_and_singular_or_nested_events():
     assert by_field["event"][0]["id"] == "evt110b-test"
     assert by_field["subEvents"][0]["id"] == "evt-r150-sub-1"
     assert by_field["additionalEvents"][0]["id"] == "evt-r150-sub-2"
+
+def test_frus_direct_opened_preserves_exact_rows_and_offsets():
+    records = [
+        {"id": "frus-1953-605", "url": "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d605", "kind": "original"},
+        {"id": "frus-1953-606", "url": "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d606", "kind": "editorial"},
+    ]
+    obj = {"source": "FRUS", "directOpened": records}
+    assert extract_additional_registry_collections(obj, {"documents"}) == [("documents", "directOpened", records)]
+    assert extract_additional_registry_collections(obj, {"events"}) == []
+    assert extract_additional_registry_collections({"source": "FRUS", "directOpened": records + [records[0]]}, {"documents"}) == []
+    bad = dict(records[0], url="https://example.invalid/d605")
+    assert extract_additional_registry_collections({"source": "FRUS", "directOpened": [records[0], bad]}, {"documents"}) == []
+    assert extract_additional_registry_collections({"source": "other", "directOpened": records}, {"documents"}) == []
+
+
+if __name__ == "__main__":
+    tests = [value for name, value in sorted(globals().items())
+             if name.startswith("test_") and callable(value)]
+    for test_case in tests:
+        test_case()
+    print({"tests": len(tests), "status": "PASS"})
