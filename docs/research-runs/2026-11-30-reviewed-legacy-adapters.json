@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "baseCommit": "7541d8d0b33c41cbedd7d3c94c42964566c247ab",
+  "previousAuditRun": 46368892096,
+  "prior": {
+    "referenceIssues": 4,
+    "conflicts": 41,
+    "unintegrated": 1562,
+    "documents": 12208,
+    "events": 6020
+  },
+  "adapters": [
+    {
+      "type": "run128 FRUS entries",
+      "files": 4,
+      "rows": 30
+    },
+    {
+      "type": "run128 Korean entries",
+      "files": 1,
+      "rows": 9
+    },
+    {
+      "type": "run51/52 directlyOpened",
+      "files": 2,
+      "rows": 100
+    },
+    {
+      "type": "run113/114/114b/142 actions",
+      "files": 4,
+      "rows": 39
+    }
+  ],
+  "policy": "Explicit source-path adapters, whole-batch validation, exact original payload/index preservation. No new IDs, no promotion, no source rewrites. No claim of unique canonical delta before audit.",
+  "unresolvedReferences": [
+    "evt-r149-chang-safety",
+    "evt107-pa-354",
+    "evt107-pa-363",
+    "evt107-pa-370"
+  ],
+  "postMergeAudit": "PENDING",
+  "next": "Verify canonical deltas and source outcomes. If any new reference/cross-kind regression, correct or roll back adapters. Then analyze remaining auxiliary schemas and exact source identity."
+}

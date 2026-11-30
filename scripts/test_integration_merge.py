@@ -173,6 +173,37 @@ def test_frus_direct_opened_preserves_exact_rows_and_offsets():
     assert extract_additional_registry_collections({"source": "other", "directOpened": records}, {"documents"}) == []
 
 
+
+def test_reviewed_legacy_frus_catalog_is_exact_and_scoped():
+    row = {"id": "r128-frus-179", "date": "1952-06-14", "title": "test",
+           "originalLocation": "https://history.state.gov/historicaldocuments/frus1952-54v15p1/d179",
+           "provenance": "US FRUS"}
+    path = "data/documents/run128-frus-metadata-a.json"
+    obj = {"entries": [row]}
+    assert extract_additional_registry_collections(obj, {"documents"}, path) == [("documents", "entries", [row])]
+    assert extract_additional_registry_collections(obj, {"documents"}, "data/research/test.json") == []
+    assert extract_additional_registry_collections({"entries": [row, row]}, {"documents"}, path) == []
+    bad = dict(row, originalLocation="https://history.state.gov/historicaldocuments/frus1952-54v15p1/d180")
+    assert extract_additional_registry_collections({"entries": [row, bad]}, {"documents"}, path) == []
+
+def test_reviewed_legacy_korean_catalog_and_armistice_collection():
+    row = {"id": "r128-dh-0020", "date": "1952-06-14", "title": "test",
+           "originalLocation": "https://db.history.go.kr/contemp/level.do?levelId=dh_025_1952_06_14_0020"}
+    assert extract_additional_registry_collections({"entries": [row]}, {"documents"}, "data/documents/run128-korean-metadata.json") == [("documents", "entries", [row])]
+    frus = {"id": "FRUS-XV2-d640", "url": "https://history.state.gov/historicaldocuments/frus1952-54v15p2/d640", "officialPrimary": False}
+    assert extract_additional_registry_collections({"directlyOpened": [frus]}, {"documents"}, "data/documents/run51-robertson-armistice-bargain.json") == [("documents", "directlyOpened", [frus])]
+
+def test_reviewed_action_batches_preserve_payload_and_reject_mixed():
+    row = {"id": "act114b-test", "date": "1950-04-21", "title": "test", "documentIds": ["d114b-01"], "executed_by": []}
+    path = "data/events/run114b-april21-actions.json"
+    obj = {"run": "114b", "actions": [row]}
+    assert extract_additional_registry_collections(obj, {"events"}, path) == [("events", "actions", [row])]
+    assert extract_additional_registry_collections(obj, {"documents"}, path) == []
+    assert extract_additional_registry_collections(dict(obj, run=114), {"events"}, path) == []
+    assert extract_additional_registry_collections(dict(obj, actions=[row, dict(row, id="unrelated")]), {"events"}, path) == []
+    assert extract_additional_registry_collections(dict(obj, actions=[row, dict(row, id="act114b-invalid", documentIds=[])]), {"events"}, path) == []
+
+
 if __name__ == "__main__":
     tests = [value for name, value in sorted(globals().items())
              if name.startswith("test_") and callable(value)]
