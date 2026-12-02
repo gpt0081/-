@@ -370,6 +370,28 @@ def existing_status_is_more_mature(existing, incoming):
 
 
 
+def repair_reviewed_root_reference(target, incoming):
+    """Apply the reviewed Run218 split only to the matching event and evidence field."""
+    if target.get("id") != "evt-r218-28" or incoming.get("id") != "evt-r218-28":
+        return None
+    if target.get("date") != "1951-11-12" or incoming.get("date") != "1951-11-12":
+        return None
+    field = "evidenceDocumentIds"
+    old = "doc-r218-nahf-0121"
+    new = "doc-r218-nahf-0002-0020-0121"
+    before = target.get(field)
+    refs = incoming.get(field)
+    provenance = incoming.get("_integration", {}).get("provenance", [])
+    if not isinstance(before, list) or old not in before or refs != [new]:
+        return None
+    if not any(p.get("path") == "data/events/run218-legal-status-subcommittee.json"
+               and p.get("pointer") == "/events/0" for p in provenance if isinstance(p, dict)):
+        return None
+    after = list(dict.fromkeys(new if x == old else x for x in before))
+    target[field] = after
+    return before, after
+
+
 def _reviewed_legacy_collections(obj, allowed_kinds, source_path):
     """Explicit, reviewed migration adapters; keep payload and original index unchanged."""
     def batch(field, validator):
