@@ -15,6 +15,8 @@ on:
       - 'scripts/audit_integration.py'
       - 'scripts/link_operational_layers.py'
       - 'scripts/triage_integration.py'
+      - 'scripts/index_collision_references.py'
+      - 'scripts/test_collision_references.py'
       - 'scripts/profile_integration_backlog.py'
       - 'scripts/test_backlog_profiler.py'
       - 'scripts/audit_politician_references.py'
@@ -115,6 +117,12 @@ jobs:
           rm -f data/integration/generated/backlog-schema-queue.json
           python scripts/test_backlog_profiler.py
           python scripts/profile_integration_backlog.py
+      - name: Index exact occurrences of remaining missing and conflicting IDs
+        id: collision_index
+        continue-on-error: true
+        run: |
+          python scripts/test_collision_references.py
+          python scripts/index_collision_references.py
       - name: Preserve generated audit and inventory reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -173,5 +181,14 @@ jobs:
         run: |
           if [ "$PROFILE_OUTCOME" != "success" ]; then
             echo "::error::Backlog profiling incomplete; review source hashes and read errors."
+            exit 1
+          fi
+      - name: Enforce collision occurrence index independently
+        if: always()
+        env:
+          INDEX_OUTCOME: ${{ steps.collision_index.outcome }}
+        run: |
+          if [ "$INDEX_OUTCOME" != "success" ]; then
+            echo "::error::Collision occurrence index incomplete."
             exit 1
           fi
