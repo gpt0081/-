@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Merge unambiguous, provenance-backed records into operational root registries."""
 import collections, copy, datetime, hashlib, json, pathlib, re
-from integration_merge import existing_status_is_more_mature
+from integration_merge import existing_status_is_more_mature, repair_reviewed_root_reference
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 OUT = DATA / "integration" / "generated"
@@ -295,6 +295,11 @@ for raw in event_rows:
     incoming = copy.deepcopy(raw); incoming["id"] = ident
     incoming.setdefault("recordKind", "ACTION" if ident.startswith("ACT-") else "EVENT")
     if ident in event_by_id:
+        correction = repair_reviewed_root_reference(event_by_id[ident], incoming)
+        if correction:
+            before, after = correction
+            record_field_variant(event_by_id[ident], "events", ident, "evidenceDocumentIds",
+                                 before, after, incoming, "REVIEWED_ARCHIVAL_ID_SPLIT_RUN218")
         merge_record(event_by_id[ident], incoming, "events", ident, event_conflicts)
         attach_provenance(event_by_id[ident], incoming); event_merged += 1
     else:

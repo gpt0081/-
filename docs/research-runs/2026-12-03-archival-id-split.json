@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "baseCommit": "5cdbc9a4227c1bc4c8ac3a1abd535c8b48717fd2",
+  "priorAuditRun": 46896995416,
+  "prior": {
+    "referenceIssues": 4,
+    "conflicts": 23,
+    "unintegrated": 1541,
+    "sourceFiles": 5191
+  },
+  "changes": [
+    {
+      "path": "data/documents/run218-legal-status-subcommittee.json",
+      "blobSha": "5f9758ba4ea02597f76957da6e83024ab27352bd",
+      "pointer": "/documents/0/id",
+      "before": "doc-r218-nahf-0121",
+      "after": "doc-r218-nahf-0002-0020-0121"
+    },
+    {
+      "path": "data/events/run218-legal-status-subcommittee.json",
+      "blobSha": "ed1cd18cfd26210aab4da4b0f60dd2a8f2574daa",
+      "pointer": "/events/0/evidenceDocumentIds/0",
+      "before": "doc-r218-nahf-0121",
+      "after": "doc-r218-nahf-0002-0020-0121"
+    },
+    {
+      "path": "data/research/lead-queues/run218-next.json",
+      "blobSha": "311f93a43075123d44ca6153cc4e81641f641cd6",
+      "pointer": "/leads/64/anchorDocumentId",
+      "before": "doc-r218-nahf-0121",
+      "after": "doc-r218-nahf-0002-0020-0121"
+    },
+    {
+      "path": "data/research/runs/2026-10-28-run218-ledger.json",
+      "blobSha": "a88a5bfe033a8f5033cab38a0df7121392ccb4c5",
+      "pointer": "/sourceAudit/newPrimaryDocumentIds/14",
+      "before": "doc-r218-nahf-0121",
+      "after": "doc-r218-nahf-0002-0020-0121"
+    },
+    {
+      "path": "data/research/forest-coverage-pass3.json",
+      "blobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
+      "pointer": "/sources/3/id",
+      "before": "NARA-USAFIK-GUIDE",
+      "after": "NARA-ARCHIVES-HOMEPAGE"
+    },
+    {
+      "path": "data/research/forest-coverage-pass3.json",
+      "blobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
+      "pointer": "/cells/7/evidence/0",
+      "before": "NARA-USAFIK-GUIDE",
+      "after": "NARA-ARCHIVES-HOMEPAGE"
+    },
+    {
+      "path": "data/research/forest-coverage-pass3.json",
+      "blobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
+      "pointer": "/cells/8/evidence/0",
+      "before": "NARA-USAFIK-GUIDE",
+      "after": "NARA-ARCHIVES-HOMEPAGE"
+    },
+    {
+      "path": "data/research/forest-coverage-pass3.json",
+      "blobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
+      "pointer": "/cells/9/evidence/0",
+      "before": "NARA-USAFIK-GUIDE",
+      "after": "NARA-ARCHIVES-HOMEPAGE"
+    },
+    {
+      "path": "data/research/forest-coverage-pass3.json",
+      "blobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
+      "pointer": "/cells/10/evidence/0",
+      "before": "NARA-USAFIK-GUIDE",
+      "after": "NARA-ARCHIVES-HOMEPAGE"
+    }
+  ],
+  "identitySplits": [
+    {
+      "oldId": "doc-r218-nahf-0121",
+      "retainedId": "doc-r218-nahf-0121",
+      "retainedLocator": "kj.d_0001_0020_0121",
+      "newId": "doc-r218-nahf-0002-0020-0121",
+      "newLocator": "kj.d_0002_0020_0121",
+      "basis": "Two already registered real distinct source items; archive collection identifiers and dates distinguish them. Claims C20/C24, Yang annals and evt-r218-20 refer to 11/28 and stay unchanged. L218-065 explicitly names second locator. Ledger second occurrence follows first group's 0181 and precedes second group's 0130, matching source order. Root evt-r218-28 migration guarded by date, exact canonical evidence and source pointer.",
+      "externalRecheck": "Both NAHF online pages inaccessible via web tool; no new primary-text verification."
+    },
+    {
+      "oldId": "NARA-USAFIK-GUIDE",
+      "newId": "NARA-ARCHIVES-HOMEPAGE",
+      "retainedLocator": "https://db.history.go.kr/id/fs_003_0010_0020_0010",
+      "newLocator": "https://www.archives.gov/",
+      "basis": "Distinct existing general archive homepage record, explicitly not an exact series. Local pass3 source declaration and all four SEEDED coverage references separated; no promotion to primary evidence."
+    }
+  ],
+  "policy": "New IDs identify existing independently stored records, not invented missing events. Exact prior values preserved in ledger. Root migration only one verified event reference, all other source and historical content retained. Full audit pending.",
+  "postMergeAudit": "PENDING",
+  "next": "Verify both conflicts resolved, no new reference issues, root evt-r218-28 old ID removed from active evidence and new ID exists. Next address remaining root name conflicts and event/claim variants."
+}

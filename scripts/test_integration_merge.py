@@ -245,6 +245,19 @@ def test_reviewed_network_requires_both_batches_and_distinct_ids():
     assert extract_additional_registry_collections(dict(obj,newCandidateActors=[row]), {"politicians"}, path) == []
     assert extract_additional_registry_collections(dict(obj,newCandidateActors=[]), {"politicians"}, path) == []
 
+def test_reviewed_run218_root_reference_split():
+    from integration_merge import repair_reviewed_root_reference
+    old = "doc-r218-nahf-0121"
+    new = "doc-r218-nahf-0002-0020-0121"
+    root = {"id":"evt-r218-28","date":"1951-11-12","evidenceDocumentIds":[old,"other"]}
+    incoming = {"id":"evt-r218-28","date":"1951-11-12","evidenceDocumentIds":[new],
+        "_integration":{"provenance":[{"path":"data/events/run218-legal-status-subcommittee.json","pointer":"/events/0"}]}}
+    assert repair_reviewed_root_reference(dict(root,id="evt-r218-20"),incoming) is None
+    assert repair_reviewed_root_reference(root,dict(incoming,date="1951-11-28")) is None
+    assert repair_reviewed_root_reference(root,dict(incoming,_integration={})) is None
+    assert repair_reviewed_root_reference(root,incoming) == ([old,"other"],[new,"other"])
+    assert repair_reviewed_root_reference(root,incoming) is None
+
 if __name__ == "__main__":
     tests = [value for name, value in sorted(globals().items())
              if name.startswith("test_") and callable(value)]
