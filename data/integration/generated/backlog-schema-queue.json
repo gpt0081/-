@@ -1,5 +1,5 @@
 {
-  "conflictCount": 23,
+  "conflictCount": 21,
   "conflictQueue": [
     {
       "id": "pol-cho-bong-am",
@@ -104,32 +104,6 @@
         "data/research/evidence/pass-229-jang-seok-yun-may23-attribution.json"
       ],
       "type": "claims",
-      "variantCount": 2
-    },
-    {
-      "id": "NARA-USAFIK-GUIDE",
-      "mergeReview": {
-        "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/research/forest-coverage-pass2.json",
-        "data/research/forest-coverage-pass3.json"
-      ],
-      "type": "documents",
-      "variantCount": 2
-    },
-    {
-      "id": "doc-r218-nahf-0121",
-      "mergeReview": {
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/documents/run218-korea-japan-originals.json",
-        "data/documents/run218-legal-status-subcommittee.json"
-      ],
-      "type": "documents",
       "variantCount": 2
     },
     {
@@ -343,10 +317,8 @@
   ],
   "conflictReasons": {
     "CONFLICTING_BIRTH_DATES": 1,
-    "CONFLICTING_DOCUMENT_NUMBERS": 1,
     "CONFLICTING_EVENT_DATES": 6,
     "NO_COMMON_CLAIM_STATEMENT": 1,
-    "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION": 1,
     "NO_COMMON_EVENT_NAME_OR_COMPATIBLE_DATE": 6,
     "NO_COMMON_PERSON_NAME_OR_ALIAS": 6,
     "NO_COMMON_ROLE_NAME_OR_TITLE": 1
@@ -32249,7 +32221,7 @@
       "path": "data/research/lead-queues/run218-next.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-9c7caa24613f7c49261d",
-      "sha256": "9608114b726dc5454ecd9385c975b978a928e9389a5497f83b55fe5b2d88172c",
+      "sha256": "65982e34dd69a0ede1772d200a386049c25a907e0fa9b8cc3fccffe26ffe2cb3",
       "shape": [
         [
           "accessDate",
@@ -71522,7 +71494,7 @@
       "path": "data/research/runs/2026-10-28-run218-ledger.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-6f0102648bfca7124992",
-      "sha256": "4278f1234314a3ff7e1279698b94a8328562d6de607d09c59b1927ba0966667e",
+      "sha256": "b337b96035b7049d404850a462caf1fee37314d83047b1a329b9ef8e82f2c60a",
       "shape": [
         [
           "Floot",
@@ -137281,7 +137253,7 @@
   ],
   "schemaVersion": 1,
   "sourceInventoryCount": 5191,
-  "sourceSnapshotCommit": "08187266849aa5a16e5a806f0de0056f1b630f2f",
+  "sourceSnapshotCommit": "abd0b2ad5aecca746ceadb13dd95fdcbacc187cb",
   "statusCounts": {
     "CANDIDATE_SCHEMA_REVIEW": 106,
     "SPECIALIZED_OR_UNMAPPED_REVIEW": 1435

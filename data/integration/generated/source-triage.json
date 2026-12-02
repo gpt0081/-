@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-12-02T13:57:22+00:00",
-  "sourceSnapshotCommit": "08187266849aa5a16e5a806f0de0056f1b630f2f",
-  "sourceTreeSha": "b882e52bce8295d7644ff4f0ecb44bf4433186dd",
+  "updatedAt": "2026-12-02T23:37:39+00:00",
+  "sourceSnapshotCommit": "abd0b2ad5aecca746ceadb13dd95fdcbacc187cb",
+  "sourceTreeSha": "ec8c93743dc0773e5097bfb7ae0a081836f25c27",
   "sourceFiles": 5191,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 69,
-    "CANONICAL_MATERIALIZED": 2261,
+    "BLOCKED_ID_CONFLICT": 65,
+    "CANONICAL_MATERIALIZED": 2265,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 12,
@@ -33508,26 +33508,16 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "doc-r218-nahf-0121",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
       "path": "data/documents/run218-legal-status-subcommittee.json",
-      "gitBlobSha": "5f9758ba4ea02597f76957da6e83024ab27352bd",
-      "sha256": "eac79e40e1cf1d92e4179236167022ac34c7150c2d6adf478ac4e6aeebf96709",
-      "bytes": 10032,
+      "gitBlobSha": "b450dbac86419584ecb6d864a146a31d433f0965",
+      "sha256": "f8f7d3e9990eb4f2ad4d1bd4ef18faf0059ff8c29f57f61d175260ed11c3c3c0",
+      "bytes": 10042,
       "recordCounts": {
         "documents": 10,
         "claims": 0,
@@ -33540,19 +33530,9 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "doc-r218-nahf-0121",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -45378,9 +45358,9 @@
     },
     {
       "path": "data/events/run218-legal-status-subcommittee.json",
-      "gitBlobSha": "ed1cd18cfd26210aab4da4b0f60dd2a8f2574daa",
-      "sha256": "b829d47a05352243e6f85a9706774a02b77f04ee7eb30d1e9fd12fa23dc81f56",
-      "bytes": 8865,
+      "gitBlobSha": "922271b17d1dd022e01c686e71e19b366f137877",
+      "sha256": "faed8c1bc2719609454c0ee8b1e987794e8fd201b37db7fedf4d2c9d3dae9d69",
+      "bytes": 8875,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -46488,7 +46468,7 @@
     },
     {
       "path": "data/events.json",
-      "gitBlobSha": "1006156efc5d85f912da4ced217ef55e617fb0d6",
+      "gitBlobSha": "98c951db18318315bcbcea137c0e1f45d4949b97",
       "sha256": "0c159fbf1409f0ba6afb31ad053f5a325a7c9259b27bb2eab5915fb5be7e5886",
       "bytes": 8151691,
       "recordCounts": {
@@ -61396,7 +61376,7 @@
     },
     {
       "path": "data/politicians.json",
-      "gitBlobSha": "deebab0fa195e2f06d8d8623c505ef34abce0d79",
+      "gitBlobSha": "0a5effaeb2fdb43d5fbbd59916a675d3bb999fb3",
       "sha256": "25e24f3383c97784bb6e03b99ee80a92debd4f02f6a4eee53d50ecb494f258f4",
       "bytes": 18178961,
       "recordCounts": {
@@ -75666,19 +75646,9 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "NARA-USAFIK-GUIDE",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -75709,9 +75679,9 @@
     },
     {
       "path": "data/research/forest-coverage-pass3.json",
-      "gitBlobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
-      "sha256": "d73ca56890509c7a1b35067b25fa4684d9f8b97788c3982cb66e055d28c1a418",
-      "bytes": 12287,
+      "gitBlobSha": "57e2023bd76a559165eaaaf713442ee36655d4b9",
+      "sha256": "238ef7d88aa64ca8d0dc0f5a1d8c560c6bc249dce61bdba2f524dd74a22c2727",
+      "bytes": 17234,
       "recordCounts": {
         "documents": 14,
         "claims": 0,
@@ -75728,19 +75698,9 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "NARA-USAFIK-GUIDE",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -89054,9 +89014,9 @@
     },
     {
       "path": "data/research/lead-queues/run218-next.json",
-      "gitBlobSha": "311f93a43075123d44ca6153cc4e81641f641cd6",
-      "sha256": "9608114b726dc5454ecd9385c975b978a928e9389a5497f83b55fe5b2d88172c",
-      "bytes": 30260,
+      "gitBlobSha": "f6ebaa4a2c8b4b0fa83f8707c154e177c0585124",
+      "sha256": "65982e34dd69a0ede1772d200a386049c25a907e0fa9b8cc3fccffe26ffe2cb3",
+      "bytes": 30270,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -122236,9 +122196,9 @@
     },
     {
       "path": "data/research/runs/2026-10-28-run218-ledger.json",
-      "gitBlobSha": "a88a5bfe033a8f5033cab38a0df7121392ccb4c5",
-      "sha256": "4278f1234314a3ff7e1279698b94a8328562d6de607d09c59b1927ba0966667e",
-      "bytes": 5995,
+      "gitBlobSha": "d59663c34fc30b54d48aa9ff020d6eb309945282",
+      "sha256": "b337b96035b7049d404850a462caf1fee37314d83047b1a329b9ef8e82f2c60a",
+      "bytes": 6005,
       "recordCounts": {
         "documents": 0,
         "claims": 0,

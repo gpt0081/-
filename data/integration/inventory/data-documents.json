@@ -1,12 +1,11 @@
 {
   "schemaVersion": 2,
   "group": "data-documents.json",
-  "sourceSnapshotCommit": "08187266849aa5a16e5a806f0de0056f1b630f2f",
-  "sourceTreeSha": "b882e52bce8295d7644ff4f0ecb44bf4433186dd",
+  "sourceSnapshotCommit": "abd0b2ad5aecca746ceadb13dd95fdcbacc187cb",
+  "sourceTreeSha": "ec8c93743dc0773e5097bfb7ae0a081836f25c27",
   "fileCount": 636,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 2,
-    "CANONICAL_MATERIALIZED": 624,
+    "CANONICAL_MATERIALIZED": 626,
     "NON_JSON_SOURCE_PRESERVED": 1,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 9
   },
@@ -11996,26 +11995,16 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "doc-r218-nahf-0121",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
       "path": "data/documents/run218-legal-status-subcommittee.json",
-      "gitBlobSha": "5f9758ba4ea02597f76957da6e83024ab27352bd",
-      "sha256": "eac79e40e1cf1d92e4179236167022ac34c7150c2d6adf478ac4e6aeebf96709",
-      "bytes": 10032,
+      "gitBlobSha": "b450dbac86419584ecb6d864a146a31d433f0965",
+      "sha256": "f8f7d3e9990eb4f2ad4d1bd4ef18faf0059ff8c29f57f61d175260ed11c3c3c0",
+      "bytes": 10042,
       "recordCounts": {
         "documents": 10,
         "claims": 0,
@@ -12028,19 +12017,9 @@
       "targetRegistries": [
         "documents"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "doc-r218-nahf-0121",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {

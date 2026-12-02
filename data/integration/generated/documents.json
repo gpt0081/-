@@ -106466,6 +106466,28 @@
       "canonicalSelection": "4cf7a0e83f2a480cb8b5b5ae1faf60af41b35ba9099d91ddb608642eae7dba2e"
     },
     {
+      "id": "NARA-ARCHIVES-HOMEPAGE",
+      "integrationStatus": "INTEGRATED",
+      "alternatives": [
+        {
+          "digest": "c24069050dfea8a1a1f89dc3b068f32aaac6db70ab070b87195cd92acc3c9d95",
+          "data": {
+            "id": "NARA-ARCHIVES-HOMEPAGE",
+            "title": "USAFIK/미군정 관련 기록군",
+            "url": "https://www.archives.gov/",
+            "provenance": "US National Archives source family; exact series remains lead"
+          },
+          "provenance": [
+            {
+              "path": "data/research/forest-coverage-pass3.json",
+              "pointer": "/sources/3"
+            }
+          ]
+        }
+      ],
+      "canonicalSelection": "c24069050dfea8a1a1f89dc3b068f32aaac6db70ab070b87195cd92acc3c9d95"
+    },
+    {
       "id": "NARA-CABINET",
       "integrationStatus": "INTEGRATED",
       "alternatives": [
@@ -106633,7 +106655,7 @@
     },
     {
       "id": "NARA-USAFIK-GUIDE",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "INTEGRATED",
       "alternatives": [
         {
           "digest": "4fe167499654fdca543a4fe07d74e57f14e030ce97e837013ccc33d79a8f5022",
@@ -106649,28 +106671,9 @@
               "pointer": "/sources/10"
             }
           ]
-        },
-        {
-          "digest": "7d8764ad6f2a285d2871b1b49f69614d268bf588d03e741e07fd7c701f765570",
-          "data": {
-            "id": "NARA-USAFIK-GUIDE",
-            "title": "USAFIK/미군정 관련 기록군",
-            "url": "https://www.archives.gov/",
-            "provenance": "US National Archives source family; exact series remains lead"
-          },
-          "provenance": [
-            {
-              "path": "data/research/forest-coverage-pass3.json",
-              "pointer": "/sources/3"
-            }
-          ]
         }
       ],
-      "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-      }
+      "canonicalSelection": "4fe167499654fdca543a4fe07d74e57f14e030ce97e837013ccc33d79a8f5022"
     },
     {
       "id": "NEC-LOCAL",
@@ -286994,6 +286997,40 @@
       "canonicalSelection": "9455389b48be1e1537bf19d2ffe793ea712fa00d85159949d32e9eeb431447d9"
     },
     {
+      "id": "doc-r218-nahf-0002-0020-0121",
+      "integrationStatus": "INTEGRATED",
+      "alternatives": [
+        {
+          "digest": "506e357a27fc668e3b9a044e7fe29392da36bca3f708bc414af5343620ba568a",
+          "data": {
+            "id": "doc-r218-nahf-0002-0020-0121",
+            "title": "제6차 재일한교 법적지위분과위원회 경과",
+            "documentNumber": "대한민국 대표단 회의경과",
+            "date": "1951-11-12",
+            "creator": "Korean diplomatic delegation / Japanese proposals as quoted (see linked text)",
+            "institution": "Northeast Asian History Foundation diplomatic originals",
+            "language": "ko",
+            "originalLocation": "https://contents.nahf.or.kr/item/level.do?levelId=kj.d_0002_0020_0121",
+            "originalObtained": "TRANSCRIBED_PRIMARY_TEXT_OPENED",
+            "facsimileInspected": false,
+            "accessDate": "2026-10-28",
+            "provenanceFamily": "ROK diplomatic primary archival document; Japanese statements transcribed in Korean record are not Japanese archival originals",
+            "publicAccess": "OPEN",
+            "reviewLevel": "SUBSTANTIVE_BODY_OPENED",
+            "summary": "영주허가 무조건/조건부 논쟁",
+            "sourceDateConflict": null
+          },
+          "provenance": [
+            {
+              "path": "data/documents/run218-legal-status-subcommittee.json",
+              "pointer": "/documents/0"
+            }
+          ]
+        }
+      ],
+      "canonicalSelection": "506e357a27fc668e3b9a044e7fe29392da36bca3f708bc414af5343620ba568a"
+    },
+    {
       "id": "doc-r218-nahf-0052",
       "integrationStatus": "INTEGRATED",
       "alternatives": [
@@ -287322,7 +287359,7 @@
     },
     {
       "id": "doc-r218-nahf-0121",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "INTEGRATED",
       "alternatives": [
         {
           "digest": "231f6c5f23c99405426b219caeff3f48c1631e57bf3e328d4b89c8f1f3c5522b",
@@ -287349,40 +287386,9 @@
               "pointer": "/documents/9"
             }
           ]
-        },
-        {
-          "digest": "bc20bca01a36e691338fe5325f3a8dc5c5f1a0faff29a2cdef59a09c72873222",
-          "data": {
-            "id": "doc-r218-nahf-0121",
-            "title": "제6차 재일한교 법적지위분과위원회 경과",
-            "documentNumber": "대한민국 대표단 회의경과",
-            "date": "1951-11-12",
-            "creator": "Korean diplomatic delegation / Japanese proposals as quoted (see linked text)",
-            "institution": "Northeast Asian History Foundation diplomatic originals",
-            "language": "ko",
-            "originalLocation": "https://contents.nahf.or.kr/item/level.do?levelId=kj.d_0002_0020_0121",
-            "originalObtained": "TRANSCRIBED_PRIMARY_TEXT_OPENED",
-            "facsimileInspected": false,
-            "accessDate": "2026-10-28",
-            "provenanceFamily": "ROK diplomatic primary archival document; Japanese statements transcribed in Korean record are not Japanese archival originals",
-            "publicAccess": "OPEN",
-            "reviewLevel": "SUBSTANTIVE_BODY_OPENED",
-            "summary": "영주허가 무조건/조건부 논쟁",
-            "sourceDateConflict": null
-          },
-          "provenance": [
-            {
-              "path": "data/documents/run218-legal-status-subcommittee.json",
-              "pointer": "/documents/0"
-            }
-          ]
         }
       ],
-      "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
+      "canonicalSelection": "231f6c5f23c99405426b219caeff3f48c1631e57bf3e328d4b89c8f1f3c5522b"
     },
     {
       "id": "doc-r218-nahf-0122",

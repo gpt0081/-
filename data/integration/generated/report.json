@@ -1,6 +1,6 @@
 {
   "canonicalMaterialized": {
-    "documents": 12366,
+    "documents": 12370,
     "claims": 4904,
     "events": 6059,
     "politicians": 2250,
@@ -11,8 +11,8 @@
   "sourceFiles": 5191,
   "sourceStatusCounts": {
     "AUXILIARY_JSON_INDEXED": 1529,
-    "CANONICAL_MATERIALIZED": 2261,
-    "CONFLICT_REVIEW_REQUIRED": 69,
+    "CANONICAL_MATERIALIZED": 2265,
+    "CONFLICT_REVIEW_REQUIRED": 65,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 12,
@@ -40,8 +40,8 @@
   "totals": {
     "documents": {
       "sourceRecords": 12566,
-      "uniqueIds": 12368,
-      "conflictedIds": 2
+      "uniqueIds": 12370,
+      "conflictedIds": 0
     },
     "claims": {
       "sourceRecords": 4928,
@@ -71,32 +71,6 @@
   },
   "parseErrors": [],
   "conflictingIds": [
-    {
-      "type": "documents",
-      "id": "NARA-USAFIK-GUIDE",
-      "variantCount": 2,
-      "sources": [
-        "data/research/forest-coverage-pass2.json",
-        "data/research/forest-coverage-pass3.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-      }
-    },
-    {
-      "type": "documents",
-      "id": "doc-r218-nahf-0121",
-      "variantCount": 2,
-      "sources": [
-        "data/documents/run218-korea-japan-originals.json",
-        "data/documents/run218-legal-status-subcommittee.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "CONFLICTING_DOCUMENT_NUMBERS"
-      }
-    },
     {
       "type": "claims",
       "id": "CLM-JSY-EXCERPT-AMENDMENT-LEADERSHIP",

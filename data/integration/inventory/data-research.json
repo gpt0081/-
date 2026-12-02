@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "group": "data-research.json",
-  "sourceSnapshotCommit": "08187266849aa5a16e5a806f0de0056f1b630f2f",
-  "sourceTreeSha": "b882e52bce8295d7644ff4f0ecb44bf4433186dd",
+  "sourceSnapshotCommit": "abd0b2ad5aecca746ceadb13dd95fdcbacc187cb",
+  "sourceTreeSha": "ec8c93743dc0773e5097bfb7ae0a081836f25c27",
   "fileCount": 2523,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 35,
-    "CANONICAL_MATERIALIZED": 315,
+    "BLOCKED_ID_CONFLICT": 33,
+    "CANONICAL_MATERIALIZED": 317,
     "NON_JSON_SOURCE_PRESERVED": 877,
     "PARTIAL_CANONICAL_MATERIALIZED": 3,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 1293
@@ -14239,19 +14239,9 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "NARA-USAFIK-GUIDE",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -14282,9 +14272,9 @@
     },
     {
       "path": "data/research/forest-coverage-pass3.json",
-      "gitBlobSha": "853f490b4be9ce9f5c8c21f02d3e3a6b33cd527c",
-      "sha256": "d73ca56890509c7a1b35067b25fa4684d9f8b97788c3982cb66e055d28c1a418",
-      "bytes": 12287,
+      "gitBlobSha": "57e2023bd76a559165eaaaf713442ee36655d4b9",
+      "sha256": "238ef7d88aa64ca8d0dc0f5a1d8c560c6bc249dce61bdba2f524dd74a22c2727",
+      "bytes": 17234,
       "recordCounts": {
         "documents": 14,
         "claims": 0,
@@ -14301,19 +14291,9 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "documents",
-          "id": "NARA-USAFIK-GUIDE",
-          "variantCount": 2,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -27627,9 +27607,9 @@
     },
     {
       "path": "data/research/lead-queues/run218-next.json",
-      "gitBlobSha": "311f93a43075123d44ca6153cc4e81641f641cd6",
-      "sha256": "9608114b726dc5454ecd9385c975b978a928e9389a5497f83b55fe5b2d88172c",
-      "bytes": 30260,
+      "gitBlobSha": "f6ebaa4a2c8b4b0fa83f8707c154e177c0585124",
+      "sha256": "65982e34dd69a0ede1772d200a386049c25a907e0fa9b8cc3fccffe26ffe2cb3",
+      "bytes": 30270,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -60809,9 +60789,9 @@
     },
     {
       "path": "data/research/runs/2026-10-28-run218-ledger.json",
-      "gitBlobSha": "a88a5bfe033a8f5033cab38a0df7121392ccb4c5",
-      "sha256": "4278f1234314a3ff7e1279698b94a8328562d6de607d09c59b1927ba0966667e",
-      "bytes": 5995,
+      "gitBlobSha": "d59663c34fc30b54d48aa9ff020d6eb309945282",
+      "sha256": "b337b96035b7049d404850a462caf1fee37314d83047b1a329b9ef8e82f2c60a",
+      "bytes": 6005,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
