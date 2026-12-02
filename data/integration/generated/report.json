@@ -1,7 +1,7 @@
 {
   "canonicalMaterialized": {
     "documents": 12366,
-    "claims": 4901,
+    "claims": 4904,
     "events": 6059,
     "politicians": 2250,
     "organizations": 262,
@@ -11,8 +11,8 @@
   "sourceFiles": 5191,
   "sourceStatusCounts": {
     "AUXILIARY_JSON_INDEXED": 1529,
-    "CANONICAL_MATERIALIZED": 2259,
-    "CONFLICT_REVIEW_REQUIRED": 71,
+    "CANONICAL_MATERIALIZED": 2261,
+    "CONFLICT_REVIEW_REQUIRED": 69,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
     "PARTIAL_CANONICAL_MATERIALIZED": 12,
@@ -46,7 +46,7 @@
     "claims": {
       "sourceRecords": 4928,
       "uniqueIds": 4905,
-      "conflictedIds": 4
+      "conflictedIds": 1
     },
     "events": {
       "sourceRecords": 6138,
@@ -104,48 +104,6 @@
       "sources": [
         "data/research/evidence/pass-228-jang-seok-yun-transition-and-assassination-warning.json",
         "data/research/evidence/pass-229-jang-seok-yun-may23-attribution.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
-      }
-    },
-    {
-      "type": "claims",
-      "id": "clm-1952-clark-air-pressure-effect",
-      "variantCount": 3,
-      "sources": [
-        "data/claims/frus-1952-september-264-269-central.json",
-        "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-        "data/research/registry/1952-september-frus264-269-index.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
-      }
-    },
-    {
-      "type": "claims",
-      "id": "clm-1952-rhee-currency-loan-300m",
-      "variantCount": 3,
-      "sources": [
-        "data/claims/frus-1952-september-264-269-central.json",
-        "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-        "data/research/registry/1952-september-frus264-269-index.json"
-      ],
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
-      }
-    },
-    {
-      "type": "claims",
-      "id": "clm-1952-truman-statement-not-issued-as-proposed",
-      "variantCount": 3,
-      "sources": [
-        "data/claims/frus-1952-september-264-269-central.json",
-        "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-        "data/research/registry/1952-september-frus264-269-index.json"
       ],
       "mergeReview": {
         "status": "BLOCKED",
@@ -1661,6 +1619,27 @@
     {
       "type": "claims",
       "id": "claim-19520911-lie-eden-meeting",
+      "variantCount": 3,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
+    },
+    {
+      "type": "claims",
+      "id": "clm-1952-clark-air-pressure-effect",
+      "variantCount": 3,
+      "fieldVariantCount": 1,
+      "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
+    },
+    {
+      "type": "claims",
+      "id": "clm-1952-rhee-currency-loan-300m",
+      "variantCount": 3,
+      "fieldVariantCount": 0,
+      "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
+    },
+    {
+      "type": "claims",
+      "id": "clm-1952-truman-statement-not-issued-as-proposed",
       "variantCount": 3,
       "fieldVariantCount": 0,
       "identityBasis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT"
@@ -6958,7 +6937,7 @@
       "identityBasis": "SAME_STABLE_ROLE_ID_AND_SHARED_TITLE"
     }
   ],
-  "safeMergeCount": 929,
+  "safeMergeCount": 932,
   "exactDuplicateIds": [
     {
       "type": "politicians",

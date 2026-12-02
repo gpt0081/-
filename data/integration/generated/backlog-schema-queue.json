@@ -1,5 +1,5 @@
 {
-  "conflictCount": 26,
+  "conflictCount": 23,
   "conflictQueue": [
     {
       "id": "pol-cho-bong-am",
@@ -64,48 +64,6 @@
       ],
       "type": "politicians",
       "variantCount": 4
-    },
-    {
-      "id": "clm-1952-clark-air-pressure-effect",
-      "mergeReview": {
-        "reason": "NO_COMMON_CLAIM_STATEMENT",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/claims/frus-1952-september-264-269-central.json",
-        "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-        "data/research/registry/1952-september-frus264-269-index.json"
-      ],
-      "type": "claims",
-      "variantCount": 3
-    },
-    {
-      "id": "clm-1952-rhee-currency-loan-300m",
-      "mergeReview": {
-        "reason": "NO_COMMON_CLAIM_STATEMENT",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/claims/frus-1952-september-264-269-central.json",
-        "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-        "data/research/registry/1952-september-frus264-269-index.json"
-      ],
-      "type": "claims",
-      "variantCount": 3
-    },
-    {
-      "id": "clm-1952-truman-statement-not-issued-as-proposed",
-      "mergeReview": {
-        "reason": "NO_COMMON_CLAIM_STATEMENT",
-        "status": "BLOCKED"
-      },
-      "sources": [
-        "data/claims/frus-1952-september-264-269-central.json",
-        "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-        "data/research/registry/1952-september-frus264-269-index.json"
-      ],
-      "type": "claims",
-      "variantCount": 3
     },
     {
       "id": "evt-1958-progressive-party-case",
@@ -387,7 +345,7 @@
     "CONFLICTING_BIRTH_DATES": 1,
     "CONFLICTING_DOCUMENT_NUMBERS": 1,
     "CONFLICTING_EVENT_DATES": 6,
-    "NO_COMMON_CLAIM_STATEMENT": 4,
+    "NO_COMMON_CLAIM_STATEMENT": 1,
     "NO_COMMON_DOCUMENT_NUMBER_TITLE_OR_ORIGINAL_LOCATION": 1,
     "NO_COMMON_EVENT_NAME_OR_COMPATIBLE_DATE": 6,
     "NO_COMMON_PERSON_NAME_OR_ALIAS": 6,
@@ -20877,6 +20835,15 @@
       "candidates": [
         {
           "candidateRows": 3,
+          "field": "claims",
+          "kind": "claims",
+          "rowShapes": {
+            "CANDIDATE": 3
+          },
+          "rows": 3
+        },
+        {
+          "candidateRows": 3,
           "field": "documents",
           "kind": "documents",
           "rowShapes": {
@@ -20888,7 +20855,7 @@
       "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
       "reason": "AUXILIARY_OR_PARTIAL_RECORDS",
       "schemaGroupId": "schema-67cc47301e6882cb3ab1",
-      "sha256": "90f19e8bccb609e137d9a6aafb13bbfb7e4c3b5344750d29d517fdef31e018ef",
+      "sha256": "73d4f6aac9d3fc82531ef5706ff618281ab794f18fd07fa3fdad52663190833f",
       "shape": [
         [
           "accessDate",
@@ -82083,7 +82050,7 @@
     },
     {
       "candidateFileCount": 1,
-      "candidateRowOccurrences": 3,
+      "candidateRowOccurrences": 6,
       "fileCount": 1,
       "files": [
         "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json"
@@ -137314,7 +137281,7 @@
   ],
   "schemaVersion": 1,
   "sourceInventoryCount": 5191,
-  "sourceSnapshotCommit": "3a1a963b74a1e002b9f55449702e821364d4ffbb",
+  "sourceSnapshotCommit": "890a9a6514f1929a06d6ab3dee477dee2900e48a",
   "statusCounts": {
     "CANDIDATE_SCHEMA_REVIEW": 106,
     "SPECIALIZED_OR_UNMAPPED_REVIEW": 1435

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "scope": "Every tracked data source file outside data/integration; exactly one row per source file",
-  "updatedAt": "2026-12-01T16:13:47+00:00",
-  "sourceSnapshotCommit": "3a1a963b74a1e002b9f55449702e821364d4ffbb",
-  "sourceTreeSha": "79181621fcfc34fd5ea24ac6558eee44d7070b63",
+  "updatedAt": "2026-12-02T08:43:57+00:00",
+  "sourceSnapshotCommit": "890a9a6514f1929a06d6ab3dee477dee2900e48a",
+  "sourceTreeSha": "63e4afdcb1a22b3252cb8d702019f4bed5fca480",
   "sourceFiles": 5191,
   "statusCounts": {
-    "BLOCKED_ID_CONFLICT": 72,
-    "CANONICAL_MATERIALIZED": 2259,
+    "BLOCKED_ID_CONFLICT": 69,
+    "CANONICAL_MATERIALIZED": 2261,
     "NON_JSON_SOURCE_PRESERVED": 1317,
     "OPERATIONAL_ROOT_PRESERVED": 2,
-    "PARTIAL_CANONICAL_MATERIALIZED": 11,
+    "PARTIAL_CANONICAL_MATERIALIZED": 12,
     "PRESIDENTIAL_BACKBONE_PRESERVED": 1,
     "UNMAPPED_AUXILIARY_OR_PARTIAL": 1529
   },
@@ -10811,9 +10811,9 @@
     },
     {
       "path": "data/claims/frus-1952-september-264-269-central.json",
-      "gitBlobSha": "bbebf861adc7a79effe9f87807e0598715b0eebb",
-      "sha256": "b990fae94dcd0957d7fda1019cefb09e746fa9abe9c8f83b1d3b4886b1125769",
-      "bytes": 3612,
+      "gitBlobSha": "04d941c8a54c06ac8e65db651649910c7ee389be",
+      "sha256": "341849cc28ac0d0b861bcf209f59e613f6e150fcfad4327bfbff6907d7a262d1",
+      "bytes": 4310,
       "recordCounts": {
         "documents": 0,
         "claims": 6,
@@ -10826,37 +10826,9 @@
       "targetRegistries": [
         "claims"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "clm-1952-clark-air-pressure-effect",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "clm-1952-rhee-currency-loan-300m",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "clm-1952-truman-statement-not-issued-as-proposed",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {
@@ -46517,8 +46489,8 @@
     {
       "path": "data/events.json",
       "gitBlobSha": "1006156efc5d85f912da4ced217ef55e617fb0d6",
-      "sha256": "2cae7bf08b96551b67891fd62296e9d967bcb9795e0114d51bdb813850142f8f",
-      "bytes": 8143008,
+      "sha256": "0c159fbf1409f0ba6afb31ad053f5a325a7c9259b27bb2eab5915fb5be7e5886",
+      "bytes": 8151691,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -61425,8 +61397,8 @@
     {
       "path": "data/politicians.json",
       "gitBlobSha": "deebab0fa195e2f06d8d8623c505ef34abce0d79",
-      "sha256": "917a5001f3c23bfc9c4b08626e57e888df4681a6766d83883399a01bfbf4b42d",
-      "bytes": 17438268,
+      "sha256": "25e24f3383c97784bb6e03b99ee80a92debd4f02f6a4eee53d50ecb494f258f4",
+      "bytes": 18178961,
       "recordCounts": {
         "documents": 0,
         "claims": 0,
@@ -76476,9 +76448,9 @@
     },
     {
       "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-      "gitBlobSha": "c87b8ded3140ea6ec3f6ba4bb10e56d78b14f701",
-      "sha256": "90f19e8bccb609e137d9a6aafb13bbfb7e4c3b5344750d29d517fdef31e018ef",
-      "bytes": 5082,
+      "gitBlobSha": "395971dd0ad91b4e8a194b76551e1c915ec6ec39",
+      "sha256": "73d4f6aac9d3fc82531ef5706ff618281ab794f18fd07fa3fdad52663190833f",
+      "bytes": 5780,
       "recordCounts": {
         "documents": 3,
         "claims": 3,
@@ -76496,36 +76468,8 @@
         "organizations"
       ],
       "sourceStatus": "PARTIAL_CANONICAL_MATERIALIZED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "clm-1952-clark-air-pressure-effect",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "clm-1952-rhee-currency-loan-300m",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "clm-1952-truman-statement-not-issued-as-proposed",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "status": "PARTIAL_CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": "AUXILIARY_OR_PARTIAL_RECORDS"
     },
     {
@@ -98358,9 +98302,9 @@
     },
     {
       "path": "data/research/registry/1952-september-frus264-269-index.json",
-      "gitBlobSha": "9089e0fba9536f6ba1a1722ae9d1c6b5c220ef45",
-      "sha256": "ad3cd70fb21ee30cf0928ced285ec8ce115631d2131c49b7d85122a762a2f96e",
-      "bytes": 8064,
+      "gitBlobSha": "0080d9a3e533c49e9af03a90f9225f3efc03af75",
+      "sha256": "09fb55d296acad89171b69c5e7226d78316acdba4910cbf9cbf050a96a9fe807",
+      "bytes": 8762,
       "recordCounts": {
         "documents": 6,
         "claims": 6,
@@ -98377,37 +98321,9 @@
         "politicians",
         "organizations"
       ],
-      "sourceStatus": "CONFLICT_REVIEW_REQUIRED",
-      "status": "BLOCKED_ID_CONFLICT",
-      "conflicts": [
-        {
-          "kind": "claims",
-          "id": "clm-1952-clark-air-pressure-effect",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "clm-1952-rhee-currency-loan-300m",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        },
-        {
-          "kind": "claims",
-          "id": "clm-1952-truman-statement-not-issued-as-proposed",
-          "variantCount": 3,
-          "mergeReview": {
-            "status": "BLOCKED",
-            "reason": "NO_COMMON_CLAIM_STATEMENT"
-          }
-        }
-      ],
+      "sourceStatus": "CANONICAL_MATERIALIZED",
+      "status": "CANONICAL_MATERIALIZED",
+      "conflicts": [],
       "unintegratedReason": null
     },
     {

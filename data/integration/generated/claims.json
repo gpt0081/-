@@ -139137,10 +139137,58 @@
     },
     {
       "id": "clm-1952-clark-air-pressure-effect",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
-          "digest": "7ab646777870e6d5d17760088a745222c1ace0947961a615e10fe1761dbd98c9",
+          "digest": "1b99f134381a5ca52beda09ec3a19865b8070d4c09a6f196639418c32cb6cf41",
+          "data": {
+            "id": "clm-1952-clark-air-pressure-effect",
+            "supportingEvidence": [
+              "doc-frus-1952-v15p1-267"
+            ],
+            "contradictingEvidence": [
+              "DOC-P253-FRUS-255"
+            ],
+            "qualification": "Clark's appraisal contrasted with Kenneth Young's skepticism; neither proves causal effect.",
+            "legacyReferenceIds": [
+              "doc-frus-1952-v15p1-255"
+            ],
+            "referenceCorrection": "FRUS d255 alias normalized to DOC-P253-FRUS-255; this does not resolve the historical claim.",
+            "statement": "1952년 9월 군사적 공중압박이 휴전협상에 실질적인 영향을 주었다는 가설. 클라크의 효과 평가와 영의 회의적 견해를 구분하며 인과효과는 미확정이다."
+          },
+          "provenance": [
+            {
+              "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
+              "pointer": "/claims/2"
+            }
+          ]
+        },
+        {
+          "digest": "a5cbf7ffda67f5a0931cd952fe771c3b3c4f761a33846f120e66c5a58598ee92",
+          "data": {
+            "id": "clm-1952-clark-air-pressure-effect",
+            "documentIds": [
+              "doc-frus-1952-v15p1-267"
+            ],
+            "contradictingDocumentIds": [
+              "DOC-P253-FRUS-255"
+            ],
+            "status": "CONFLICTED_ASSESSMENT",
+            "legacyReferenceIds": [
+              "doc-frus-1952-v15p1-255"
+            ],
+            "referenceCorrection": "Lower-case FRUS d255 reference normalized to existing DOC-P253-FRUS-255; document identity confirmed by matching FRUS d255 URL/date. Claim remains CONFLICTED_ASSESSMENT.",
+            "statement": "1952년 9월 군사적 공중압박이 휴전협상에 실질적인 영향을 주었다는 가설. 클라크의 효과 평가와 영의 회의적 견해를 구분하며 인과효과는 미확정이다."
+          },
+          "provenance": [
+            {
+              "path": "data/research/registry/1952-september-frus264-269-index.json",
+              "pointer": "/claims/5"
+            }
+          ]
+        },
+        {
+          "digest": "e24a44964d57b83356168e2728e40fdc5d4bdf0cd052e5f8d988d23828be4f85",
           "data": {
             "id": "clm-1952-clark-air-pressure-effect",
             "documentIds": [
@@ -139159,7 +139207,8 @@
             "legacyReferenceIds": [
               "doc-frus-1952-v15p1-255"
             ],
-            "referenceCorrection": "Lower-case FRUS d255 reference normalized to existing DOC-P253-FRUS-255; document identity confirmed by matching FRUS d255 URL/date. Claim remains CONFLICTED_ASSESSMENT."
+            "referenceCorrection": "Lower-case FRUS d255 reference normalized to existing DOC-P253-FRUS-255; document identity confirmed by matching FRUS d255 URL/date. Claim remains CONFLICTED_ASSESSMENT.",
+            "statement": "1952년 9월 군사적 공중압박이 휴전협상에 실질적인 영향을 주었다는 가설. 클라크의 효과 평가와 영의 회의적 견해를 구분하며 인과효과는 미확정이다."
           },
           "provenance": [
             {
@@ -139167,58 +139216,90 @@
               "pointer": "/claims/5"
             }
           ]
-        },
-        {
-          "digest": "d4e1bf0e9f2e91beae89818ea5f73493d31c398865a38d2022b5525965fff079",
-          "data": {
-            "id": "clm-1952-clark-air-pressure-effect",
-            "supportingEvidence": [
-              "doc-frus-1952-v15p1-267"
-            ],
-            "contradictingEvidence": [
-              "DOC-P253-FRUS-255"
-            ],
-            "qualification": "Clark's appraisal contrasted with Kenneth Young's skepticism; neither proves causal effect.",
-            "legacyReferenceIds": [
-              "doc-frus-1952-v15p1-255"
-            ],
-            "referenceCorrection": "FRUS d255 alias normalized to DOC-P253-FRUS-255; this does not resolve the historical claim."
-          },
-          "provenance": [
-            {
-              "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-              "pointer": "/claims/2"
-            }
-          ]
-        },
-        {
-          "digest": "f30caa571827e82a68052d20509b932bbca004d00b656daafd11bc1ddc193973",
-          "data": {
-            "id": "clm-1952-clark-air-pressure-effect",
-            "documentIds": [
-              "doc-frus-1952-v15p1-267"
-            ],
-            "contradictingDocumentIds": [
-              "DOC-P253-FRUS-255"
-            ],
-            "status": "CONFLICTED_ASSESSMENT",
-            "legacyReferenceIds": [
-              "doc-frus-1952-v15p1-255"
-            ],
-            "referenceCorrection": "Lower-case FRUS d255 reference normalized to existing DOC-P253-FRUS-255; document identity confirmed by matching FRUS d255 URL/date. Claim remains CONFLICTED_ASSESSMENT."
-          },
-          "provenance": [
-            {
-              "path": "data/research/registry/1952-september-frus264-269-index.json",
-              "pointer": "/claims/5"
-            }
-          ]
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT",
+          "identityKey": "1952년9월군사적공중압박이휴전협상에실질적인영향을주었다는가설클라크의효과평가와영의회의적견해를구분하며인과효과는미확정이다"
+        },
+        "data": {
+          "contradictingDocumentIds": [
+            "DOC-P253-FRUS-255"
+          ],
+          "contradictingEvidence": [
+            "DOC-P253-FRUS-255"
+          ],
+          "documentIds": [
+            "doc-frus-1952-v15p1-267"
+          ],
+          "id": "clm-1952-clark-air-pressure-effect",
+          "legacyReferenceIds": [
+            "doc-frus-1952-v15p1-255"
+          ],
+          "linkBasis": "shared-document-only; event association does not resolve claim status",
+          "qualification": "Clark's appraisal contrasted with Kenneth Young's skepticism; neither proves causal effect.",
+          "relatedEventIds": [
+            "evt-1952-0911-clark-armistice-sequence"
+          ],
+          "reviewStatus": "SOURCE_OVERLAY_MIGRATED_NOT_INDEPENDENTLY_REVERIFIED",
+          "sourceRegistry": "data/research/registry/1952-september-frus264-269-index.json",
+          "statement": "1952년 9월 군사적 공중압박이 휴전협상에 실질적인 영향을 주었다는 가설. 클라크의 효과 평가와 영의 회의적 견해를 구분하며 인과효과는 미확정이다.",
+          "status": "CONFLICTED_ASSESSMENT",
+          "supportingEvidence": [
+            "doc-frus-1952-v15p1-267"
+          ]
+        },
+        "digest": "0e46cc378fb862e05405db1c897de7a567f02018c925e79a063fa6713af8717e",
+        "provenance": [
+          {
+            "path": "data/claims/frus-1952-september-264-269-central.json",
+            "pointer": "/claims/5"
+          },
+          {
+            "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
+            "pointer": "/claims/2"
+          },
+          {
+            "path": "data/research/registry/1952-september-frus264-269-index.json",
+            "pointer": "/claims/5"
+          }
+        ],
+        "fieldVariantCount": 1,
+        "fieldVariants": [
+          {
+            "fieldPath": "referenceCorrection",
+            "values": [
+              {
+                "value": "FRUS d255 alias normalized to DOC-P253-FRUS-255; this does not resolve the historical claim.",
+                "provenance": [
+                  {
+                    "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
+                    "pointer": "/claims/2"
+                  }
+                ]
+              },
+              {
+                "value": "Lower-case FRUS d255 reference normalized to existing DOC-P253-FRUS-255; document identity confirmed by matching FRUS d255 URL/date. Claim remains CONFLICTED_ASSESSMENT.",
+                "provenance": [
+                  {
+                    "path": "data/research/registry/1952-september-frus264-269-index.json",
+                    "pointer": "/claims/5"
+                  },
+                  {
+                    "path": "data/claims/frus-1952-september-264-269-central.json",
+                    "pointer": "/claims/5"
+                  }
+                ]
+              }
+            ],
+            "resolution": "PRESERVED_WITHOUT_CANONICAL_SCALAR_SELECTION"
+          }
+        ],
+        "sourceVariantCount": 3
       }
     },
     {
@@ -139498,16 +139579,17 @@
     },
     {
       "id": "clm-1952-rhee-currency-loan-300m",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
-          "digest": "021344e92979bbf2bdeecff0e353836a7a86d9984e647465e397f6d313a0531f",
+          "digest": "319a76c9e12f63ae00487a738d0d6370b51739b9ef3977f192c335bd779aa7ce",
           "data": {
             "id": "clm-1952-rhee-currency-loan-300m",
             "documentIds": [
               "doc-frus-1952-v15p1-268"
             ],
-            "status": "OPEN"
+            "status": "OPEN",
+            "statement": "1952년 9월 7일 이승만이 신통화의 담보를 마련하기 위해 미국에 3억 달러 차관을 요청하는 구상을 밝혔다고 라이트너가 보고했다는 검토 대상. 차관 승인·실행 여부는 별개다."
           },
           "provenance": [
             {
@@ -139517,23 +139599,7 @@
           ]
         },
         {
-          "digest": "c871af6b099fac51c56018af7548af58796f7537a57b4c87440e5a7ab5825120",
-          "data": {
-            "id": "clm-1952-rhee-currency-loan-300m",
-            "supportingEvidence": [
-              "doc-frus-1952-v15p1-268"
-            ],
-            "qualification": "Lightner reports Rhee's proposal; not enacted fiscal policy."
-          },
-          "provenance": [
-            {
-              "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
-              "pointer": "/claims/1"
-            }
-          ]
-        },
-        {
-          "digest": "c96e360359744dea073d7c0e7c02ceaa0c9f295c36d3446bae8bba355c101da9",
+          "digest": "5fbb6cbcb5b503f990dfb85bded1fb0756a727269b05b991acf5679aeb7c2bd2",
           "data": {
             "id": "clm-1952-rhee-currency-loan-300m",
             "documentIds": [
@@ -139545,7 +139611,8 @@
             "relatedEventIds": [
               "evt-1952-0907-rhee-muccio-economic-security-talk"
             ],
-            "linkBasis": "shared-document-only; event association does not resolve claim status"
+            "linkBasis": "shared-document-only; event association does not resolve claim status",
+            "statement": "1952년 9월 7일 이승만이 신통화의 담보를 마련하기 위해 미국에 3억 달러 차관을 요청하는 구상을 밝혔다고 라이트너가 보고했다는 검토 대상. 차관 승인·실행 여부는 별개다."
           },
           "provenance": [
             {
@@ -139553,12 +139620,69 @@
               "pointer": "/claims/4"
             }
           ]
+        },
+        {
+          "digest": "b0362d33335926dc52c115836b80a06750e405d759c8efcf0cf603eb62b4d648",
+          "data": {
+            "id": "clm-1952-rhee-currency-loan-300m",
+            "supportingEvidence": [
+              "doc-frus-1952-v15p1-268"
+            ],
+            "qualification": "Lightner reports Rhee's proposal; not enacted fiscal policy.",
+            "statement": "1952년 9월 7일 이승만이 신통화의 담보를 마련하기 위해 미국에 3억 달러 차관을 요청하는 구상을 밝혔다고 라이트너가 보고했다는 검토 대상. 차관 승인·실행 여부는 별개다."
+          },
+          "provenance": [
+            {
+              "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
+              "pointer": "/claims/1"
+            }
+          ]
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT",
+          "identityKey": "1952년9월7일이승만이신통화의담보를마련하기위해미국에3억달러차관을요청하는구상을밝혔다고라이트너가보고했다는검토대상차관승인실행여부는별개다"
+        },
+        "data": {
+          "documentIds": [
+            "doc-frus-1952-v15p1-268"
+          ],
+          "id": "clm-1952-rhee-currency-loan-300m",
+          "linkBasis": "shared-document-only; event association does not resolve claim status",
+          "qualification": "Lightner reports Rhee's proposal; not enacted fiscal policy.",
+          "relatedEventIds": [
+            "evt-1952-0907-rhee-muccio-economic-security-talk"
+          ],
+          "reviewStatus": "SOURCE_OVERLAY_MIGRATED_NOT_INDEPENDENTLY_REVERIFIED",
+          "sourceRegistry": "data/research/registry/1952-september-frus264-269-index.json",
+          "statement": "1952년 9월 7일 이승만이 신통화의 담보를 마련하기 위해 미국에 3억 달러 차관을 요청하는 구상을 밝혔다고 라이트너가 보고했다는 검토 대상. 차관 승인·실행 여부는 별개다.",
+          "status": "OPEN",
+          "supportingEvidence": [
+            "doc-frus-1952-v15p1-268"
+          ]
+        },
+        "digest": "2291b0713133da5cd1d9b5cb359870425388f9f0205f02e405f9784cbc73487c",
+        "provenance": [
+          {
+            "path": "data/claims/frus-1952-september-264-269-central.json",
+            "pointer": "/claims/4"
+          },
+          {
+            "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
+            "pointer": "/claims/1"
+          },
+          {
+            "path": "data/research/registry/1952-september-frus264-269-index.json",
+            "pointer": "/claims/4"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 3
       }
     },
     {
@@ -139613,10 +139737,27 @@
     },
     {
       "id": "clm-1952-truman-statement-not-issued-as-proposed",
-      "integrationStatus": "CONFLICTED",
+      "integrationStatus": "SAFE_FIELDWISE_MERGE",
       "alternatives": [
         {
-          "digest": "9bbaa9521a03fa5c84b865cfae8f045593b884f7f0f50ecb61b30577332c1e6b",
+          "digest": "032e25f35d09445e4f9a8825456d5ad61f5051a3bd69cc7694c748a2a1b32843",
+          "data": {
+            "id": "clm-1952-truman-statement-not-issued-as-proposed",
+            "documentIds": [
+              "doc-frus-1952-v15p1-269"
+            ],
+            "status": "NARROWED",
+            "statement": "1952년 9월 15일 트루먼은 국무부가 권고한 휴전 관련 대통령 공개 제안을 거부했다는 기록의 검토. 이후의 모든 성명 발표 여부까지 단정하지 않는다."
+          },
+          "provenance": [
+            {
+              "path": "data/research/registry/1952-september-frus264-269-index.json",
+              "pointer": "/claims/3"
+            }
+          ]
+        },
+        {
+          "digest": "6a5efdc9b8cb4384b7f5510c440c4e21779da672e4749d9975527a8265185b96",
           "data": {
             "id": "clm-1952-truman-statement-not-issued-as-proposed",
             "documentIds": [
@@ -139628,7 +139769,8 @@
             "relatedEventIds": [
               "evt-1952-0915-truman-armistice-decision"
             ],
-            "linkBasis": "shared-document-only; event association does not resolve claim status"
+            "linkBasis": "shared-document-only; event association does not resolve claim status",
+            "statement": "1952년 9월 15일 트루먼은 국무부가 권고한 휴전 관련 대통령 공개 제안을 거부했다는 기록의 검토. 이후의 모든 성명 발표 여부까지 단정하지 않는다."
           },
           "provenance": [
             {
@@ -139638,14 +139780,15 @@
           ]
         },
         {
-          "digest": "d3a76f196afc194f81fabb48156837318749f267a404c073e0a2192d5c99c08c",
+          "digest": "89bb65f170235543eb6cf1aec60209d31c0854557db1a0b81c93eab554592782",
           "data": {
             "id": "clm-1952-truman-statement-not-issued-as-proposed",
             "supportingEvidence": [
               "doc-frus-1952-v15p1-269"
             ],
             "contradictingEvidence": [],
-            "qualification": "President explicitly rejected State's proposed public statement at Sept 15 meeting; does not establish no later statement."
+            "qualification": "President explicitly rejected State's proposed public statement at Sept 15 meeting; does not establish no later statement.",
+            "statement": "1952년 9월 15일 트루먼은 국무부가 권고한 휴전 관련 대통령 공개 제안을 거부했다는 기록의 검토. 이후의 모든 성명 발표 여부까지 단정하지 않는다."
           },
           "provenance": [
             {
@@ -139653,28 +139796,52 @@
               "pointer": "/claims/0"
             }
           ]
-        },
-        {
-          "digest": "f0816ad4a8117bfa771da0944e19ad25c3f68a9d3fa3d28e0c7e67bfdac698da",
-          "data": {
-            "id": "clm-1952-truman-statement-not-issued-as-proposed",
-            "documentIds": [
-              "doc-frus-1952-v15p1-269"
-            ],
-            "status": "NARROWED"
-          },
-          "provenance": [
-            {
-              "path": "data/research/registry/1952-september-frus264-269-index.json",
-              "pointer": "/claims/3"
-            }
-          ]
         }
       ],
       "canonicalSelection": null,
-      "mergeReview": {
-        "status": "BLOCKED",
-        "reason": "NO_COMMON_CLAIM_STATEMENT"
+      "safeMerge": {
+        "status": "SAFE_FIELDWISE_MERGE",
+        "mergePolicy": "SAME_STABLE_ID_AND_SHARED_IDENTITY_KEY; ADDITIVE_ARRAYS; AMBIGUOUS_SCALARS_OMITTED_WITH_PROVENANCE; CONSERVATIVE_STATUS; DATE_PRECISION_REFINED_ONLY_WITHIN_SAME_CALENDAR_POINT",
+        "identityBasis": {
+          "basis": "SAME_STABLE_CLAIM_ID_AND_SHARED_STATEMENT",
+          "identityKey": "1952년9월15일트루먼은국무부가권고한휴전관련대통령공개제안을거부했다는기록의검토이후의모든성명발표여부까지단정하지않는다"
+        },
+        "data": {
+          "documentIds": [
+            "doc-frus-1952-v15p1-269"
+          ],
+          "id": "clm-1952-truman-statement-not-issued-as-proposed",
+          "linkBasis": "shared-document-only; event association does not resolve claim status",
+          "qualification": "President explicitly rejected State's proposed public statement at Sept 15 meeting; does not establish no later statement.",
+          "relatedEventIds": [
+            "evt-1952-0915-truman-armistice-decision"
+          ],
+          "reviewStatus": "SOURCE_OVERLAY_MIGRATED_NOT_INDEPENDENTLY_REVERIFIED",
+          "sourceRegistry": "data/research/registry/1952-september-frus264-269-index.json",
+          "statement": "1952년 9월 15일 트루먼은 국무부가 권고한 휴전 관련 대통령 공개 제안을 거부했다는 기록의 검토. 이후의 모든 성명 발표 여부까지 단정하지 않는다.",
+          "status": "NARROWED",
+          "supportingEvidence": [
+            "doc-frus-1952-v15p1-269"
+          ]
+        },
+        "digest": "f1d30f89cbb065e6ffbf1d2dba69fbbda01d19f18ae071a968735fff545412e3",
+        "provenance": [
+          {
+            "path": "data/claims/frus-1952-september-264-269-central.json",
+            "pointer": "/claims/3"
+          },
+          {
+            "path": "data/research/graphs/2026-11-13-2324-frus267-269-overlay.json",
+            "pointer": "/claims/0"
+          },
+          {
+            "path": "data/research/registry/1952-september-frus264-269-index.json",
+            "pointer": "/claims/3"
+          }
+        ],
+        "fieldVariantCount": 0,
+        "fieldVariants": [],
+        "sourceVariantCount": 3
       }
     },
     {
